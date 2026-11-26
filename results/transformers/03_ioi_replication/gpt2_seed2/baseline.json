@@ -1,0 +1,17 @@
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 2,
+  "templates": "main",
+  "method": "resample",
+  "clean_logit_diff": 3.653869390487671,
+  "clean_logit_diff_ci": [
+    3.398470368862152,
+    3.9306360747814173
+  ],
+  "clean_accuracy": 0.9950000047683716,
+  "corrupt_logit_diff": -0.0031193066388368607,
+  "reconstruction_max_abs_error": 9.775161743164062e-06,
+  "example_prompt": "When Anne and George went to the store, George gave a book to",
+  "example_corrupt": "When Steven and Vincent went to the store, Carol gave a book to"
+}

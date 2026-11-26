@@ -1,0 +1,54 @@
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe tests/test_toy.py
+ok test_logit_diff_reconstruction_is_exact
+ok test_self_repair_decomposition_closes
+ok test_frozen_final_layernorm_removes_ln_term
+ok test_resampling_from_clean_is_a_no_op
+ok test_synergy_symmetry_and_empty_set
+ok test_budget_reference_is_reproduced_by_holding_everything_downstream
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --out C:\Users\mirro\Downloads\degeneracy_results_gpt2_20261125_1542 --model gpt2
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  26%|##5       | 38/148 [00:00<00:00, 356.39it/s]
+Loading weights:  51%|#####     | 75/148 [00:00<00:00, 266.90it/s]
+Loading weights: 100%|##########| 148/148 [00:00<00:00, 528.95it/s]
+Loaded pretrained model gpt2 into HookedTransformer
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 0,
+  "method": "resample",
+  "clean_logit_diff": 3.4854726791381836,
+  "clean_logit_diff_ci": [
+    3.2416329112052917,
+    3.7616232924461364
+  ],
+  "clean_accuracy": 0.9700000286102295,
+  "corrupt_logit_diff": 0.03085050731897354,
+  "reconstruction_max_abs_error": 7.62939453125e-06,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(9, 9), (9, 6), (10, 0)] 
+B (backups): [(10, 10), (10, 6), (10, 2), (10, 1), (11, 2), (9, 7), (9, 0), (11, 9)] 
+S (suppressors): [(10, 7), (11, 10)] 
+top compensators when A ablated: [('L10H7', 2.196), ('L10H10', 0.638), ('L10H2', 0.615), ('L11H2', 0.462), ('L10H6', 0.408), ('L10H1', 0.212), ('L11H1', 0.1), ('L11H6', 0.097)]
+  f0=3.485  f(A lesioned)=3.465  no-compensation reference=-1.265  total compensation=4.730  (check 9.1e-06)
+    hold_suppressors  removes +2.879 =  60.9% [59.0, 62.8]
+    hold_backups      removes +1.442 =  30.5% [28.1, 32.7]
+    clamp_layernorm   removes +0.332 =   7.0% [6.2, 7.8]
+    hold_all_three    removes +5.023 = 106.2% [104.8, 107.5]
+  D(A_vs_backups) LayerNorm  none: +0.479 [+0.428, +0.531]  retained A=0.99 G=0.94 AG=0.46
+  D(A_vs_backups) LayerNorm final: +0.427 [+0.381, +0.473]  retained A=0.93 G=0.92 AG=0.43
+  D(A_vs_backups) LayerNorm   all: +0.414 [+0.370, +0.456]  retained A=0.90 G=0.92 AG=0.41
+    paired D(free) - D(final) = +0.052 [+0.044, +0.060]
+    paired D(free) - D(all) = +0.066 [+0.052, +0.079]
+  D(A_vs_suppressors) LayerNorm  none: +0.697 [+0.655, +0.736]  retained A=0.99 G=1.93 AG=1.22
+  D(A_vs_suppressors) LayerNorm final: +0.762 [+0.717, +0.804]  retained A=0.93 G=1.99 AG=1.16
+  D(A_vs_suppressors) LayerNorm   all: +0.820 [+0.774, +0.864]  retained A=0.90 G=1.99 AG=1.07
+    paired D(free) - D(final) = -0.066 [-0.072, -0.059]
+    paired D(free) - D(all) = -0.123 [-0.134, -0.113]
+done in 504s -> C:\Users\mirro\Downloads\degeneracy_results_gpt2_20261125_1542
+
+exit code: 0

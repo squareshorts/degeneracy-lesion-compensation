@@ -1,0 +1,62 @@
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe tests/test_toy.py
+ok test_logit_diff_reconstruction_is_exact
+ok test_self_repair_decomposition_closes
+ok test_frozen_final_layernorm_removes_ln_term
+ok test_resampling_from_clean_is_a_no_op
+ok test_synergy_symmetry_and_empty_set
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --out C:\Users\mirro\Downloads\degeneracy_results_gpt2_20261125_1432 --model gpt2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  17%|#6        | 25/148 [00:00<00:00, 229.59it/s]
+Loading weights:  32%|###2      | 48/148 [00:00<00:00, 124.15it/s]
+Loading weights: 100%|##########| 148/148 [00:00<00:00, 412.38it/s]
+Loaded pretrained model gpt2 into HookedTransformer
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 0,
+  "method": "resample",
+  "clean_logit_diff": 3.4854726791381836,
+  "clean_logit_diff_ci": [
+    3.2416329112052917,
+    3.7616232924461364
+  ],
+  "clean_accuracy": 0.9700000286102295,
+  "corrupt_logit_diff": 0.03085050731897354,
+  "reconstruction_max_abs_error": 7.62939453125e-06,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+  layer 0 scanned (230s)
+  layer 1 scanned (314s)
+  layer 2 scanned (398s)
+  layer 3 scanned (482s)
+  layer 4 scanned (564s)
+  layer 5 scanned (647s)
+  layer 6 scanned (730s)
+  layer 7 scanned (812s)
+  layer 8 scanned (896s)
+  layer 9 scanned (980s)
+  layer 10 scanned (1075s)
+  layer 11 scanned (1192s)
+ layer  head  clean_DE    dDE  self_repair   attn    mlp  layernorm  self_repair_frozen_final  self_repair_frozen_all
+     9     9     3.113 -3.082        2.676  2.685 -0.137      0.127                     2.549                   2.486
+     9     6     1.112 -1.118        1.598  1.528  0.036      0.035                     1.563                   1.541
+    10     0     0.528 -0.551        0.255  0.230 -0.014      0.040                     0.215                   0.225
+    10    10     0.410 -0.412        0.333  0.300 -0.014      0.046                     0.286                   0.291
+    10     6     0.380 -0.359        0.147  0.123  0.008      0.015                     0.131                   0.137
+     8    10     0.287 -0.290       -0.749 -0.742 -0.013      0.005                    -0.755                  -0.736
+     7     9     0.199 -0.219       -0.797 -0.715 -0.111      0.029                    -0.826                  -0.849
+    10     1     0.189 -0.195        0.124  0.121 -0.008      0.011                     0.114                   0.114
+A: [(9, 9), (9, 6), (10, 0)] 
+B: [(10, 10), (10, 6), (10, 2), (10, 1), (11, 2), (9, 7), (9, 0), (11, 9)] 
+top compensators when A ablated: [('10.7', 2.196), ('10.10', 0.638), ('10.2', 0.615), ('11.2', 0.462), ('10.6', 0.408), ('10.1', 0.212), ('11.1', 0.1), ('11.6', 0.097)]
+  D(A,B) LayerNorm  none: +0.479 [+0.428, +0.531]  retained A=0.99 B=0.94 AB=0.46
+  D(A,B) LayerNorm final: +0.427 [+0.381, +0.473]  retained A=0.93 B=0.92 AB=0.43
+  D(A,B) LayerNorm   all: +0.414 [+0.370, +0.456]  retained A=0.90 B=0.92 AB=0.41
+done in 1654s -> C:\Users\mirro\Downloads\degeneracy_results_gpt2_20261125_1432
+
+exit code: 0

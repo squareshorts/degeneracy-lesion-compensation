@@ -1,0 +1,808 @@
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe tests/test_toy.py
+ok test_logit_diff_reconstruction_is_exact
+ok test_self_repair_decomposition_closes
+ok test_frozen_final_layernorm_removes_ln_term
+ok test_resampling_from_clean_is_a_no_op
+ok test_synergy_symmetry_and_empty_set
+ok test_budget_reference_is_reproduced_by_holding_everything_downstream
+ok test_path_patching_controls
+
+===== alias-gpt2-small-x21_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\alias-gpt2-small-x21_k3 --model stanford-crfm/alias-gpt2-small-x21 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/149 [00:00<?, ?it/s]
+Loading weights:  96%|#########5| 143/149 [00:00<00:00, 1222.60it/s]
+Loading weights: 100%|##########| 149/149 [00:00<00:00, 1155.38it/s]
+Loaded pretrained model stanford-crfm/alias-gpt2-small-x21 into HookedTransformer
+{
+  "model": "stanford-crfm/alias-gpt2-small-x21",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 3.6732189655303955,
+  "clean_logit_diff_ci": [
+    3.4135523616075516,
+    3.948945065140724
+  ],
+  "clean_accuracy": 0.98499995470047,
+  "corrupt_logit_diff": 0.038736049085855484,
+  "reconstruction_max_abs_error": 2.1457672119140625e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(10, 10), (10, 4), (10, 11)] 
+B (backups): [(10, 7), (10, 0)] 
+S (suppressors): [(11, 11), (11, 6), (11, 9), (11, 3), (11, 4), (11, 8)] 
+top compensators when A ablated: [('L11H11', 1.556), ('L11H6', 0.244), ('L11H9', 0.149), ('L11H3', 0.101), ('L11H4', 0.077), ('L11H8', 0.025), ('L10H7', 0.02), ('L10H0', 0.005)]
+  f0=3.673  f(A lesioned)=1.368  no-compensation reference=-0.926  total compensation=2.294  (check 2.9e-05)
+  direct-effect loss of A = 4.599; net compensation = 49.9% of it
+    hold_suppressors  removes +2.105 =   45.8% of loss [43.3, 48.2]  (91.8% of net compensation)
+    hold_backups      removes +0.000 =    0.0% of loss [0.0, 0.0]  (0.0% of net compensation)
+    clamp_layernorm   removes +0.066 =    1.4% of loss [1.1, 1.8]  (2.9% of net compensation)
+    hold_all_three    removes +2.085 =   45.3% of loss [42.9, 47.7]  (90.9% of net compensation)
+    other downstream  +0.209 =    4.5% of loss
+  D(A_vs_backups) LayerNorm  none: -0.004 [-0.025, +0.014]  retained A=0.37 G=0.99 AG=0.37
+  D(A_vs_backups) LayerNorm final: -0.020 [-0.040, -0.001]  retained A=0.36 G=0.97 AG=0.35
+  D(A_vs_backups) LayerNorm   all: +0.000 [-0.017, +0.016]  retained A=0.35 G=0.97 AG=0.32
+    paired D(free) - D(final) = +0.016 [+0.014, +0.018]
+    paired D(free) - D(all) = -0.004 [-0.009, -0.001]
+  D(A_vs_suppressors) LayerNorm  none: +0.554 [+0.512, +0.598]  retained A=0.37 G=1.55 AG=0.37
+  D(A_vs_suppressors) LayerNorm final: +0.557 [+0.514, +0.602]  retained A=0.36 G=1.55 AG=0.36
+  D(A_vs_suppressors) LayerNorm   all: +0.550 [+0.509, +0.594]  retained A=0.35 G=1.55 AG=0.35
+    paired D(free) - D(final) = -0.003 [-0.008, +0.001]
+    paired D(free) - D(all) = +0.004 [-0.002, +0.009]
+done in 26s -> C:\Users\mirro\Downloads\degeneracy_series2_results\alias-gpt2-small-x21_k3
+
+===== battlestar-gpt2-small-x49_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\battlestar-gpt2-small-x49_k3 --model stanford-crfm/battlestar-gpt2-small-x49 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/149 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 149/149 [00:00<00:00, 3278.02it/s]
+Loaded pretrained model stanford-crfm/battlestar-gpt2-small-x49 into HookedTransformer
+{
+  "model": "stanford-crfm/battlestar-gpt2-small-x49",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 3.737213134765625,
+  "clean_logit_diff_ci": [
+    3.4895612868070605,
+    3.987350846290588
+  ],
+  "clean_accuracy": 0.9799999594688416,
+  "corrupt_logit_diff": -0.006164398044347763,
+  "reconstruction_max_abs_error": 2.288818359375e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(10, 7), (9, 3), (10, 8)] 
+B (backups): [(10, 9), (10, 10), (10, 3), (11, 3)] 
+S (suppressors): [(11, 1), (11, 4), (10, 6), (11, 10)] 
+top compensators when A ablated: [('L11H1', 0.805), ('L10H9', 0.497), ('L11H4', 0.165), ('L10H10', 0.108), ('L10H3', 0.042), ('L11H3', 0.008), ('L10H6', 0.006), ('L11H10', 0.004)]
+  f0=3.737  f(A lesioned)=1.888  no-compensation reference=0.029  total compensation=1.860  (check 4.1e-05)
+  direct-effect loss of A = 3.709; net compensation = 50.1% of it
+    hold_suppressors  removes +0.922 =   24.9% of loss [22.8, 26.9]  (49.6% of net compensation)
+    hold_backups      removes +0.242 =    6.5% of loss [5.5, 7.6]  (13.0% of net compensation)
+    clamp_layernorm   removes +0.018 =    0.5% of loss [0.2, 0.7]  (1.0% of net compensation)
+    hold_all_three    removes +1.527 =   41.2% of loss [39.1, 43.3]  (82.1% of net compensation)
+    other downstream  +0.332 =    9.0% of loss
+  D(A_vs_backups) LayerNorm  none: +0.093 [+0.073, +0.112]  retained A=0.51 G=0.91 AG=0.33
+  D(A_vs_backups) LayerNorm final: +0.077 [+0.057, +0.096]  retained A=0.50 G=0.88 AG=0.31
+  D(A_vs_backups) LayerNorm   all: +0.097 [+0.079, +0.114]  retained A=0.50 G=0.89 AG=0.29
+    paired D(free) - D(final) = +0.016 [+0.014, +0.019]
+    paired D(free) - D(all) = -0.004 [-0.009, +0.001]
+  D(A_vs_suppressors) LayerNorm  none: +0.245 [+0.221, +0.268]  retained A=0.51 G=1.43 AG=0.69
+  D(A_vs_suppressors) LayerNorm final: +0.251 [+0.228, +0.274]  retained A=0.50 G=1.43 AG=0.68
+  D(A_vs_suppressors) LayerNorm   all: +0.256 [+0.233, +0.280]  retained A=0.50 G=1.43 AG=0.67
+    paired D(free) - D(final) = -0.007 [-0.010, -0.004]
+    paired D(free) - D(all) = -0.012 [-0.016, -0.008]
+done in 27s -> C:\Users\mirro\Downloads\degeneracy_series2_results\battlestar-gpt2-small-x49_k3
+
+===== caprica-gpt2-small-x81_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\caprica-gpt2-small-x81_k3 --model stanford-crfm/caprica-gpt2-small-x81 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/149 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 149/149 [00:00<00:00, 3451.74it/s]
+Loaded pretrained model stanford-crfm/caprica-gpt2-small-x81 into HookedTransformer
+{
+  "model": "stanford-crfm/caprica-gpt2-small-x81",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 3.3659942150115967,
+  "clean_logit_diff_ci": [
+    3.1787958011627198,
+    3.5707576944828032
+  ],
+  "clean_accuracy": 0.9899999499320984,
+  "corrupt_logit_diff": 0.02903098799288273,
+  "reconstruction_max_abs_error": 2.288818359375e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(10, 5), (10, 1), (9, 5)] 
+B (backups): [(10, 7), (10, 9), (10, 0), (11, 8)] 
+S (suppressors): [(11, 7), (11, 1), (11, 2), (10, 11)] 
+top compensators when A ablated: [('L11H7', 1.288), ('L11H1', 0.163), ('L11H2', 0.117), ('L10H7', 0.085), ('L10H9', 0.032), ('L10H0', 0.022), ('L10H11', 0.012), ('L11H8', 0.009)]
+  f0=3.366  f(A lesioned)=1.438  no-compensation reference=-0.590  total compensation=2.029  (check 2.6e-05)
+  direct-effect loss of A = 3.956; net compensation = 51.3% of it
+    hold_suppressors  removes +1.501 =   37.9% of loss [35.4, 40.4]  (74.0% of net compensation)
+    hold_backups      removes +0.016 =    0.4% of loss [0.0, 0.8]  (0.8% of net compensation)
+    clamp_layernorm   removes +0.061 =    1.6% of loss [1.1, 2.0]  (3.0% of net compensation)
+    hold_all_three    removes +1.611 =   40.7% of loss [38.1, 43.2]  (79.4% of net compensation)
+    other downstream  +0.418 =   10.6% of loss
+  D(A_vs_backups) LayerNorm  none: +0.035 [+0.021, +0.049]  retained A=0.43 G=1.02 AG=0.41
+  D(A_vs_backups) LayerNorm final: +0.022 [+0.008, +0.036]  retained A=0.42 G=1.00 AG=0.40
+  D(A_vs_backups) LayerNorm   all: +0.043 [+0.031, +0.055]  retained A=0.41 G=1.00 AG=0.37
+    paired D(free) - D(final) = +0.013 [+0.011, +0.015]
+    paired D(free) - D(all) = -0.008 [-0.012, -0.004]
+  D(A_vs_suppressors) LayerNorm  none: +0.439 [+0.395, +0.485]  retained A=0.43 G=1.34 AG=0.32
+  D(A_vs_suppressors) LayerNorm final: +0.441 [+0.396, +0.486]  retained A=0.42 G=1.34 AG=0.32
+  D(A_vs_suppressors) LayerNorm   all: +0.432 [+0.390, +0.475]  retained A=0.41 G=1.34 AG=0.32
+    paired D(free) - D(final) = -0.002 [-0.005, +0.001]
+    paired D(free) - D(all) = +0.007 [+0.001, +0.013]
+done in 24s -> C:\Users\mirro\Downloads\degeneracy_series2_results\caprica-gpt2-small-x81_k3
+
+===== darkmatter-gpt2-small-x343_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\darkmatter-gpt2-small-x343_k3 --model stanford-crfm/darkmatter-gpt2-small-x343 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/149 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 149/149 [00:00<00:00, 3642.03it/s]
+Loaded pretrained model stanford-crfm/darkmatter-gpt2-small-x343 into HookedTransformer
+{
+  "model": "stanford-crfm/darkmatter-gpt2-small-x343",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 4.511830806732178,
+  "clean_logit_diff_ci": [
+    4.17243629848957,
+    4.889134525060653
+  ],
+  "clean_accuracy": 0.98499995470047,
+  "corrupt_logit_diff": 0.16834793984889984,
+  "reconstruction_max_abs_error": 2.8133392333984375e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(10, 0), (10, 11), (10, 2)] 
+B (backups): [(11, 4), (10, 7), (11, 2), (10, 5), (10, 9), (8, 6)] 
+S (suppressors): [(11, 7), (11, 6)] 
+top compensators when A ablated: [('L11H7', 1.251), ('L11H4', 0.106), ('L10H7', 0.094), ('L11H6', 0.08), ('L11H2', 0.079), ('L10H5', 0.034), ('L10H9', 0.03), ('L8H6', 0.014)]
+  f0=4.512  f(A lesioned)=1.519  no-compensation reference=-0.381  total compensation=1.900  (check 3.1e-05)
+  direct-effect loss of A = 4.892; net compensation = 38.8% of it
+    hold_suppressors  removes +1.370 =   28.0% of loss [25.8, 30.3]  (72.1% of net compensation)
+    hold_backups      removes +0.155 =    3.2% of loss [2.2, 4.2]  (8.2% of net compensation)
+    clamp_layernorm   removes +0.092 =    1.9% of loss [1.3, 2.4]  (4.8% of net compensation)
+    hold_all_three    removes +1.550 =   31.7% of loss [29.3, 34.1]  (81.6% of net compensation)
+    other downstream  +0.350 =    7.2% of loss
+  D(A_vs_backups) LayerNorm  none: -0.075 [-0.107, -0.043]  retained A=0.34 G=0.69 AG=0.10
+  D(A_vs_backups) LayerNorm final: -0.149 [-0.184, -0.114]  retained A=0.31 G=0.63 AG=0.09
+  D(A_vs_backups) LayerNorm   all: -0.120 [-0.150, -0.090]  retained A=0.32 G=0.62 AG=0.05
+    paired D(free) - D(final) = +0.074 [+0.066, +0.082]
+    paired D(free) - D(all) = +0.045 [+0.036, +0.054]
+  D(A_vs_suppressors) LayerNorm  none: +0.281 [+0.254, +0.307]  retained A=0.34 G=1.38 AG=0.44
+  D(A_vs_suppressors) LayerNorm final: +0.290 [+0.264, +0.315]  retained A=0.31 G=1.38 AG=0.41
+  D(A_vs_suppressors) LayerNorm   all: +0.297 [+0.273, +0.321]  retained A=0.32 G=1.38 AG=0.40
+    paired D(free) - D(final) = -0.009 [-0.012, -0.005]
+    paired D(free) - D(all) = -0.016 [-0.022, -0.011]
+done in 26s -> C:\Users\mirro\Downloads\degeneracy_series2_results\darkmatter-gpt2-small-x343_k3
+
+===== expanse-gpt2-small-x777_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\expanse-gpt2-small-x777_k3 --model stanford-crfm/expanse-gpt2-small-x777 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/149 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 149/149 [00:00<00:00, 3234.85it/s]
+Loaded pretrained model stanford-crfm/expanse-gpt2-small-x777 into HookedTransformer
+{
+  "model": "stanford-crfm/expanse-gpt2-small-x777",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 5.112687587738037,
+  "clean_logit_diff_ci": [
+    4.831682268857956,
+    5.392458015918732
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.021406278014183044,
+  "reconstruction_max_abs_error": 2.09808349609375e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(10, 11), (10, 5), (9, 7)] 
+B (backups): [(11, 7), (10, 7), (10, 8), (10, 0)] 
+S (suppressors): [(11, 2), (11, 3), (11, 9), (11, 5)] 
+top compensators when A ablated: [('L11H2', 1.255), ('L11H3', 0.435), ('L11H7', 0.399), ('L11H9', 0.255), ('L10H7', 0.204), ('L11H5', 0.17), ('L10H8', 0.128), ('L10H0', 0.081)]
+  f0=5.113  f(A lesioned)=3.820  no-compensation reference=0.349  total compensation=3.471  (check 2.7e-05)
+  direct-effect loss of A = 4.764; net compensation = 72.9% of it
+    hold_suppressors  removes +2.163 =   45.4% of loss [42.9, 48.0]  (62.3% of net compensation)
+    hold_backups      removes +0.388 =    8.1% of loss [6.9, 9.3]  (11.2% of net compensation)
+    clamp_layernorm   removes +0.365 =    7.7% of loss [6.8, 8.6]  (10.5% of net compensation)
+    hold_all_three    removes +2.909 =   61.1% of loss [58.6, 63.5]  (83.8% of net compensation)
+    other downstream  +0.562 =   11.8% of loss
+  D(A_vs_backups) LayerNorm  none: -0.035 [-0.058, -0.012]  retained A=0.75 G=0.82 AG=0.60
+  D(A_vs_backups) LayerNorm final: -0.069 [-0.092, -0.048]  retained A=0.69 G=0.79 AG=0.55
+  D(A_vs_backups) LayerNorm   all: -0.026 [-0.045, -0.009]  retained A=0.68 G=0.79 AG=0.49
+    paired D(free) - D(final) = +0.034 [+0.030, +0.039]
+    paired D(free) - D(all) = -0.008 [-0.016, -0.001]
+  D(A_vs_suppressors) LayerNorm  none: +0.378 [+0.349, +0.405]  retained A=0.75 G=1.39 AG=0.76
+  D(A_vs_suppressors) LayerNorm final: +0.388 [+0.359, +0.414]  retained A=0.69 G=1.40 AG=0.71
+  D(A_vs_suppressors) LayerNorm   all: +0.381 [+0.354, +0.406]  retained A=0.68 G=1.40 AG=0.69
+    paired D(free) - D(final) = -0.010 [-0.014, -0.006]
+    paired D(free) - D(all) = -0.003 [-0.009, +0.003]
+done in 27s -> C:\Users\mirro\Downloads\degeneracy_series2_results\expanse-gpt2-small-x777_k3
+
+===== arwen-gpt2-medium-x21_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\arwen-gpt2-medium-x21_k3 --model stanford-crfm/arwen-gpt2-medium-x21 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/293 [00:00<?, ?it/s]
+Loading weights:  90%|######### | 265/293 [00:00<00:00, 2628.12it/s]
+Loading weights: 100%|##########| 293/293 [00:00<00:00, 2420.48it/s]
+Loaded pretrained model stanford-crfm/arwen-gpt2-medium-x21 into HookedTransformer
+{
+  "model": "stanford-crfm/arwen-gpt2-medium-x21",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 5.635584354400635,
+  "clean_logit_diff_ci": [
+    5.400306279301644,
+    5.885396142005921
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.22366963326931,
+  "reconstruction_max_abs_error": 3.0040740966796875e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(19, 3), (16, 7), (18, 13)] 
+B (backups): [(20, 12), (18, 6), (20, 5), (22, 13)] 
+S (suppressors): [(20, 13), (21, 5), (17, 4), (21, 13)] 
+top compensators when A ablated: [('L20H13', 0.262), ('L20H12', 0.163), ('L21H5', 0.137), ('L18H6', 0.073), ('L20H5', 0.045), ('L22H13', 0.043), ('L17H4', 0.034), ('L21H13', 0.013)]
+  f0=5.636  f(A lesioned)=2.983  no-compensation reference=1.713  total compensation=1.270  (check 4.6e-05)
+  direct-effect loss of A = 3.922; net compensation = 32.4% of it
+    hold_suppressors  removes +0.432 =   11.0% of loss [9.2, 12.9]  (34.0% of net compensation)
+    hold_backups      removes +0.255 =    6.5% of loss [5.1, 7.9]  (20.1% of net compensation)
+    clamp_layernorm   removes +0.038 =    1.0% of loss [0.5, 1.4]  (3.0% of net compensation)
+    hold_all_three    removes +0.752 =   19.2% of loss [17.2, 21.1]  (59.2% of net compensation)
+    other downstream  +0.518 =   13.2% of loss
+  D(A_vs_backups) LayerNorm  none: +0.035 [+0.024, +0.047]  retained A=0.53 G=0.90 AG=0.39
+  D(A_vs_backups) LayerNorm final: +0.028 [+0.017, +0.040]  retained A=0.53 G=0.89 AG=0.39
+  D(A_vs_backups) LayerNorm   all: +0.022 [+0.012, +0.033]  retained A=0.52 G=0.89 AG=0.39
+    paired D(free) - D(final) = +0.007 [+0.006, +0.008]
+    paired D(free) - D(all) = +0.013 [+0.011, +0.015]
+  D(A_vs_suppressors) LayerNorm  none: +0.078 [+0.062, +0.094]  retained A=0.53 G=1.20 AG=0.65
+  D(A_vs_suppressors) LayerNorm final: +0.078 [+0.063, +0.094]  retained A=0.53 G=1.19 AG=0.64
+  D(A_vs_suppressors) LayerNorm   all: +0.090 [+0.076, +0.106]  retained A=0.52 G=1.20 AG=0.63
+    paired D(free) - D(final) = -0.000 [-0.001, +0.001]
+    paired D(free) - D(all) = -0.012 [-0.016, -0.009]
+done in 53s -> C:\Users\mirro\Downloads\degeneracy_series2_results\arwen-gpt2-medium-x21_k3
+
+===== beren-gpt2-medium-x49_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\beren-gpt2-medium-x49_k3 --model stanford-crfm/beren-gpt2-medium-x49 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/293 [00:00<?, ?it/s]
+Loading weights:  87%|########7 | 255/293 [00:00<00:00, 2531.35it/s]
+Loading weights: 100%|##########| 293/293 [00:00<00:00, 2427.37it/s]
+Loaded pretrained model stanford-crfm/beren-gpt2-medium-x49 into HookedTransformer
+{
+  "model": "stanford-crfm/beren-gpt2-medium-x49",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 4.442755222320557,
+  "clean_logit_diff_ci": [
+    4.227849905610085,
+    4.67735176205635
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.2622080445289612,
+  "reconstruction_max_abs_error": 2.7179718017578125e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(18, 10), (17, 0), (18, 12)] 
+B (backups): [(21, 6), (21, 3), (23, 11)] 
+S (suppressors): [(20, 3), (21, 5), (22, 14), (21, 13), (22, 8)] 
+top compensators when A ablated: [('L21H6', 0.675), ('L20H3', 0.568), ('L21H5', 0.263), ('L21H3', 0.062), ('L22H14', 0.053), ('L23H11', 0.03), ('L21H13', 0.008), ('L22H8', 0.006)]
+  f0=4.443  f(A lesioned)=2.798  no-compensation reference=0.983  total compensation=1.816  (check 3.3e-05)
+  direct-effect loss of A = 3.460; net compensation = 52.5% of it
+    hold_suppressors  removes +0.744 =   21.5% of loss [19.7, 23.2]  (41.0% of net compensation)
+    hold_backups      removes +0.775 =   22.4% of loss [20.8, 23.9]  (42.7% of net compensation)
+    clamp_layernorm   removes +0.083 =    2.4% of loss [1.9, 2.9]  (4.6% of net compensation)
+    hold_all_three    removes +1.703 =   49.2% of loss [46.9, 51.4]  (93.8% of net compensation)
+    other downstream  +0.113 =    3.3% of loss
+  D(A_vs_backups) LayerNorm  none: +0.158 [+0.143, +0.174]  retained A=0.63 G=0.88 AG=0.35
+  D(A_vs_backups) LayerNorm final: +0.163 [+0.148, +0.179]  retained A=0.62 G=0.89 AG=0.35
+  D(A_vs_backups) LayerNorm   all: +0.157 [+0.143, +0.172]  retained A=0.61 G=0.89 AG=0.35
+    paired D(free) - D(final) = -0.005 [-0.006, -0.004]
+    paired D(free) - D(all) = +0.001 [-0.001, +0.003]
+  D(A_vs_suppressors) LayerNorm  none: +0.200 [+0.178, +0.222]  retained A=0.63 G=1.22 AG=0.65
+  D(A_vs_suppressors) LayerNorm final: +0.194 [+0.173, +0.215]  retained A=0.62 G=1.21 AG=0.64
+  D(A_vs_suppressors) LayerNorm   all: +0.204 [+0.182, +0.225]  retained A=0.61 G=1.21 AG=0.62
+    paired D(free) - D(final) = +0.006 [+0.004, +0.007]
+    paired D(free) - D(all) = -0.004 [-0.006, -0.001]
+done in 42s -> C:\Users\mirro\Downloads\degeneracy_series2_results\beren-gpt2-medium-x49_k3
+
+===== celebrimbor-gpt2-medium-x81_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\celebrimbor-gpt2-medium-x81_k3 --model stanford-crfm/celebrimbor-gpt2-medium-x81 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/293 [00:00<?, ?it/s]
+Loading weights:  84%|########3 | 245/293 [00:00<00:00, 2379.63it/s]
+Loading weights: 100%|##########| 293/293 [00:00<00:00, 2335.16it/s]
+Loaded pretrained model stanford-crfm/celebrimbor-gpt2-medium-x81 into HookedTransformer
+{
+  "model": "stanford-crfm/celebrimbor-gpt2-medium-x81",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 4.906802654266357,
+  "clean_logit_diff_ci": [
+    4.689428182005882,
+    5.1169881104230885
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": -0.002376351272687316,
+  "reconstruction_max_abs_error": 3.528594970703125e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(20, 7), (20, 13), (18, 0)] 
+B (backups): [(19, 6), (21, 10), (19, 3), (20, 8)] 
+S (suppressors): [(23, 11), (21, 15), (22, 10), (20, 0)] 
+top compensators when A ablated: [('L19H6', 0.26), ('L23H11', 0.194), ('L21H10', 0.091), ('L21H15', 0.082), ('L19H3', 0.07), ('L22H10', 0.042), ('L20H0', 0.041), ('L20H8', 0.038)]
+  f0=4.907  f(A lesioned)=2.273  no-compensation reference=1.151  total compensation=1.123  (check 4.4e-05)
+  direct-effect loss of A = 3.756; net compensation = 29.9% of it
+    hold_suppressors  removes +0.326 =    8.7% of loss [8.0, 9.3]  (29.0% of net compensation)
+    hold_backups      removes +0.309 =    8.2% of loss [7.4, 9.0]  (27.5% of net compensation)
+    clamp_layernorm   removes +0.006 =    0.2% of loss [-0.0, 0.3]  (0.5% of net compensation)
+    hold_all_three    removes +0.699 =   18.6% of loss [17.5, 19.7]  (62.2% of net compensation)
+    other downstream  +0.424 =   11.3% of loss
+  D(A_vs_backups) LayerNorm  none: +0.083 [+0.076, +0.091]  retained A=0.46 G=0.92 AG=0.30
+  D(A_vs_backups) LayerNorm final: +0.075 [+0.067, +0.082]  retained A=0.47 G=0.91 AG=0.30
+  D(A_vs_backups) LayerNorm   all: +0.063 [+0.055, +0.069]  retained A=0.46 G=0.90 AG=0.30
+    paired D(free) - D(final) = +0.009 [+0.007, +0.010]
+    paired D(free) - D(all) = +0.021 [+0.018, +0.023]
+  D(A_vs_suppressors) LayerNorm  none: +0.080 [+0.073, +0.088]  retained A=0.46 G=1.21 AG=0.59
+  D(A_vs_suppressors) LayerNorm final: +0.082 [+0.075, +0.090]  retained A=0.47 G=1.21 AG=0.59
+  D(A_vs_suppressors) LayerNorm   all: +0.083 [+0.076, +0.091]  retained A=0.46 G=1.21 AG=0.58
+    paired D(free) - D(final) = -0.002 [-0.003, -0.001]
+    paired D(free) - D(all) = -0.003 [-0.005, -0.002]
+done in 44s -> C:\Users\mirro\Downloads\degeneracy_series2_results\celebrimbor-gpt2-medium-x81_k3
+
+===== durin-gpt2-medium-x343_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\durin-gpt2-medium-x343_k3 --model stanford-crfm/durin-gpt2-medium-x343 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/293 [00:00<?, ?it/s]
+Loading weights:  95%|#########5| 279/293 [00:00<00:00, 2764.99it/s]
+Loading weights: 100%|##########| 293/293 [00:00<00:00, 2607.74it/s]
+Loaded pretrained model stanford-crfm/durin-gpt2-medium-x343 into HookedTransformer
+{
+  "model": "stanford-crfm/durin-gpt2-medium-x343",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 4.327503681182861,
+  "clean_logit_diff_ci": [
+    4.146553659200668,
+    4.521764874815941
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.2323642075061798,
+  "reconstruction_max_abs_error": 2.3603439331054688e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(19, 14), (18, 13), (21, 11)] 
+B (backups): [(21, 5)] 
+S (suppressors): [(20, 7), (21, 8), (21, 4), (21, 1), (21, 3), (22, 7), (20, 3)] 
+top compensators when A ablated: [('L20H7', 0.266), ('L21H8', 0.239), ('L21H5', 0.044), ('L21H4', 0.017), ('L21H1', 0.013), ('L21H3', 0.01), ('L22H7', 0.01), ('L20H3', 0.005)]
+  f0=4.328  f(A lesioned)=1.396  no-compensation reference=0.834  total compensation=0.562  (check 4.8e-05)
+  direct-effect loss of A = 3.493; net compensation = 16.1% of it
+    hold_suppressors  removes +0.553 =   15.8% of loss [13.0, 18.4]  (98.4% of net compensation)
+    hold_backups      removes +0.048 =    1.4% of loss [0.8, 2.0]  (8.6% of net compensation)
+    clamp_layernorm   removes +0.010 =    0.3% of loss [0.1, 0.5]  (1.8% of net compensation)
+    hold_all_three    removes +0.616 =   17.6% of loss [14.9, 20.2]  (109.6% of net compensation)
+    other downstream  -0.054 =   -1.5% of loss
+  D(A_vs_backups) LayerNorm  none: +0.012 [+0.007, +0.018]  retained A=0.32 G=0.99 AG=0.30
+  D(A_vs_backups) LayerNorm final: +0.012 [+0.007, +0.017]  retained A=0.32 G=0.99 AG=0.30
+  D(A_vs_backups) LayerNorm   all: +0.012 [+0.007, +0.017]  retained A=0.32 G=0.99 AG=0.30
+    paired D(free) - D(final) = +0.000 [-0.000, +0.000]
+    paired D(free) - D(all) = +0.001 [-0.000, +0.001]
+  D(A_vs_suppressors) LayerNorm  none: +0.107 [+0.080, +0.136]  retained A=0.32 G=1.30 AG=0.52
+  D(A_vs_suppressors) LayerNorm final: +0.105 [+0.078, +0.133]  retained A=0.32 G=1.29 AG=0.51
+  D(A_vs_suppressors) LayerNorm   all: +0.107 [+0.081, +0.135]  retained A=0.32 G=1.29 AG=0.50
+    paired D(free) - D(final) = +0.002 [+0.001, +0.004]
+    paired D(free) - D(all) = -0.000 [-0.003, +0.003]
+done in 40s -> C:\Users\mirro\Downloads\degeneracy_series2_results\durin-gpt2-medium-x343_k3
+
+===== eowyn-gpt2-medium-x777_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\eowyn-gpt2-medium-x777_k3 --model stanford-crfm/eowyn-gpt2-medium-x777 --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/293 [00:00<?, ?it/s]
+Loading weights:  93%|#########2| 272/293 [00:00<00:00, 2710.73it/s]
+Loading weights: 100%|##########| 293/293 [00:00<00:00, 2495.10it/s]
+Loaded pretrained model stanford-crfm/eowyn-gpt2-medium-x777 into HookedTransformer
+{
+  "model": "stanford-crfm/eowyn-gpt2-medium-x777",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 5.46461820602417,
+  "clean_logit_diff_ci": [
+    5.220798674702644,
+    5.7220287086963655
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.21421273052692413,
+  "reconstruction_max_abs_error": 2.86102294921875e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(19, 9), (15, 1), (16, 12)] 
+B (backups): [(16, 8), (21, 12)] 
+S (suppressors): [(20, 4), (21, 13), (21, 10), (18, 8), (23, 8), (21, 2)] 
+top compensators when A ablated: [('L20H4', 0.297), ('L16H8', 0.262), ('L21H13', 0.215), ('L21H12', 0.04), ('L21H10', 0.035), ('L18H8', 0.016), ('L23H8', 0.013), ('L21H2', 0.012)]
+  f0=5.465  f(A lesioned)=2.616  no-compensation reference=1.620  total compensation=0.996  (check 3.2e-05)
+  direct-effect loss of A = 3.844; net compensation = 25.9% of it
+    hold_suppressors  removes +0.573 =   14.9% of loss [12.5, 17.4]  (57.6% of net compensation)
+    hold_backups      removes +0.326 =    8.5% of loss [7.5, 9.5]  (32.7% of net compensation)
+    clamp_layernorm   removes +0.038 =    1.0% of loss [0.6, 1.4]  (3.8% of net compensation)
+    hold_all_three    removes +1.025 =   26.7% of loss [24.4, 29.1]  (103.0% of net compensation)
+    other downstream  -0.029 =   -0.8% of loss
+  D(A_vs_backups) LayerNorm  none: +0.038 [+0.030, +0.046]  retained A=0.48 G=0.85 AG=0.29
+  D(A_vs_backups) LayerNorm final: +0.039 [+0.032, +0.047]  retained A=0.47 G=0.85 AG=0.29
+  D(A_vs_backups) LayerNorm   all: +0.036 [+0.029, +0.043]  retained A=0.47 G=0.85 AG=0.29
+    paired D(free) - D(final) = -0.002 [-0.003, -0.001]
+    paired D(free) - D(all) = +0.001 [-0.000, +0.003]
+  D(A_vs_suppressors) LayerNorm  none: +0.102 [+0.081, +0.123]  retained A=0.48 G=1.21 AG=0.59
+  D(A_vs_suppressors) LayerNorm final: +0.106 [+0.086, +0.127]  retained A=0.47 G=1.21 AG=0.58
+  D(A_vs_suppressors) LayerNorm   all: +0.115 [+0.095, +0.135]  retained A=0.47 G=1.21 AG=0.57
+    paired D(free) - D(final) = -0.004 [-0.006, -0.003]
+    paired D(free) - D(all) = -0.013 [-0.016, -0.009]
+done in 43s -> C:\Users\mirro\Downloads\degeneracy_series2_results\eowyn-gpt2-medium-x777_k3
+
+===== gpt-neo-125M_k3 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\gpt-neo-125M_k3 --model EleutherAI/gpt-neo-125M --auto-groups --n-lesion 3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/160 [00:00<?, ?it/s]
+Loading weights:  19%|#9        | 31/160 [00:00<00:00, 290.10it/s]
+Loading weights:  39%|###8      | 62/160 [00:00<00:00, 301.05it/s]
+Loading weights:  91%|#########1| 146/160 [00:00<00:00, 541.06it/s]
+Loading weights: 100%|##########| 160/160 [00:00<00:00, 519.47it/s]
+Loaded pretrained model EleutherAI/gpt-neo-125M into HookedTransformer
+{
+  "model": "EleutherAI/gpt-neo-125M",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 3.673959970474243,
+  "clean_logit_diff_ci": [
+    3.4687634654045105,
+    3.8914161298274994
+  ],
+  "clean_accuracy": 0.9899999499320984,
+  "corrupt_logit_diff": 0.3029267489910126,
+  "reconstruction_max_abs_error": 3.147125244140625e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(9, 4), (10, 6), (1, 0)] 
+B (backups): [] 
+S (suppressors): [(11, 6), (11, 9), (10, 2), (0, 2), (0, 9), (9, 1), (0, 5), (0, 7)] 
+top compensators when A ablated: [('L11H6', 0.722), ('L11H9', 0.027), ('L10H2', 0.025), ('L0H2', 0.019), ('L0H9', 0.016), ('L9H1', 0.015), ('L0H5', 0.011), ('L0H7', 0.011)]
+  f0=3.674  f(A lesioned)=0.591  no-compensation reference=2.440  total compensation=-1.849  (check 4.0e-05)
+  direct-effect loss of A = 1.234; net compensation = -149.8% of it
+    hold_suppressors  removes +1.086 =   88.0% of loss [73.4, 106.2]  (-58.7% of net compensation)
+    hold_backups      removes +0.000 =    0.0% of loss [0.0, 0.0]  (-0.0% of net compensation)
+    clamp_layernorm   removes -0.028 =   -2.3% of loss [-5.7, 0.1]  (1.5% of net compensation)
+    hold_all_three    removes +1.147 =   92.9% of loss [77.7, 111.4]  (-62.0% of net compensation)
+    other downstream  -2.996 = -242.7% of loss
+  D(A_vs_suppressors) LayerNorm  none: -0.474 [-0.530, -0.416]  retained A=0.16 G=-0.24 AG=-0.60
+  D(A_vs_suppressors) LayerNorm final: -0.455 [-0.515, -0.395]  retained A=0.17 G=-0.22 AG=-0.59
+  D(A_vs_suppressors) LayerNorm   all: -0.443 [-0.505, -0.380]  retained A=0.17 G=-0.17 AG=-0.56
+    paired D(free) - D(final) = -0.019 [-0.027, -0.010]
+    paired D(free) - D(all) = -0.031 [-0.052, -0.010]
+done in 24s -> C:\Users\mirro\Downloads\degeneracy_series2_results\gpt-neo-125M_k3
+
+===== gpt2-xl_k3_fp16 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\gpt2-xl_k3_fp16 --model gpt2-xl --auto-groups --n-lesion 3 --dtype float16
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/580 [00:00<?, ?it/s]
+Loading weights:   3%|3         | 20/580 [00:00<00:03, 149.66it/s]
+Loading weights:   6%|6         | 35/580 [00:00<00:05, 100.74it/s]
+Loading weights:   8%|7         | 46/580 [00:00<00:05, 89.34it/s] 
+Loading weights:  10%|9         | 57/580 [00:00<00:05, 94.50it/s]
+Loading weights:  12%|#1        | 67/580 [00:00<00:06, 82.51it/s]
+Loading weights:  13%|#3        | 76/580 [00:00<00:06, 81.33it/s]
+Loading weights:  15%|#4        | 85/580 [00:00<00:06, 81.85it/s]
+Loading weights:  16%|#6        | 94/580 [00:01<00:06, 71.37it/s]
+Loading weights:  18%|#8        | 105/580 [00:01<00:05, 80.29it/s]
+Loading weights:  20%|#9        | 114/580 [00:01<00:06, 71.50it/s]
+Loading weights:  22%|##1       | 125/580 [00:01<00:05, 78.77it/s]
+Loading weights:  23%|##3       | 134/580 [00:01<00:07, 58.48it/s]
+Loading weights:  26%|##5       | 149/580 [00:01<00:06, 71.70it/s]
+Loading weights:  28%|##7       | 162/580 [00:02<00:05, 80.94it/s]
+Loading weights:  29%|##9       | 171/580 [00:02<00:05, 80.04it/s]
+Loading weights:  31%|###1      | 180/580 [00:02<00:05, 72.51it/s]
+Loading weights:  32%|###2      | 188/580 [00:02<00:05, 74.18it/s]
+Loading weights:  34%|###3      | 196/580 [00:02<00:06, 61.71it/s]
+Loading weights:  36%|###6      | 211/580 [00:02<00:05, 70.74it/s]
+Loading weights:  38%|###7      | 220/580 [00:02<00:04, 72.17it/s]
+Loading weights:  40%|####      | 232/580 [00:03<00:04, 73.12it/s]
+Loading weights:  42%|####2     | 245/580 [00:03<00:03, 84.93it/s]
+Loading weights:  44%|####3     | 254/580 [00:03<00:03, 84.89it/s]
+Loading weights:  45%|####5     | 263/580 [00:03<00:04, 76.65it/s]
+Loading weights:  47%|####6     | 272/580 [00:03<00:04, 73.78it/s]
+Loading weights:  48%|####8     | 280/580 [00:03<00:04, 66.95it/s]
+Loading weights:  50%|#####     | 292/580 [00:03<00:03, 76.94it/s]
+Loading weights:  52%|#####2    | 304/580 [00:03<00:03, 78.39it/s]
+Loading weights:  55%|#####4    | 317/580 [00:04<00:03, 80.24it/s]
+Loading weights:  57%|#####6    | 328/580 [00:04<00:02, 84.29it/s]
+Loading weights:  58%|#####8    | 337/580 [00:04<00:02, 84.44it/s]
+Loading weights:  60%|#####9    | 346/580 [00:04<00:03, 75.15it/s]
+Loading weights:  61%|######1   | 354/580 [00:04<00:02, 75.84it/s]
+Loading weights:  62%|######2   | 362/580 [00:04<00:03, 68.07it/s]
+Loading weights:  65%|######5   | 378/580 [00:04<00:02, 88.89it/s]
+Loading weights:  67%|######6   | 388/580 [00:04<00:02, 79.32it/s]
+Loading weights:  69%|######8   | 398/580 [00:05<00:02, 75.91it/s]
+Loading weights:  70%|#######   | 408/580 [00:05<00:02, 80.07it/s]
+Loading weights:  72%|#######1  | 417/580 [00:05<00:01, 82.29it/s]
+Loading weights:  73%|#######3  | 426/580 [00:05<00:01, 82.12it/s]
+Loading weights:  75%|#######5  | 435/580 [00:05<00:01, 81.48it/s]
+Loading weights:  77%|#######6  | 444/580 [00:05<00:01, 72.90it/s]
+Loading weights:  78%|#######7  | 452/580 [00:05<00:01, 67.21it/s]
+Loading weights:  80%|########  | 464/580 [00:06<00:01, 69.20it/s]
+Loading weights:  81%|########1 | 472/580 [00:06<00:01, 63.34it/s]
+Loading weights:  83%|########3 | 484/580 [00:06<00:01, 74.38it/s]
+Loading weights:  86%|########5 | 497/580 [00:06<00:01, 77.47it/s]
+Loading weights:  88%|########7 | 508/580 [00:06<00:00, 75.40it/s]
+Loading weights:  90%|########9 | 521/580 [00:06<00:00, 87.71it/s]
+Loading weights:  92%|#########1| 531/580 [00:06<00:00, 89.08it/s]
+Loading weights:  93%|#########3| 541/580 [00:06<00:00, 79.69it/s]
+Loading weights:  95%|#########4| 550/580 [00:07<00:00, 74.93it/s]
+Loading weights:  96%|#########6| 558/580 [00:07<00:00, 73.14it/s]
+Loading weights:  98%|#########8| 569/580 [00:07<00:00, 80.10it/s]
+Loading weights: 100%|#########9| 578/580 [00:07<00:00, 47.03it/s]
+Loading weights: 100%|##########| 580/580 [00:07<00:00, 74.48it/s]
+WARNING:root:With reduced precision, it is advised to use `from_pretrained_no_processing` instead of `from_pretrained`.
+
+===== pythia-1b_k3_fp16 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\pythia-1b_k3_fp16 --model pythia-1b --auto-groups --n-lesion 3 --dtype float16
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s]
+Loading weights:   6%|6         | 12/196 [00:00<00:02, 91.39it/s]
+Loading weights:  11%|#1        | 22/196 [00:00<00:02, 71.67it/s]
+Loading weights:  26%|##5       | 50/196 [00:00<00:01, 128.11it/s]
+Loading weights:  34%|###3      | 66/196 [00:00<00:01, 122.40it/s]
+Loading weights:  45%|####5     | 89/196 [00:00<00:00, 152.68it/s]
+Loading weights:  54%|#####4    | 106/196 [00:00<00:00, 136.63it/s]
+Loading weights:  63%|######2   | 123/196 [00:00<00:00, 139.33it/s]
+Loading weights:  70%|#######   | 138/196 [00:01<00:00, 137.83it/s]
+Loading weights: 100%|##########| 196/196 [00:01<00:00, 184.95it/s]
+WARNING:root:With reduced precision, it is advised to use `from_pretrained_no_processing` instead of `from_pretrained`.
+Loaded pretrained model pythia-1b into HookedTransformer
+{
+  "model": "pythia-1b",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float16",
+  "method": "resample",
+  "clean_logit_diff": 4.11328125,
+  "clean_logit_diff_ci": [
+    3.9522431640624998,
+    4.280475585937499
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.1695556640625,
+  "reconstruction_max_abs_error": 0.014052391052246094,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(12, 1), (14, 2), (11, 5)] 
+B (backups): [(12, 0), (15, 4), (13, 3)] 
+S (suppressors): [(13, 1), (12, 5), (13, 5), (12, 3), (15, 3)] 
+top compensators when A ablated: [('L13H1', 0.661), ('L12H0', 0.327), ('L12H5', 0.012), ('L13H5', 0.007), ('L12H3', 0.002), ('L15H4', 0.002), ('L15H3', 0.002), ('L13H3', 0.001)]
+  f0=4.113  f(A lesioned)=1.457  no-compensation reference=0.910  total compensation=0.547  (check 1.7e-02)
+  direct-effect loss of A = 3.205; net compensation = 17.1% of it
+    hold_suppressors  removes +0.792 =   24.7% of loss [21.6, 27.9]  (144.7% of net compensation)
+    hold_backups      removes +0.045 =    1.4% of loss [0.3, 2.7]  (8.3% of net compensation)
+    clamp_layernorm   removes +0.011 =    0.3% of loss [0.2, 0.5]  (2.0% of net compensation)
+    hold_all_three    removes +1.119 =   34.9% of loss [31.7, 38.0]  (204.5% of net compensation)
+    other downstream  -0.572 =  -17.8% of loss
+  D(A_vs_backups) LayerNorm  none: +0.198 [+0.176, +0.221]  retained A=0.35 G=1.24 AG=0.39
+  D(A_vs_backups) LayerNorm final: +0.187 [+0.165, +0.210]  retained A=0.35 G=1.22 AG=0.39
+  D(A_vs_backups) LayerNorm   all: +0.180 [+0.159, +0.202]  retained A=0.35 G=1.21 AG=0.38
+    paired D(free) - D(final) = +0.011 [+0.009, +0.013]
+    paired D(free) - D(all) = +0.018 [+0.016, +0.021]
+  D(A_vs_suppressors) LayerNorm  none: +0.249 [+0.220, +0.279]  retained A=0.35 G=1.38 AG=0.48
+  D(A_vs_suppressors) LayerNorm final: +0.262 [+0.234, +0.292]  retained A=0.35 G=1.39 AG=0.48
+  D(A_vs_suppressors) LayerNorm   all: +0.279 [+0.251, +0.310]  retained A=0.35 G=1.41 AG=0.48
+    paired D(free) - D(final) = -0.014 [-0.016, -0.011]
+    paired D(free) - D(all) = -0.031 [-0.035, -0.027]
+done in 64s -> C:\Users\mirro\Downloads\degeneracy_series2_results\pythia-1b_k3_fp16
+
+===== pythia-1.4b_k3_fp16 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_series2_results\pythia-1.4b_k3_fp16 --model pythia-1.4b --auto-groups --n-lesion 3 --dtype float16
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]
+Loading weights:   2%|2         | 7/292 [00:00<00:04, 67.46it/s]
+Loading weights:   5%|4         | 14/292 [00:00<00:04, 60.37it/s]
+Loading weights:   9%|8         | 25/292 [00:00<00:03, 80.54it/s]
+Loading weights:  12%|#1        | 34/292 [00:00<00:03, 66.62it/s]
+Loading weights:  14%|#4        | 42/292 [00:00<00:04, 53.87it/s]
+Loading weights:  18%|#8        | 53/292 [00:00<00:03, 66.84it/s]
+Loading weights:  21%|##        | 61/292 [00:00<00:03, 69.41it/s]
+Loading weights:  24%|##3       | 69/292 [00:01<00:03, 67.67it/s]
+Loading weights:  28%|##8       | 83/292 [00:01<00:02, 79.59it/s]
+Loading weights:  32%|###2      | 94/292 [00:01<00:02, 86.81it/s]
+Loading weights:  35%|###5      | 103/292 [00:01<00:02, 74.73it/s]
+Loading weights: 100%|##########| 292/292 [00:01<00:00, 202.11it/s]
+WARNING:root:With reduced precision, it is advised to use `from_pretrained_no_processing` instead of `from_pretrained`.
+Loaded pretrained model pythia-1.4b into HookedTransformer
+{
+  "model": "pythia-1.4b",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float16",
+  "method": "resample",
+  "clean_logit_diff": 3.9765625,
+  "clean_logit_diff_ci": [
+    3.822798828125,
+    4.137072265625
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.0596923828125,
+  "reconstruction_max_abs_error": 0.017325878143310547,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(13, 1), (10, 7), (15, 15)] 
+B (backups): [(14, 6), (11, 15)] 
+S (suppressors): [(12, 7), (20, 1), (14, 14), (13, 3), (11, 2), (14, 12)] 
+top compensators when A ablated: [('L12H7', 0.539), ('L20H1', 0.201), ('L14H6', 0.173), ('L14H14', 0.144), ('L13H3', 0.094), ('L11H2', 0.081), ('L11H15', 0.065), ('L14H12', 0.062)]
+  f0=3.977  f(A lesioned)=2.133  no-compensation reference=1.812  total compensation=0.321  (check 1.5e-02)
+  direct-effect loss of A = 2.165; net compensation = 14.8% of it
+    hold_suppressors  removes +3.127 =  144.5% of loss [130.7, 160.2]  (974.2% of net compensation)
+    hold_backups      removes +0.222 =   10.3% of loss [7.8, 12.9]  (69.1% of net compensation)
+    clamp_layernorm   removes +0.090 =    4.2% of loss [-2.8, 11.7]  (28.1% of net compensation)
+    hold_all_three    removes +3.568 =  164.8% of loss [147.9, 183.9]  (1111.7% of net compensation)
+    other downstream  -3.248 = -150.0% of loss
+  D(A_vs_backups) LayerNorm  none: +0.045 [+0.027, +0.064]  retained A=0.54 G=0.96 AG=0.46
+  D(A_vs_backups) LayerNorm final: +0.038 [+0.020, +0.057]  retained A=0.53 G=0.95 AG=0.45
+  D(A_vs_backups) LayerNorm   all: +0.023 [-0.023, +0.065]  retained A=0.51 G=0.95 AG=0.44
+    paired D(free) - D(final) = +0.007 [+0.005, +0.009]
+    paired D(free) - D(all) = +0.022 [-0.020, +0.068]
+  D(A_vs_suppressors) LayerNorm  none: +0.713 [+0.664, +0.762]  retained A=0.54 G=1.49 AG=0.32
+  D(A_vs_suppressors) LayerNorm final: +0.768 [+0.714, +0.823]  retained A=0.53 G=1.55 AG=0.32
+  D(A_vs_suppressors) LayerNorm   all: +0.902 [+0.822, +0.974]  retained A=0.51 G=1.69 AG=0.30
+    paired D(free) - D(final) = -0.056 [-0.064, -0.047]
+    paired D(free) - D(all) = -0.189 [-0.243, -0.135]
+done in 133s -> C:\Users\mirro\Downloads\degeneracy_series2_results\pythia-1.4b_k3_fp16
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.summarize C:\Users\mirro\Downloads\degeneracy_series2_results
+                     condition    f0  accuracy  retained_after_A  direct_effect_loss  net_compensation  share_hold_suppressors  share_hold_backups  share_clamp_layernorm  share_other_downstream  D_backups  D_backups_drop_LNclamp
+       alias-gpt2-small-x21_k3 3.673     0.985             0.372               4.599             0.499                   0.458               0.000                  0.014                   0.045     -0.004                  -0.004
+      arwen-gpt2-medium-x21_k3 5.636     1.000             0.529               3.922             0.324                   0.110               0.065                  0.010                   0.132      0.035                   0.013
+  battlestar-gpt2-small-x49_k3 3.737     0.980             0.505               3.709             0.501                   0.249               0.065                  0.005                   0.090      0.093                  -0.004
+      beren-gpt2-medium-x49_k3 4.443     1.000             0.630               3.460             0.525                   0.215               0.224                  0.024                   0.033      0.158                   0.001
+     caprica-gpt2-small-x81_k3 3.366     0.990             0.427               3.956             0.513                   0.379               0.004                  0.016                   0.106      0.035                  -0.008
+celebrimbor-gpt2-medium-x81_k3 4.907     1.000             0.463               3.756             0.299                   0.087               0.082                  0.002                   0.113      0.083                   0.021
+ darkmatter-gpt2-small-x343_k3 4.512     0.985             0.337               4.892             0.388                   0.280               0.032                  0.019                   0.072     -0.075                   0.045
+     durin-gpt2-medium-x343_k3 4.328     1.000             0.323               3.493             0.161                   0.158               0.014                  0.003                  -0.015      0.012                   0.001
+     eowyn-gpt2-medium-x777_k3 5.465     1.000             0.479               3.844             0.259                   0.149               0.085                  0.010                  -0.008      0.038                   0.001
+    expanse-gpt2-small-x777_k3 5.113     1.000             0.747               4.764             0.729                   0.454               0.081                  0.077                   0.118     -0.035                  -0.008
+               gpt-neo-125M_k3 3.674     0.990             0.161               1.234            -1.498                   0.880               0.000                 -0.023                  -2.427        NaN                     NaN
+           pythia-1.4b_k3_fp16 3.977     1.000             0.536               2.165             0.148                   1.445               0.103                  0.042                  -1.500      0.045                   0.022
+             pythia-1b_k3_fp16 4.113     1.000             0.354               3.203             0.171                   0.247               0.014                  0.003                  -0.179      0.198                   0.018
+
+groups:
+                     condition suppressor_select                    A                                suppressors                            backups
+       alias-gpt2-small-x21_k3      compensators  L10H10 L10H4 L10H11       L11H11 L11H6 L11H9 L11H3 L11H4 L11H8                        L10H7 L10H0
+      arwen-gpt2-medium-x21_k3      compensators   L19H3 L16H7 L18H13                  L20H13 L21H5 L17H4 L21H13          L20H12 L18H6 L20H5 L22H13
+  battlestar-gpt2-small-x49_k3      compensators     L10H7 L9H3 L10H8                   L11H1 L11H4 L10H6 L11H10           L10H9 L10H10 L10H3 L11H3
+      beren-gpt2-medium-x49_k3      compensators  L18H10 L17H0 L18H12            L20H3 L21H5 L22H14 L21H13 L22H8                 L21H6 L21H3 L23H11
+     caprica-gpt2-small-x81_k3      compensators     L10H5 L10H1 L9H5                   L11H7 L11H1 L11H2 L10H11            L10H7 L10H9 L10H0 L11H8
+celebrimbor-gpt2-medium-x81_k3      compensators   L20H7 L20H13 L18H0                 L23H11 L21H15 L22H10 L20H0           L19H6 L21H10 L19H3 L20H8
+ darkmatter-gpt2-small-x343_k3      compensators   L10H0 L10H11 L10H2                                L11H7 L11H6 L11H4 L10H7 L11H2 L10H5 L10H9 L8H6
+     durin-gpt2-medium-x343_k3      compensators L19H14 L18H13 L21H11  L20H7 L21H8 L21H4 L21H1 L21H3 L22H7 L20H3                              L21H5
+     eowyn-gpt2-medium-x777_k3      compensators   L19H9 L15H1 L16H12      L20H4 L21H13 L21H10 L18H8 L23H8 L21H2                       L16H8 L21H12
+    expanse-gpt2-small-x777_k3      compensators    L10H11 L10H5 L9H7                    L11H2 L11H3 L11H9 L11H5            L11H7 L10H7 L10H8 L10H0
+               gpt-neo-125M_k3      compensators      L9H4 L10H6 L1H0 L11H6 L11H9 L10H2 L0H2 L0H9 L9H1 L0H5 L0H7                                   
+           pythia-1.4b_k3_fp16      compensators   L13H1 L10H7 L15H15      L12H7 L20H1 L14H14 L13H3 L11H2 L14H12                       L14H6 L11H15
+             pythia-1b_k3_fp16      compensators    L12H1 L14H2 L11H5              L13H1 L12H5 L13H5 L12H3 L15H3                  L12H0 L15H4 L13H3
+
+exit codes: {"alias-gpt2-small-x21_k3": 0, "battlestar-gpt2-small-x49_k3": 0, "caprica-gpt2-small-x81_k3": 0, "darkmatter-gpt2-small-x343_k3": 0, "expanse-gpt2-small-x777_k3": 0, "arwen-gpt2-medium-x21_k3": 0, "beren-gpt2-medium-x49_k3": 0, "celebrimbor-gpt2-medium-x81_k3": 0, "durin-gpt2-medium-x343_k3": 0, "eowyn-gpt2-medium-x777_k3": 0, "gpt-neo-125M_k3": 0, "gpt2-xl_k3_fp16": 3221225477, "pythia-1b_k3_fp16": 0, "pythia-1.4b_k3_fp16": 0}

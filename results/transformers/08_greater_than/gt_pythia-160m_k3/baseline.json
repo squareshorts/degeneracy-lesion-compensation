@@ -1,0 +1,22 @@
+{
+  "model": "pythia-160m",
+  "n_prompts": 200,
+  "seed": 0,
+  "task": "greater-than",
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 3.1367645263671875,
+  "clean_logit_diff_ci": [
+    2.893767194069922,
+    3.3794215402081607
+  ],
+  "clean_accuracy": 0.9399999976158142,
+  "corrupt_logit_diff": -1.6706370115280151,
+  "reconstruction_max_abs_error": 1.049041748046875e-05,
+  "example_prompt": "The tour lasted from the year 1559 to the year 15",
+  "example_corrupt": "The tour lasted from the year 1501 to the year 15"
+}

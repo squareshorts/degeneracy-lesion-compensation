@@ -1,0 +1,244 @@
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe tests/test_toy.py
+ok test_logit_diff_reconstruction_is_exact
+ok test_self_repair_decomposition_closes
+ok test_frozen_final_layernorm_removes_ln_term
+ok test_resampling_from_clean_is_a_no_op
+ok test_synergy_symmetry_and_empty_set
+ok test_budget_reference_is_reproduced_by_holding_everything_downstream
+
+===== gpt2_seed1 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --seed 1 --templates main --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\gpt2_seed1 --model gpt2
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  13%|#2        | 19/148 [00:00<00:00, 183.45it/s]
+Loading weights:  36%|###5      | 53/148 [00:00<00:00, 271.06it/s]
+Loading weights:  55%|#####4    | 81/148 [00:00<00:00, 237.48it/s]
+Loading weights: 100%|##########| 148/148 [00:00<00:00, 431.79it/s]
+Loaded pretrained model gpt2 into HookedTransformer
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 1,
+  "templates": "main",
+  "method": "resample",
+  "clean_logit_diff": 3.8060622215270996,
+  "clean_logit_diff_ci": [
+    3.5595202412605285,
+    4.062292564868927
+  ],
+  "clean_accuracy": 0.9900000095367432,
+  "corrupt_logit_diff": 0.07327554374933243,
+  "reconstruction_max_abs_error": 6.4373016357421875e-06,
+  "example_prompt": "When Kate and Linda went to the restaurant, Linda gave a letter to",
+  "example_corrupt": "When David and Dennis went to the restaurant, Eric gave a letter to"
+}
+A (lesioned): [(9, 9), (9, 6), (10, 0)] 
+B (backups): [(10, 10), (10, 6), (10, 2), (10, 1), (11, 2), (9, 7), (9, 0), (11, 9)] 
+S (suppressors): [(10, 7), (11, 10)] 
+top compensators when A ablated: [('L10H7', 2.181), ('L11H2', 0.708), ('L10H10', 0.703), ('L10H2', 0.579), ('L10H6', 0.387), ('L10H1', 0.233), ('L11H9', 0.105), ('L11H6', 0.097)]
+  f0=3.806  f(A lesioned)=3.765  no-compensation reference=-1.299  total compensation=5.064  (check 9.5e-06)
+    hold_suppressors  removes +2.957 =  58.4% [56.4, 60.5]
+    hold_backups      removes +1.784 =  35.2% [33.0, 37.3]
+    clamp_layernorm   removes +0.385 =   7.6% [6.9, 8.4]
+    hold_all_three    removes +5.380 = 106.3% [105.1, 107.4]
+  D(A_vs_backups) LayerNorm  none: +0.538 [+0.488, +0.590]  retained A=0.99 G=0.95 AG=0.40
+  D(A_vs_backups) LayerNorm final: +0.484 [+0.438, +0.531]  retained A=0.93 G=0.92 AG=0.37
+  D(A_vs_backups) LayerNorm   all: +0.462 [+0.420, +0.506]  retained A=0.89 G=0.92 AG=0.35
+    paired D(free) - D(final) = +0.054 [+0.047, +0.061]
+    paired D(free) - D(all) = +0.077 [+0.065, +0.088]
+  D(A_vs_suppressors) LayerNorm  none: +0.638 [+0.604, +0.673]  retained A=0.99 G=1.91 AG=1.26
+  D(A_vs_suppressors) LayerNorm final: +0.710 [+0.672, +0.749]  retained A=0.93 G=1.98 AG=1.19
+  D(A_vs_suppressors) LayerNorm   all: +0.766 [+0.727, +0.808]  retained A=0.89 G=1.98 AG=1.10
+    paired D(free) - D(final) = -0.072 [-0.080, -0.063]
+    paired D(free) - D(all) = -0.128 [-0.142, -0.115]
+done in 76s -> C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\gpt2_seed1
+
+===== gpt2_seed2 =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --seed 2 --templates main --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\gpt2_seed2 --model gpt2
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  13%|#2        | 19/148 [00:00<00:00, 185.85it/s]
+Loading weights:  28%|##7       | 41/148 [00:00<00:00, 187.00it/s]
+Loading weights:  41%|####      | 60/148 [00:00<00:00, 184.31it/s]
+Loading weights: 100%|##########| 148/148 [00:00<00:00, 444.27it/s]
+Loaded pretrained model gpt2 into HookedTransformer
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 2,
+  "templates": "main",
+  "method": "resample",
+  "clean_logit_diff": 3.653869390487671,
+  "clean_logit_diff_ci": [
+    3.398470368862152,
+    3.9306360747814173
+  ],
+  "clean_accuracy": 0.9950000047683716,
+  "corrupt_logit_diff": -0.0031193066388368607,
+  "reconstruction_max_abs_error": 9.775161743164062e-06,
+  "example_prompt": "When Anne and George went to the store, George gave a book to",
+  "example_corrupt": "When Steven and Vincent went to the store, Carol gave a book to"
+}
+A (lesioned): [(9, 9), (9, 6), (10, 0)] 
+B (backups): [(10, 10), (10, 6), (10, 2), (10, 1), (11, 2), (9, 7), (9, 0), (11, 9)] 
+S (suppressors): [(10, 7), (11, 10)] 
+top compensators when A ablated: [('L10H7', 2.221), ('L10H10', 0.731), ('L10H2', 0.581), ('L11H2', 0.567), ('L10H6', 0.365), ('L10H1', 0.238), ('L11H9', 0.093), ('L11H6', 0.084)]
+  f0=3.654  f(A lesioned)=3.465  no-compensation reference=-1.461  total compensation=4.927  (check 9.1e-06)
+    hold_suppressors  removes +2.986 =  60.6% [58.6, 62.8]
+    hold_backups      removes +1.574 =  31.9% [29.8, 34.1]
+    clamp_layernorm   removes +0.345 =   7.0% [6.3, 7.8]
+    hold_all_three    removes +5.270 = 107.0% [105.7, 108.3]
+  D(A_vs_backups) LayerNorm  none: +0.499 [+0.452, +0.548]  retained A=0.95 G=0.94 AG=0.39
+  D(A_vs_backups) LayerNorm final: +0.448 [+0.405, +0.493]  retained A=0.89 G=0.92 AG=0.36
+  D(A_vs_backups) LayerNorm   all: +0.429 [+0.390, +0.471]  retained A=0.85 G=0.92 AG=0.34
+    paired D(free) - D(final) = +0.051 [+0.044, +0.060]
+    paired D(free) - D(all) = +0.070 [+0.059, +0.083]
+  D(A_vs_suppressors) LayerNorm  none: +0.675 [+0.637, +0.712]  retained A=0.95 G=1.95 AG=1.22
+  D(A_vs_suppressors) LayerNorm final: +0.751 [+0.710, +0.789]  retained A=0.89 G=2.02 AG=1.16
+  D(A_vs_suppressors) LayerNorm   all: +0.808 [+0.766, +0.848]  retained A=0.85 G=2.03 AG=1.07
+    paired D(free) - D(final) = -0.076 [-0.083, -0.069]
+    paired D(free) - D(all) = -0.133 [-0.145, -0.122]
+done in 77s -> C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\gpt2_seed2
+
+===== gpt2_heldout =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --seed 0 --templates heldout --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\gpt2_heldout --model gpt2
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  14%|#4        | 21/148 [00:00<00:00, 203.74it/s]
+Loading weights:  28%|##8       | 42/148 [00:00<00:00, 198.02it/s]
+Loading weights:  42%|####1     | 62/148 [00:00<00:00, 191.17it/s]
+Loading weights: 100%|##########| 148/148 [00:00<00:00, 462.00it/s]
+Loaded pretrained model gpt2 into HookedTransformer
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\mirro\Downloads\degeneracy_ioi\degeneracy_ioi\run_ioi.py", line 276, in <module>
+    main()
+  File "C:\Users\mirro\Downloads\degeneracy_ioi\degeneracy_ioi\run_ioi.py", line 141, in main
+    ds = make_ioi_dataset(model, args.n_prompts, seed=args.seed,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirro\Downloads\degeneracy_ioi\degeneracy_ioi\ioi_data.py", line 128, in make_ioi_dataset
+    raise RuntimeError(f"length mismatch:\n  {clean}\n  {corrupt}")
+RuntimeError: length mismatch:
+  Jessica and Raymond were thinking about going to the office. Jessica wanted to give a apple to
+  Donna and Kyle were thinking about going to the office. Sandra wanted to give a apple to
+
+===== gpt2-medium =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --seed 0 --templates main --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\gpt2-medium --model gpt2-medium
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]
+Loading weights:   4%|4         | 13/292 [00:00<00:02, 124.98it/s]
+Loading weights:   9%|8         | 26/292 [00:00<00:02, 95.95it/s] 
+Loading weights:  14%|#3        | 40/292 [00:00<00:02, 100.31it/s]
+Loading weights:  22%|##2       | 65/292 [00:00<00:01, 141.58it/s]
+Loading weights:  27%|##7       | 80/292 [00:00<00:01, 138.18it/s]
+Loading weights:  33%|###2      | 95/292 [00:00<00:01, 137.34it/s]
+Loading weights:  37%|###7      | 109/292 [00:00<00:01, 100.88it/s]
+Loading weights: 100%|##########| 292/292 [00:00<00:00, 302.13it/s]
+Loaded pretrained model gpt2-medium into HookedTransformer
+{
+  "model": "gpt2-medium",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "method": "resample",
+  "clean_logit_diff": 4.284491539001465,
+  "clean_logit_diff_ci": [
+    4.103014619469643,
+    4.473986603260041
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.12086696922779083,
+  "reconstruction_max_abs_error": 8.58306884765625e-06,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(15, 14), (19, 1), (16, 15)] 
+B (backups): [(17, 4), (19, 13), (18, 12)] 
+S (suppressors): [(17, 12), (23, 3), (22, 5), (22, 14), (23, 0)] 
+top compensators when A ablated: [('L17H12', 0.295), ('L23H3', 0.172), ('L22H5', 0.105), ('L17H4', 0.103), ('L19H13', 0.048), ('L22H14', 0.044), ('L18H12', 0.039), ('L23H0', 0.031)]
+  f0=4.284  f(A lesioned)=2.414  no-compensation reference=2.297  total compensation=0.117  (check 7.9e-06)
+    hold_suppressors  removes +1.340 = 1144.9% [672.9, 3234.8]
+    hold_backups      removes +0.102 =  86.9% [51.5, 235.7]
+    clamp_layernorm   removes +0.035 =  29.8% [16.8, 80.4]
+    hold_all_three    removes +1.564 = 1336.5% [781.7, 3793.8]
+  D(A_vs_backups) LayerNorm  none: +0.057 [+0.050, +0.064]  retained A=0.56 G=0.97 AG=0.48
+  D(A_vs_backups) LayerNorm final: +0.048 [+0.041, +0.055]  retained A=0.56 G=0.96 AG=0.47
+  D(A_vs_backups) LayerNorm   all: +0.047 [+0.040, +0.054]  retained A=0.56 G=0.96 AG=0.46
+    paired D(free) - D(final) = +0.008 [+0.007, +0.010]
+    paired D(free) - D(all) = +0.009 [+0.008, +0.011]
+  D(A_vs_suppressors) LayerNorm  none: +0.239 [+0.219, +0.260]  retained A=0.56 G=1.67 AG=1.00
+  D(A_vs_suppressors) LayerNorm final: +0.264 [+0.243, +0.286]  retained A=0.56 G=1.70 AG=0.99
+  D(A_vs_suppressors) LayerNorm   all: +0.268 [+0.247, +0.289]  retained A=0.56 G=1.70 AG=0.99
+    paired D(free) - D(final) = -0.025 [-0.029, -0.022]
+    paired D(free) - D(all) = -0.029 [-0.033, -0.025]
+done in 353s -> C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\gpt2-medium
+
+===== pythia-160m =====
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.run_ioi --n-prompts 200 --seed 0 --templates main --no-pairwise --out C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\pythia-160m --model pythia-160m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  61%|######1   | 91/148 [00:00<00:00, 843.52it/s]
+Loading weights: 100%|##########| 148/148 [00:00<00:00, 905.59it/s]
+Loaded pretrained model pythia-160m into HookedTransformer
+{
+  "model": "pythia-160m",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "method": "resample",
+  "clean_logit_diff": 4.826870918273926,
+  "clean_logit_diff_ci": [
+    4.454277227163314,
+    5.210163947105407
+  ],
+  "clean_accuracy": 0.9449999928474426,
+  "corrupt_logit_diff": 0.11642877757549286,
+  "reconstruction_max_abs_error": 1.71661376953125e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(8, 10), (8, 9), (8, 2)] 
+B (backups): [(10, 1), (9, 7), (8, 8)] 
+S (suppressors): [(9, 5), (9, 1), (10, 2), (11, 5), (11, 10)] 
+top compensators when A ablated: [('L9H5', 0.782), ('L9H1', 0.564), ('L10H2', 0.097), ('L10H1', 0.081), ('L9H7', 0.018), ('L11H5', 0.018), ('L11H10', 0.015), ('L8H8', 0.01)]
+  f0=4.827  f(A lesioned)=1.766  no-compensation reference=0.892  total compensation=0.874  (check 1.8e-05)
+    hold_suppressors  removes +2.288 = 261.8% [225.5, 313.2]
+    hold_backups      removes +0.099 =  11.3% [4.8, 17.5]
+    clamp_layernorm   removes +0.146 =  16.7% [13.4, 20.4]
+    hold_all_three    removes +2.136 = 244.5% [212.7, 288.8]
+  D(A_vs_backups) LayerNorm  none: +0.099 [+0.082, +0.116]  retained A=0.37 G=1.00 AG=0.27
+  D(A_vs_backups) LayerNorm final: +0.080 [+0.064, +0.096]  retained A=0.35 G=0.99 AG=0.25
+  D(A_vs_backups) LayerNorm   all: +0.074 [+0.058, +0.089]  retained A=0.34 G=0.98 AG=0.24
+    paired D(free) - D(final) = +0.019 [+0.016, +0.022]
+    paired D(free) - D(all) = +0.025 [+0.021, +0.029]
+  D(A_vs_suppressors) LayerNorm  none: +0.330 [+0.299, +0.361]  retained A=0.37 G=1.20 AG=0.23
+  D(A_vs_suppressors) LayerNorm final: +0.345 [+0.313, +0.376]  retained A=0.35 G=1.21 AG=0.22
+  D(A_vs_suppressors) LayerNorm   all: +0.350 [+0.317, +0.383]  retained A=0.34 G=1.22 AG=0.21
+    paired D(free) - D(final) = -0.014 [-0.018, -0.011]
+    paired D(free) - D(all) = -0.020 [-0.025, -0.014]
+done in 250s -> C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558\pythia-160m
+
+$ C:\Users\mirro\AppData\Local\Programs\Python\Python312\python.exe -m degeneracy_ioi.summarize C:\Users\mirro\Downloads\degeneracy_replication_20261125_1558
+  condition    f0  accuracy  retained_after_A  compensation_over_f0  share_hold_suppressors  share_hold_backups  share_clamp_layernorm  share_hold_all_three  D_backups  D_backups_drop_LNclamp
+gpt2-medium 4.284     1.000             0.563                 0.027                  11.449               0.869                  0.298                13.365      0.057                   0.009
+ gpt2_seed1 3.806     0.990             0.989                 1.330                   0.584               0.352                  0.076                 1.063      0.538                   0.077
+ gpt2_seed2 3.654     0.995             0.948                 1.348                   0.606               0.319                  0.070                 1.070      0.499                   0.070
+pythia-160m 4.827     0.945             0.366                 0.181                   2.618               0.113                  0.167                 2.445      0.099                   0.025
+
+groups:
+  condition                   A                     suppressors                                        backups
+gpt2-medium L15H14 L19H1 L16H15 L17H12 L23H3 L22H5 L22H14 L23H0                            L17H4 L19H13 L18H12
+ gpt2_seed1     L9H9 L9H6 L10H0                    L10H7 L11H10 L10H10 L10H6 L10H2 L10H1 L11H2 L9H7 L9H0 L11H9
+ gpt2_seed2     L9H9 L9H6 L10H0                    L10H7 L11H10 L10H10 L10H6 L10H2 L10H1 L11H2 L9H7 L9H0 L11H9
+pythia-160m     L8H10 L8H9 L8H2    L9H5 L9H1 L10H2 L11H5 L11H10                                L10H1 L9H7 L8H8
+
+exit codes: {"gpt2_seed1": 0, "gpt2_seed2": 0, "gpt2_heldout": 1, "gpt2-medium": 0, "pythia-160m": 0}

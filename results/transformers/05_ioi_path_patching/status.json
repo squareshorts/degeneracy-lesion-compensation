@@ -1,0 +1,9 @@
+{
+  "gpt2_seed0": 0,
+  "gpt2_seed1": 0,
+  "gpt2_blind": 0,
+  "gpt2-medium": 0,
+  "gpt2-medium_blind": 0,
+  "pythia-160m": 0,
+  "pythia-160m_blind": 0
+}

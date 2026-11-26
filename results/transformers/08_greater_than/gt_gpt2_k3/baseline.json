@@ -1,0 +1,22 @@
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 0,
+  "task": "greater-than",
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 3.648890256881714,
+  "clean_logit_diff_ci": [
+    3.386327968046069,
+    3.910014466002583
+  ],
+  "clean_accuracy": 0.9799999594688416,
+  "corrupt_logit_diff": -1.6032432317733765,
+  "reconstruction_max_abs_error": 1.436471939086914e-05,
+  "example_prompt": "The tour lasted from the year 1559 to the year 15",
+  "example_corrupt": "The tour lasted from the year 1501 to the year 15"
+}

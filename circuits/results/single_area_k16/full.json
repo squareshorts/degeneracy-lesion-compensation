@@ -1,0 +1,5682 @@
+{
+ "drop00_seed0_k8": {
+  "k": 8,
+  "f0": 0.9995552897453308,
+  "f_lesion": 0.6045414209365845,
+  "f_direct": 0.7446303367614746,
+  "direct_loss": 0.2549248933792114,
+  "net_compensation": -0.5495302677154541,
+  "net_compensation_ci": [
+   -0.5792368430221267,
+   -0.5238846336322189
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.14047245681285858,
+    "ci": [
+     -0.16215291996921097,
+     -0.1216911987249017
+    ]
+   },
+   "backups": {
+    "value": -0.7427490949630737,
+    "ci": [
+     -0.7795577969159099,
+     -0.7103898596195434
+    ]
+   },
+   "normalization": {
+    "value": 0.15435250103473663,
+    "ci": [
+     0.1458254026704306,
+     0.1644974698903033
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.2291354537010193,
+   "backups": -0.9330182075500488,
+   "normalization": 0.15435248613357544
+  },
+  "current_attribution": {
+   "excitation": -1.941801011473183,
+   "disinhibition": 1.2535543018005906,
+   "threshold_residual": -0.015635817484737885,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 2.2669169930100708e-07,
+  "hold_inhibition": {
+   "f": -2.7648638586952323e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.183704674243927
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.04885946586728096,
+   "inh_input_to_E_change_frac": -0.2411431074142456
+  },
+  "degeneracy": {
+   "D": -0.07327207922935486,
+   "D_ci": [
+    -0.0759571572225541,
+    -0.07071838734578341
+   ],
+   "retained_A": 0.604810357093811,
+   "retained_B": 0.7899404168128967,
+   "retained_AB": 0.468022882938385
+  },
+  "participation_ratio": 0.5446106791496277,
+  "balance": {
+   "rate_E": 0.1517914980649948,
+   "rate_I": 0.18178336322307587,
+   "inh_over_exc_input": 1.1570563316345215,
+   "ei_input_corr": 0.8464511632919312
+  },
+  "lesioned_units": [
+   45,
+   75,
+   149,
+   86,
+   138,
+   9,
+   41,
+   147
+  ]
+ },
+ "drop00_seed0_k16": {
+  "k": 16,
+  "f0": 0.9995552897453308,
+  "f_lesion": 0.38762593269348145,
+  "f_direct": 0.5605626106262207,
+  "direct_loss": 0.4389926493167877,
+  "net_compensation": -0.3939397633075714,
+  "net_compensation_ci": [
+   -0.4224610075262253,
+   -0.3683613923358374
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.04747828468680382,
+    "ci": [
+     -0.05783408850359746,
+     -0.03735468123919409
+    ]
+   },
+   "backups": {
+    "value": -0.5695298910140991,
+    "ci": [
+     -0.6041928474404444,
+     -0.5384852976781623
+    ]
+   },
+   "normalization": {
+    "value": 0.09231732040643692,
+    "ci": [
+     0.08612457372430835,
+     0.09908276250601183
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.2025175392627716,
+   "backups": -0.6887746453285217,
+   "normalization": 0.09231732040643692
+  },
+  "current_attribution": {
+   "excitation": -1.4282336180034567,
+   "disinhibition": 0.9553006558182133,
+   "threshold_residual": -0.013324154511268012,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.2982503062051194e-08,
+  "hold_inhibition": {
+   "f": -2.7648638586952323e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.183704674243927
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.0742577537894249,
+   "inh_input_to_E_change_frac": -0.36619675159454346
+  },
+  "degeneracy": {
+   "D": -0.1197962760925293,
+   "D_ci": [
+    -0.12439581494405866,
+    -0.1151736535122618
+   ],
+   "retained_A": 0.38779839873313904,
+   "retained_B": 0.7675390839576721,
+   "retained_AB": 0.27513375878334045
+  },
+  "participation_ratio": 0.5446106791496277,
+  "balance": {
+   "rate_E": 0.1517914980649948,
+   "rate_I": 0.18178336322307587,
+   "inh_over_exc_input": 1.1570563316345215,
+   "ei_input_corr": 0.8464511632919312
+  },
+  "lesioned_units": [
+   45,
+   75,
+   149,
+   86,
+   138,
+   9,
+   41,
+   147,
+   142,
+   13,
+   104,
+   145,
+   107,
+   76,
+   126,
+   125
+  ]
+ },
+ "drop00_seed0_k32": {
+  "k": 32,
+  "f0": 0.9995552897453308,
+  "f_lesion": 0.11142915487289429,
+  "f_direct": 0.2787579596042633,
+  "direct_loss": 0.7207973003387451,
+  "net_compensation": -0.2321440726518631,
+  "net_compensation_ci": [
+   -0.25265457949573045,
+   -0.21311141765824843
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.0653599202632904,
+    "ci": [
+     0.05713713683528975,
+     0.0734054176071262
+    ]
+   },
+   "backups": {
+    "value": -0.4915297031402588,
+    "ci": [
+     -0.5213507434696946,
+     -0.4632912973913411
+    ]
+   },
+   "normalization": {
+    "value": 0.02751845493912697,
+    "ci": [
+     0.0252292193317891,
+     0.029959790001485364
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.23145270347595215,
+   "backups": -0.4911152124404907,
+   "normalization": 0.02751845493912697
+  },
+  "current_attribution": {
+   "excitation": -0.898171433788154,
+   "disinhibition": 0.661756100981628,
+   "threshold_residual": -0.023247234530105586,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.97456415557329e-08,
+  "hold_inhibition": {
+   "f": -2.7648638586952323e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.183704674243927
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.12403354048728943,
+   "inh_input_to_E_change_frac": -0.6094335317611694
+  },
+  "degeneracy": {
+   "D": -0.11977607756853104,
+   "D_ci": [
+    -0.13515132198307767,
+    -0.10480018825097795
+   ],
+   "retained_A": 0.11147873103618622,
+   "retained_B": 0.8565251231193542,
+   "retained_AB": 0.0877799540758133
+  },
+  "participation_ratio": 0.5446106791496277,
+  "balance": {
+   "rate_E": 0.1517914980649948,
+   "rate_I": 0.18178336322307587,
+   "inh_over_exc_input": 1.1570563316345215,
+   "ei_input_corr": 0.8464511632919312
+  },
+  "lesioned_units": [
+   45,
+   75,
+   149,
+   86,
+   138,
+   9,
+   41,
+   147,
+   142,
+   13,
+   104,
+   145,
+   107,
+   76,
+   126,
+   125,
+   82,
+   37,
+   79,
+   116,
+   119,
+   113,
+   144,
+   60,
+   56,
+   2,
+   72,
+   8,
+   74,
+   154,
+   136,
+   83
+  ]
+ },
+ "drop00_seed1_k8": {
+  "k": 8,
+  "f0": 0.9894660711288452,
+  "f_lesion": 0.335793673992157,
+  "f_direct": 0.6484108567237854,
+  "direct_loss": 0.3410552144050598,
+  "net_compensation": -0.9166175723075867,
+  "net_compensation_ci": [
+   -0.970854894345254,
+   -0.8646149566296952
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.07351645082235336,
+    "ci": [
+     0.05856828484112353,
+     0.0884465745348453
+    ]
+   },
+   "backups": {
+    "value": -1.2889822721481323,
+    "ci": [
+     -1.350560427956376,
+     -1.229622782344259
+    ]
+   },
+   "normalization": {
+    "value": 0.1295424997806549,
+    "ci": [
+     0.12232465521475881,
+     0.1371914808831818
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.4828229546546936,
+   "backups": -1.5289829969406128,
+   "normalization": 0.1295424997806549
+  },
+  "current_attribution": {
+   "excitation": -1.994538407051993,
+   "disinhibition": 0.9663922675406333,
+   "threshold_residual": -0.018013828409143933,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.0416773799093448e-07,
+  "hold_inhibition": {
+   "f": -7.712514654700797e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.1546679139137268
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.09789346158504486,
+   "inh_input_to_E_change_frac": -0.5169275999069214
+  },
+  "degeneracy": {
+   "D": 0.06236511841416359,
+   "D_ci": [
+    0.05614384178767795,
+    0.06829301028384362
+   ],
+   "retained_A": 0.3393685519695282,
+   "retained_B": 1.0709410905838013,
+   "retained_AB": 0.3479444980621338
+  },
+  "participation_ratio": 0.38816264271736145,
+  "balance": {
+   "rate_E": 0.13675779104232788,
+   "rate_I": 0.17911174893379211,
+   "inh_over_exc_input": 1.2580169439315796,
+   "ei_input_corr": 0.8294191956520081
+  },
+  "lesioned_units": [
+   100,
+   109,
+   59,
+   105,
+   5,
+   142,
+   138,
+   151
+  ]
+ },
+ "drop00_seed1_k16": {
+  "k": 16,
+  "f0": 0.9894660711288452,
+  "f_lesion": 0.14028361439704895,
+  "f_direct": 0.4241406321525574,
+  "direct_loss": 0.5653254985809326,
+  "net_compensation": -0.5021125078201294,
+  "net_compensation_ci": [
+   -0.5258529290616059,
+   -0.47795975101105254
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.1482449322938919,
+    "ci": [
+     0.1386375099298087,
+     0.15761653804964096
+    ]
+   },
+   "backups": {
+    "value": -0.7891978025436401,
+    "ci": [
+     -0.817452705684445,
+     -0.7611788484226092
+    ]
+   },
+   "normalization": {
+    "value": 0.03901856020092964,
+    "ci": [
+     0.03519776888884222,
+     0.04284799920999991
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.33029577136039734,
+   "backups": -0.8714268803596497,
+   "normalization": 0.03901856020092964
+  },
+  "current_attribution": {
+   "excitation": -1.0323844325130411,
+   "disinhibition": 0.5094604003885039,
+   "threshold_residual": -0.018207085339394816,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 4.9442873018001876e-08,
+  "hold_inhibition": {
+   "f": -7.712514654700797e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.1546679139137268
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.12251173704862595,
+   "inh_input_to_E_change_frac": -0.6455056667327881
+  },
+  "degeneracy": {
+   "D": 0.06412634253501892,
+   "D_ci": [
+    0.05766228500130819,
+    0.07057145500689511
+   ],
+   "retained_A": 0.14177708327770233,
+   "retained_B": 1.0562814474105835,
+   "retained_AB": 0.1339322179555893
+  },
+  "participation_ratio": 0.38816264271736145,
+  "balance": {
+   "rate_E": 0.13675779104232788,
+   "rate_I": 0.17911174893379211,
+   "inh_over_exc_input": 1.2580169439315796,
+   "ei_input_corr": 0.8294191956520081
+  },
+  "lesioned_units": [
+   100,
+   109,
+   59,
+   105,
+   5,
+   142,
+   138,
+   151,
+   128,
+   16,
+   10,
+   102,
+   85,
+   113,
+   117,
+   14
+  ]
+ },
+ "drop00_seed1_k32": {
+  "k": 32,
+  "f0": 0.9894660711288452,
+  "f_lesion": -0.016716763377189636,
+  "f_direct": 0.11766726523637772,
+  "direct_loss": 0.8717988729476929,
+  "net_compensation": -0.15414565801620483,
+  "net_compensation_ci": [
+   -0.1655365899419654,
+   -0.1433610198706514
+  ],
+  "check_all_inputs_held": 1.955777406692505e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.19093136489391327,
+    "ci": [
+     0.1839386114609418,
+     0.19795520201529315
+    ]
+   },
+   "backups": {
+    "value": -0.37491583824157715,
+    "ci": [
+     -0.38931649549473324,
+     -0.3603860316623612
+    ]
+   },
+   "normalization": {
+    "value": -0.004127358086407185,
+    "ci": [
+     -0.0055530067495187935,
+     -0.0026526735240880593
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.22110261023044586,
+   "backups": -0.3711208999156952,
+   "normalization": -0.004127358086407185
+  },
+  "current_attribution": {
+   "excitation": -0.18235956278384544,
+   "disinhibition": 0.06649882954457972,
+   "threshold_residual": -0.03415757830828426,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.1617752315729035e-08,
+  "hold_inhibition": {
+   "f": -7.712514654700797e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.1546679139137268
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.1403782218694687,
+   "inh_input_to_E_change_frac": -0.741640567779541
+  },
+  "degeneracy": {
+   "D": 0.002494722604751587,
+   "D_ci": [
+    -0.004877253795923024,
+    0.009697732725901003
+   ],
+   "retained_A": -0.016894731670618057,
+   "retained_B": 1.0052865743637085,
+   "retained_AB": -0.014102960005402565
+  },
+  "participation_ratio": 0.38816264271736145,
+  "balance": {
+   "rate_E": 0.13675779104232788,
+   "rate_I": 0.17911174893379211,
+   "inh_over_exc_input": 1.2580169439315796,
+   "ei_input_corr": 0.8294191956520081
+  },
+  "lesioned_units": [
+   100,
+   109,
+   59,
+   105,
+   5,
+   142,
+   138,
+   151,
+   128,
+   16,
+   10,
+   102,
+   85,
+   113,
+   117,
+   14,
+   91,
+   68,
+   111,
+   152,
+   53,
+   83,
+   40,
+   69,
+   72,
+   125,
+   56,
+   120,
+   64,
+   80,
+   115,
+   61
+  ]
+ },
+ "drop00_seed2_k8": {
+  "k": 8,
+  "f0": 1.0018614530563354,
+  "f_lesion": 0.41356009244918823,
+  "f_direct": 0.6909424662590027,
+  "direct_loss": 0.3109189569950104,
+  "net_compensation": -0.8921371102333069,
+  "net_compensation_ci": [
+   -0.9255028121667461,
+   -0.8623695413159324
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.04401408135890961,
+    "ci": [
+     -0.058604428738690796,
+     -0.03031286296597168
+    ]
+   },
+   "backups": {
+    "value": -1.2176152467727661,
+    "ci": [
+     -1.2572061150031084,
+     -1.1799814162723579
+    ]
+   },
+   "normalization": {
+    "value": 0.14024582505226135,
+    "ci": [
+     0.13184975073489114,
+     0.14926017293407084
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.3832664489746094,
+   "backups": -1.4156495332717896,
+   "normalization": 0.14024583995342255
+  },
+  "current_attribution": {
+   "excitation": -2.7511475686708025,
+   "disinhibition": 1.7414867030221968,
+   "threshold_residual": -0.02272216790720416,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 8.336908052797298e-08,
+  "hold_inhibition": {
+   "f": -1.5425029309401594e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.16043108701705933
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.0817757397890091,
+   "inh_input_to_E_change_frac": -0.42537394165992737
+  },
+  "degeneracy": {
+   "D": -0.09224618971347809,
+   "D_ci": [
+    -0.10104431535641198,
+    -0.08341234515153338
+   ],
+   "retained_A": 0.4127916991710663,
+   "retained_B": 0.798272967338562,
+   "retained_AB": 0.3033108711242676
+  },
+  "participation_ratio": 0.4576040208339691,
+  "balance": {
+   "rate_E": 0.12925253808498383,
+   "rate_I": 0.17006593942642212,
+   "inh_over_exc_input": 1.2706608772277832,
+   "ei_input_corr": 0.7815147042274475
+  },
+  "lesioned_units": [
+   50,
+   43,
+   70,
+   77,
+   106,
+   107,
+   35,
+   6
+  ]
+ },
+ "drop00_seed2_k16": {
+  "k": 16,
+  "f0": 1.0018614530563354,
+  "f_lesion": 0.20592094957828522,
+  "f_direct": 0.49138343334198,
+  "direct_loss": 0.5104779601097107,
+  "net_compensation": -0.5592063069343567,
+  "net_compensation_ci": [
+   -0.6078922089253727,
+   -0.5145458120360983
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.021277282387018204,
+    "ci": [
+     0.010168889011888923,
+     0.03115325559607902
+    ]
+   },
+   "backups": {
+    "value": -0.8126392960548401,
+    "ci": [
+     -0.8761980124182513,
+     -0.753930539488828
+    ]
+   },
+   "normalization": {
+    "value": 0.05882350727915764,
+    "ci": [
+     0.05473727029595499,
+     0.0633315794110107
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.2937447428703308,
+   "backups": -0.9117745757102966,
+   "normalization": 0.05882350727915764
+  },
+  "current_attribution": {
+   "excitation": -1.7030758375456352,
+   "disinhibition": 1.0962921040927682,
+   "threshold_residual": -0.011246025917872346,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 5.4842774988017595e-08,
+  "hold_inhibition": {
+   "f": -1.5425029309401594e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.16043108701705933
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.10599847137928009,
+   "inh_input_to_E_change_frac": -0.5519129633903503
+  },
+  "degeneracy": {
+   "D": -0.1666487157344818,
+   "D_ci": [
+    -0.1825173772275448,
+    -0.1506821600487456
+   ],
+   "retained_A": 0.20553834736347198,
+   "retained_B": 0.806760847568512,
+   "retained_AB": 0.17894788086414337
+  },
+  "participation_ratio": 0.4576040208339691,
+  "balance": {
+   "rate_E": 0.12925253808498383,
+   "rate_I": 0.17006593942642212,
+   "inh_over_exc_input": 1.2706608772277832,
+   "ei_input_corr": 0.7815147042274475
+  },
+  "lesioned_units": [
+   50,
+   43,
+   70,
+   77,
+   106,
+   107,
+   35,
+   6,
+   20,
+   9,
+   74,
+   24,
+   38,
+   65,
+   90,
+   153
+  ]
+ },
+ "drop00_seed2_k32": {
+  "k": 32,
+  "f0": 1.0018614530563354,
+  "f_lesion": 0.05655452236533165,
+  "f_direct": 0.20536231994628906,
+  "direct_loss": 0.7964990735054016,
+  "net_compensation": -0.18682734668254852,
+  "net_compensation_ci": [
+   -0.19366256509618207,
+   -0.18010500277783226
+  ],
+  "check_all_inputs_held": 2.086162567138672e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.12761594355106354,
+    "ci": [
+     0.12255534329378051,
+     0.13265686282992575
+    ]
+   },
+   "backups": {
+    "value": -0.40597066283226013,
+    "ci": [
+     -0.4168733749057531,
+     -0.39461338184562605
+    ]
+   },
+   "normalization": {
+    "value": 0.012323043309152126,
+    "ci": [
+     0.011128160234035237,
+     0.013616374964817024
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.22907042503356934,
+   "backups": -0.42822083830833435,
+   "normalization": 0.012323042377829552
+  },
+  "current_attribution": {
+   "excitation": -0.6916290061907334,
+   "disinhibition": 0.5066489376628981,
+   "threshold_residual": -0.014170333248347662,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.2715804909024797e-08,
+  "hold_inhibition": {
+   "f": -1.5425029309401594e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.16043108701705933
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.13020825386047363,
+   "inh_input_to_E_change_frac": -0.6769117116928101
+  },
+  "degeneracy": {
+   "D": -0.22749952971935272,
+   "D_ci": [
+    -0.23728309936728328,
+    -0.2179016027916223
+   ],
+   "retained_A": 0.056449443101882935,
+   "retained_B": 0.7483043670654297,
+   "retained_AB": 0.03225337341427803
+  },
+  "participation_ratio": 0.4576040208339691,
+  "balance": {
+   "rate_E": 0.12925253808498383,
+   "rate_I": 0.17006593942642212,
+   "inh_over_exc_input": 1.2706608772277832,
+   "ei_input_corr": 0.7815147042274475
+  },
+  "lesioned_units": [
+   50,
+   43,
+   70,
+   77,
+   106,
+   107,
+   35,
+   6,
+   20,
+   9,
+   74,
+   24,
+   38,
+   65,
+   90,
+   153,
+   42,
+   115,
+   71,
+   109,
+   36,
+   101,
+   114,
+   29,
+   145,
+   31,
+   12,
+   55,
+   4,
+   45,
+   2,
+   8
+  ]
+ },
+ "drop00_seed3_k8": {
+  "k": 8,
+  "f0": 0.9961302876472473,
+  "f_lesion": 0.5099245309829712,
+  "f_direct": 0.7403925061225891,
+  "direct_loss": 0.255737841129303,
+  "net_compensation": -0.9011882543563843,
+  "net_compensation_ci": [
+   -0.9959542205565031,
+   -0.8215709379377182
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.1352306753396988,
+    "ci": [
+     -0.17105502207462261,
+     -0.10456491842297296
+    ]
+   },
+   "backups": {
+    "value": -1.2409725189208984,
+    "ci": [
+     -1.364642563811616,
+     -1.1370803051832188
+    ]
+   },
+   "normalization": {
+    "value": 0.19530387222766876,
+    "ci": [
+     0.17345870612154138,
+     0.22206072235622543
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.42292580008506775,
+   "backups": -1.5194177627563477,
+   "normalization": 0.19530388712882996
+  },
+  "current_attribution": {
+   "excitation": -2.9830612210175387,
+   "disinhibition": 1.8976656709168411,
+   "threshold_residual": -0.011096950187434347,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.5880291759937677e-07,
+  "hold_inhibition": {
+   "f": 3.14321381422733e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17705915868282318
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.07392973452806473,
+   "inh_input_to_E_change_frac": -0.3629150390625
+  },
+  "degeneracy": {
+   "D": -0.14523735642433167,
+   "D_ci": [
+    -0.15374914869340137,
+    -0.1369620031239465
+   ],
+   "retained_A": 0.5119054317474365,
+   "retained_B": 0.7159622311592102,
+   "retained_AB": 0.3731049597263336
+  },
+  "participation_ratio": 0.44699209928512573,
+  "balance": {
+   "rate_E": 0.14084886014461517,
+   "rate_I": 0.17783863842487335,
+   "inh_over_exc_input": 1.224147915840149,
+   "ei_input_corr": 0.8045019507408142
+  },
+  "lesioned_units": [
+   107,
+   153,
+   32,
+   87,
+   77,
+   79,
+   158,
+   52
+  ]
+ },
+ "drop00_seed3_k16": {
+  "k": 16,
+  "f0": 0.9961302876472473,
+  "f_lesion": 0.2611163258552551,
+  "f_direct": 0.5566864609718323,
+  "direct_loss": 0.4394438862800598,
+  "net_compensation": -0.6726003885269165,
+  "net_compensation_ci": [
+   -0.7299201966817901,
+   -0.617842116340045
+  ],
+  "check_all_inputs_held": 2.086162567138672e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.040188033133745193,
+    "ci": [
+     0.027972043281871493,
+     0.05210839455302653
+    ]
+   },
+   "backups": {
+    "value": -1.0575625896453857,
+    "ci": [
+     -1.1335475810572204,
+     -0.9845362719305394
+    ]
+   },
+   "normalization": {
+    "value": 0.0952240526676178,
+    "ci": [
+     0.08750824430978792,
+     0.10349748472757644
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.364361047744751,
+   "backups": -1.1321855783462524,
+   "normalization": 0.0952240526676178
+  },
+  "current_attribution": {
+   "excitation": -2.2963321847179676,
+   "disinhibition": 1.5435091476668144,
+   "threshold_residual": -0.015001264810661575,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.3933271947319525e-07,
+  "hold_inhibition": {
+   "f": 3.14321381422733e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17705915868282318
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.11715740710496902,
+   "inh_input_to_E_change_frac": -0.5726810097694397
+  },
+  "degeneracy": {
+   "D": -0.1212373822927475,
+   "D_ci": [
+    -0.12926259698416107,
+    -0.11245170714543201
+   ],
+   "retained_A": 0.2621307075023651,
+   "retained_B": 0.8382278680801392,
+   "retained_AB": 0.22159597277641296
+  },
+  "participation_ratio": 0.44699209928512573,
+  "balance": {
+   "rate_E": 0.14084886014461517,
+   "rate_I": 0.17783863842487335,
+   "inh_over_exc_input": 1.224147915840149,
+   "ei_input_corr": 0.8045019507408142
+  },
+  "lesioned_units": [
+   107,
+   153,
+   32,
+   87,
+   77,
+   79,
+   158,
+   52,
+   136,
+   70,
+   31,
+   109,
+   75,
+   69,
+   15,
+   119
+  ]
+ },
+ "drop00_seed3_k32": {
+  "k": 32,
+  "f0": 0.9961302876472473,
+  "f_lesion": 0.07158712297677994,
+  "f_direct": 0.2615857720375061,
+  "direct_loss": 0.7345445156097412,
+  "net_compensation": -0.25866183638572693,
+  "net_compensation_ci": [
+   -0.27465440365156285,
+   -0.24343626654132994
+  ],
+  "check_all_inputs_held": 2.086162567138672e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.12302818149328232,
+    "ci": [
+     0.11345598576668868,
+     0.13192031015952524
+    ]
+   },
+   "backups": {
+    "value": -0.5117751359939575,
+    "ci": [
+     -0.5254833878497829,
+     -0.49785291445488894
+    ]
+   },
+   "normalization": {
+    "value": 0.017631061375141144,
+    "ci": [
+     0.01526126251526121,
+     0.020190613398293162
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.23391853272914886,
+   "backups": -0.5102114677429199,
+   "normalization": 0.017631065100431442
+  },
+  "current_attribution": {
+   "excitation": -0.7985359324847293,
+   "disinhibition": 0.5479800078093987,
+   "threshold_residual": -0.02573695774014956,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.9070678203281233e-08,
+  "hold_inhibition": {
+   "f": 3.14321381422733e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17705915868282318
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.13891305029392242,
+   "inh_input_to_E_change_frac": -0.6805489659309387
+  },
+  "degeneracy": {
+   "D": -0.1759898066520691,
+   "D_ci": [
+    -0.18771114492346533,
+    -0.16403635854553433
+   ],
+   "retained_A": 0.07186522334814072,
+   "retained_B": 0.8058454394340515,
+   "retained_AB": 0.05370039865374565
+  },
+  "participation_ratio": 0.44699209928512573,
+  "balance": {
+   "rate_E": 0.14084886014461517,
+   "rate_I": 0.17783863842487335,
+   "inh_over_exc_input": 1.224147915840149,
+   "ei_input_corr": 0.8045019507408142
+  },
+  "lesioned_units": [
+   107,
+   153,
+   32,
+   87,
+   77,
+   79,
+   158,
+   52,
+   136,
+   70,
+   31,
+   109,
+   75,
+   69,
+   15,
+   119,
+   113,
+   90,
+   104,
+   122,
+   41,
+   115,
+   33,
+   102,
+   16,
+   83,
+   97,
+   46,
+   12,
+   24,
+   145,
+   133
+  ]
+ },
+ "drop00_seed4_k8": {
+  "k": 8,
+  "f0": 0.9856292009353638,
+  "f_lesion": 0.6530373096466064,
+  "f_direct": 0.7149636745452881,
+  "direct_loss": 0.2706654667854309,
+  "net_compensation": -0.22879281640052795,
+  "net_compensation_ci": [
+   -0.2575553158204701,
+   -0.20093480136375838
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.11773451417684555,
+    "ci": [
+     -0.130225063734481,
+     -0.10714031837665686
+    ]
+   },
+   "backups": {
+    "value": -0.21232202649116516,
+    "ci": [
+     -0.2568751510392685,
+     -0.16809379352527098
+    ]
+   },
+   "normalization": {
+    "value": 0.04398653656244278,
+    "ci": [
+     0.03556392481621372,
+     0.05265377055349887
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.05852898955345154,
+   "backups": -0.2142503559589386,
+   "normalization": 0.043986521661281586
+  },
+  "current_attribution": {
+   "excitation": -0.8563790722466551,
+   "disinhibition": 0.5909190856753769,
+   "threshold_residual": -0.0073193134783472325,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.8012184067071075e-08,
+  "hold_inhibition": {
+   "f": 8.440110589591487e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.16431759297847748
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.02219296805560589,
+   "inh_input_to_E_change_frac": -0.11202540248632431
+  },
+  "degeneracy": {
+   "D": -0.09435619413852692,
+   "D_ci": [
+    -0.10054037942842114,
+    -0.08790513400186319
+   ],
+   "retained_A": 0.6625587940216064,
+   "retained_B": 0.5369154810905457,
+   "retained_AB": 0.29383060336112976
+  },
+  "participation_ratio": 0.47740262746810913,
+  "balance": {
+   "rate_E": 0.12250509113073349,
+   "rate_I": 0.1673988550901413,
+   "inh_over_exc_input": 1.316055178642273,
+   "ei_input_corr": 0.7968610525131226
+  },
+  "lesioned_units": [
+   136,
+   74,
+   32,
+   81,
+   149,
+   12,
+   127,
+   153
+  ]
+ },
+ "drop00_seed4_k16": {
+  "k": 16,
+  "f0": 0.9856292009353638,
+  "f_lesion": 0.29997479915618896,
+  "f_direct": 0.5195215940475464,
+  "direct_loss": 0.4661075174808502,
+  "net_compensation": -0.4710219204425812,
+  "net_compensation_ci": [
+   -0.49788709577951407,
+   -0.44663054994790535
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.0993204116821289,
+    "ci": [
+     -0.1133275629083177,
+     -0.0854797193910316
+    ]
+   },
+   "backups": {
+    "value": -0.6251609921455383,
+    "ci": [
+     -0.6543524974927606,
+     -0.5988786654302058
+    ]
+   },
+   "normalization": {
+    "value": 0.07450994104146957,
+    "ci": [
+     0.07161528477903856,
+     0.07758619423203618
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.2118687480688095,
+   "backups": -0.7574005126953125,
+   "normalization": 0.07450994104146957
+  },
+  "current_attribution": {
+   "excitation": -1.5462603420095418,
+   "disinhibition": 1.0074940666457672,
+   "threshold_residual": -0.006765544268362868,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 4.185191337935379e-08,
+  "hold_inhibition": {
+   "f": 8.440110589591487e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.16431759297847748
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.09077263623476028,
+   "inh_input_to_E_change_frac": -0.449457049369812
+  },
+  "degeneracy": {
+   "D": -0.047929778695106506,
+   "D_ci": [
+    -0.05241168780147564,
+    -0.04336915487615625
+   ],
+   "retained_A": 0.30434852838516235,
+   "retained_B": 0.9305773973464966,
+   "retained_AB": 0.2828557789325714
+  },
+  "participation_ratio": 0.47740262746810913,
+  "balance": {
+   "rate_E": 0.12250509113073349,
+   "rate_I": 0.1673988550901413,
+   "inh_over_exc_input": 1.316055178642273,
+   "ei_input_corr": 0.7968610525131226
+  },
+  "lesioned_units": [
+   136,
+   74,
+   32,
+   81,
+   149,
+   12,
+   127,
+   153,
+   37,
+   103,
+   112,
+   137,
+   67,
+   111,
+   107,
+   90
+  ]
+ },
+ "drop00_seed4_k32": {
+  "k": 32,
+  "f0": 0.9856292009353638,
+  "f_lesion": 0.06258895993232727,
+  "f_direct": 0.23538248240947723,
+  "direct_loss": 0.7502466440200806,
+  "net_compensation": -0.23031562566757202,
+  "net_compensation_ci": [
+   -0.24139266591867406,
+   -0.22008363513082924
+  ],
+  "check_all_inputs_held": 2.2351741790771484e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.06553080677986145,
+    "ci": [
+     0.0576061694556065,
+     0.07319575518863819
+    ]
+   },
+   "backups": {
+    "value": -0.42745441198349,
+    "ci": [
+     -0.4410285749182165,
+     -0.4143682051862119
+    ]
+   },
+   "normalization": {
+    "value": 0.014911997132003307,
+    "ci": [
+     0.013334696103572694,
+     0.016576241792011434
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.22771874070167542,
+   "backups": -0.4729463756084442,
+   "normalization": 0.014911998063325882
+  },
+  "current_attribution": {
+   "excitation": -0.7312491807055664,
+   "disinhibition": 0.49485630072177356,
+   "threshold_residual": -0.008834724354594602,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.939251043081569e-08,
+  "hold_inhibition": {
+   "f": 8.440110589591487e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.16431759297847748
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.14061279594898224,
+   "inh_input_to_E_change_frac": -0.6944240927696228
+  },
+  "degeneracy": {
+   "D": -0.06858307123184204,
+   "D_ci": [
+    -0.07399159933178452,
+    -0.06313168889447116
+   ],
+   "retained_A": 0.06350152939558029,
+   "retained_B": 0.9238419532775879,
+   "retained_AB": 0.05592665076255798
+  },
+  "participation_ratio": 0.47740262746810913,
+  "balance": {
+   "rate_E": 0.12250509113073349,
+   "rate_I": 0.1673988550901413,
+   "inh_over_exc_input": 1.316055178642273,
+   "ei_input_corr": 0.7968610525131226
+  },
+  "lesioned_units": [
+   136,
+   74,
+   32,
+   81,
+   149,
+   12,
+   127,
+   153,
+   37,
+   103,
+   112,
+   137,
+   67,
+   111,
+   107,
+   90,
+   97,
+   62,
+   20,
+   33,
+   56,
+   63,
+   70,
+   31,
+   55,
+   38,
+   134,
+   28,
+   131,
+   13,
+   59,
+   51
+  ]
+ },
+ "drop10_seed0_k8": {
+  "k": 8,
+  "f0": 1.0460325479507446,
+  "f_lesion": 1.0255450010299683,
+  "f_direct": 0.8659881353378296,
+  "direct_loss": 0.18004435300827026,
+  "net_compensation": 0.8862083554267883,
+  "net_compensation_ci": [
+   0.8785090552466711,
+   0.8939939565479516
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.031256888061761856,
+    "ci": [
+     -0.03928085504883802,
+     -0.022904832885866262
+    ]
+   },
+   "backups": {
+    "value": 0.7844575643539429,
+    "ci": [
+     0.7779983179403412,
+     0.7908716849337026
+    ]
+   },
+   "normalization": {
+    "value": -0.046540308743715286,
+    "ci": [
+     -0.051927415422543796,
+     -0.041038551091968425
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.0038417980540543795,
+   "backups": 0.9365904331207275,
+   "normalization": -0.04654034599661827
+  },
+  "current_attribution": {
+   "excitation": 0.37456855212615325,
+   "disinhibition": 0.4531801672690219,
+   "threshold_residual": 0.104999777779102,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 2.042491294984572e-07,
+  "hold_inhibition": {
+   "f": -6.075424451718048e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.23100724816322327
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.004151504021137953,
+   "inh_input_to_E_change_frac": 0.0036678260657936335
+  },
+  "degeneracy": {
+   "D": 0.047182660549879074,
+   "D_ci": [
+    0.04353057274827734,
+    0.051064064007572595
+   ],
+   "retained_A": 0.9804140329360962,
+   "retained_B": 0.9591694474220276,
+   "retained_AB": 0.892400860786438
+  },
+  "participation_ratio": 0.5079665780067444,
+  "balance": {
+   "rate_E": 0.13892877101898193,
+   "rate_I": 0.20869983732700348,
+   "inh_over_exc_input": 1.3160037994384766,
+   "ei_input_corr": 0.7014331817626953
+  },
+  "lesioned_units": [
+   129,
+   8,
+   90,
+   56,
+   158,
+   157,
+   114,
+   149
+  ]
+ },
+ "drop10_seed0_k16": {
+  "k": 16,
+  "f0": 1.0460325479507446,
+  "f_lesion": 1.0289268493652344,
+  "f_direct": 0.7165926098823547,
+  "direct_loss": 0.3294399380683899,
+  "net_compensation": 0.9480767250061035,
+  "net_compensation_ci": [
+   0.9401692330478946,
+   0.9560151651441552
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.007244950160384178,
+    "ci": [
+     -0.01461602430162585,
+     -0.00019877616966099582
+    ]
+   },
+   "backups": {
+    "value": 0.8626807928085327,
+    "ci": [
+     0.8567977388942842,
+     0.8685776371499598
+    ]
+   },
+   "normalization": {
+    "value": -0.07979297637939453,
+    "ci": [
+     -0.08435109704809587,
+     -0.0753363071191914
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.009705041535198689,
+   "backups": 1.0375746488571167,
+   "normalization": -0.07979295402765274
+  },
+  "current_attribution": {
+   "excitation": 0.43134726533063994,
+   "disinhibition": 0.3945019390872404,
+   "threshold_residual": 0.202020436631606,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.798426995160753e-08,
+  "hold_inhibition": {
+   "f": -6.075424451718048e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.23100724816322327
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.016633758321404457,
+   "inh_input_to_E_change_frac": 0.03446703404188156
+  },
+  "degeneracy": {
+   "D": 0.13764314353466034,
+   "D_ci": [
+    0.12437057556875515,
+    0.1517854053718037
+   ],
+   "retained_A": 0.9836470484733582,
+   "retained_B": 0.9602813124656677,
+   "retained_AB": 0.8062852621078491
+  },
+  "participation_ratio": 0.5079665780067444,
+  "balance": {
+   "rate_E": 0.13892877101898193,
+   "rate_I": 0.20869983732700348,
+   "inh_over_exc_input": 1.3160037994384766,
+   "ei_input_corr": 0.7014331817626953
+  },
+  "lesioned_units": [
+   129,
+   8,
+   90,
+   56,
+   158,
+   157,
+   114,
+   149,
+   151,
+   42,
+   11,
+   104,
+   153,
+   99,
+   87,
+   111
+  ]
+ },
+ "drop10_seed0_k32": {
+  "k": 32,
+  "f0": 1.0460325479507446,
+  "f_lesion": 0.9514941573143005,
+  "f_direct": 0.47119948267936707,
+  "direct_loss": 0.5748329758644104,
+  "net_compensation": 0.8355376720428467,
+  "net_compensation_ci": [
+   0.8241454598641392,
+   0.8465104283496402
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.04126349464058876,
+    "ci": [
+     0.03629955348955269,
+     0.046202482081741075
+    ]
+   },
+   "backups": {
+    "value": 0.7628845572471619,
+    "ci": [
+     0.7525267997687931,
+     0.7726482031853401
+    ]
+   },
+   "normalization": {
+    "value": -0.016156531870365143,
+    "ci": [
+     -0.022002152761204274,
+     -0.010222151426737835
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.0002476552326697856,
+   "backups": 0.8514465689659119,
+   "normalization": -0.01615653559565544
+  },
+  "current_attribution": {
+   "excitation": 0.004204897711652008,
+   "disinhibition": 0.5917818433389875,
+   "threshold_residual": 0.25570748095959633,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.4371733803031361e-08,
+  "hold_inhibition": {
+   "f": -6.075424451718048e-12,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.23100724816322327
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.006084267981350422,
+   "inh_input_to_E_change_frac": -0.055103201419115067
+  },
+  "degeneracy": {
+   "D": 0.2881374657154083,
+   "D_ci": [
+    0.2766095665153116,
+    0.2994666885584593
+   ],
+   "retained_A": 0.9096219539642334,
+   "retained_B": 0.9720079898834229,
+   "retained_AB": 0.5934925079345703
+  },
+  "participation_ratio": 0.5079665780067444,
+  "balance": {
+   "rate_E": 0.13892877101898193,
+   "rate_I": 0.20869983732700348,
+   "inh_over_exc_input": 1.3160037994384766,
+   "ei_input_corr": 0.7014331817626953
+  },
+  "lesioned_units": [
+   129,
+   8,
+   90,
+   56,
+   158,
+   157,
+   114,
+   149,
+   151,
+   42,
+   11,
+   104,
+   153,
+   99,
+   87,
+   111,
+   7,
+   10,
+   124,
+   59,
+   96,
+   71,
+   113,
+   122,
+   100,
+   107,
+   33,
+   147,
+   20,
+   125,
+   26,
+   143
+  ]
+ },
+ "drop10_seed1_k8": {
+  "k": 8,
+  "f0": 1.033695101737976,
+  "f_lesion": 1.0396054983139038,
+  "f_direct": 0.8133670091629028,
+  "direct_loss": 0.2203281968832016,
+  "net_compensation": 1.026825189590454,
+  "net_compensation_ci": [
+   1.0171002436879557,
+   1.0371452097747607
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.00886043906211853,
+    "ci": [
+     -0.012921199798746584,
+     -0.005079711376842399
+    ]
+   },
+   "backups": {
+    "value": 0.9561452865600586,
+    "ci": [
+     0.9442827327813607,
+     0.968318304304397
+    ]
+   },
+   "normalization": {
+    "value": -0.009211204014718533,
+    "ci": [
+     -0.015707511851202893,
+     -0.0025304395223644683
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.020708108320832253,
+   "backups": 1.0567446947097778,
+   "normalization": -0.009211216121912003
+  },
+  "current_attribution": {
+   "excitation": 0.24297641853175053,
+   "disinhibition": 0.6023775232948791,
+   "threshold_residual": 0.19068264013702174,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.7625128534426437e-07,
+  "hold_inhibition": {
+   "f": -3.026798256478003e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.15831983089447021
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.003502239938825369,
+   "inh_input_to_E_change_frac": -0.017834538593888283
+  },
+  "degeneracy": {
+   "D": 0.14792931079864502,
+   "D_ci": [
+    0.12721697081529795,
+    0.16839821806704577
+   ],
+   "retained_A": 1.0057177543640137,
+   "retained_B": 0.9195035099983215,
+   "retained_AB": 0.7772918939590454
+  },
+  "participation_ratio": 0.3897222876548767,
+  "balance": {
+   "rate_E": 0.1074298843741417,
+   "rate_I": 0.19753247499465942,
+   "inh_over_exc_input": 1.5043338537216187,
+   "ei_input_corr": 0.5331431031227112
+  },
+  "lesioned_units": [
+   140,
+   107,
+   150,
+   135,
+   61,
+   57,
+   69,
+   3
+  ]
+ },
+ "drop10_seed1_k16": {
+  "k": 16,
+  "f0": 1.033695101737976,
+  "f_lesion": 1.0343749523162842,
+  "f_direct": 0.6401358842849731,
+  "direct_loss": 0.3935592770576477,
+  "net_compensation": 1.0017274618148804,
+  "net_compensation_ci": [
+   0.9936355695315569,
+   1.0102962614713418
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.00011040041135856882,
+    "ci": [
+     -0.004750279784331961,
+     0.004667440124267273
+    ]
+   },
+   "backups": {
+    "value": 0.9280691742897034,
+    "ci": [
+     0.9187724102281112,
+     0.9373738223579278
+    ]
+   },
+   "normalization": {
+    "value": 0.007802596781402826,
+    "ci": [
+     0.0034511613880628088,
+     0.012132180490695806
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.012329156510531902,
+   "backups": 1.0062540769577026,
+   "normalization": 0.007802556734532118
+  },
+  "current_attribution": {
+   "excitation": 0.08708575899815064,
+   "disinhibition": 0.6367603189481357,
+   "threshold_residual": 0.270078760937168,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 6.619689396636375e-08,
+  "hold_inhibition": {
+   "f": -3.026798256478003e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.15831983089447021
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.010855510830879211,
+   "inh_input_to_E_change_frac": -0.052971456199884415
+  },
+  "degeneracy": {
+   "D": 0.2270003855228424,
+   "D_ci": [
+    0.2000992667390965,
+    0.2525952583393082
+   ],
+   "retained_A": 1.0006576776504517,
+   "retained_B": 0.9613966941833496,
+   "retained_AB": 0.735054075717926
+  },
+  "participation_ratio": 0.3897222876548767,
+  "balance": {
+   "rate_E": 0.1074298843741417,
+   "rate_I": 0.19753247499465942,
+   "inh_over_exc_input": 1.5043338537216187,
+   "ei_input_corr": 0.5331431031227112
+  },
+  "lesioned_units": [
+   140,
+   107,
+   150,
+   135,
+   61,
+   57,
+   69,
+   3,
+   121,
+   54,
+   85,
+   131,
+   70,
+   1,
+   41,
+   44
+  ]
+ },
+ "drop10_seed1_k32": {
+  "k": 32,
+  "f0": 1.033695101737976,
+  "f_lesion": 0.8844436407089233,
+  "f_direct": 0.3689122498035431,
+  "direct_loss": 0.6647828817367554,
+  "net_compensation": 0.7754884958267212,
+  "net_compensation_ci": [
+   0.7647867184710001,
+   0.7860780213263007
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.013388201594352722,
+    "ci": [
+     0.007683158113522143,
+     0.018978000904452733
+    ]
+   },
+   "backups": {
+    "value": 0.7204878926277161,
+    "ci": [
+     0.7099032045107362,
+     0.7310896185625342
+    ]
+   },
+   "normalization": {
+    "value": 0.07188335061073303,
+    "ci": [
+     0.06683615121713551,
+     0.07705186486527801
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.002478190464898944,
+   "backups": 0.7060832381248474,
+   "normalization": 0.07188334316015244
+  },
+  "current_attribution": {
+   "excitation": -0.2637586224086599,
+   "disinhibition": 0.6878192691859184,
+   "threshold_residual": 0.27954437495371287,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.3093559736443439e-07,
+  "hold_inhibition": {
+   "f": -3.026798256478003e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.15831983089447021
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.061269551515579224,
+   "inh_input_to_E_change_frac": -0.2609447240829468
+  },
+  "degeneracy": {
+   "D": 0.3728017807006836,
+   "D_ci": [
+    0.3628059648312628,
+    0.38335542211309076
+   ],
+   "retained_A": 0.855613648891449,
+   "retained_B": 0.9796328544616699,
+   "retained_AB": 0.4624447226524353
+  },
+  "participation_ratio": 0.3897222876548767,
+  "balance": {
+   "rate_E": 0.1074298843741417,
+   "rate_I": 0.19753247499465942,
+   "inh_over_exc_input": 1.5043338537216187,
+   "ei_input_corr": 0.5331431031227112
+  },
+  "lesioned_units": [
+   140,
+   107,
+   150,
+   135,
+   61,
+   57,
+   69,
+   3,
+   121,
+   54,
+   85,
+   131,
+   70,
+   1,
+   41,
+   44,
+   68,
+   132,
+   39,
+   106,
+   17,
+   130,
+   143,
+   7,
+   82,
+   92,
+   77,
+   26,
+   52,
+   36,
+   147,
+   46
+  ]
+ },
+ "drop10_seed2_k8": {
+  "k": 8,
+  "f0": 1.0340937376022339,
+  "f_lesion": 1.0171518325805664,
+  "f_direct": 0.8365848064422607,
+  "direct_loss": 0.19750890135765076,
+  "net_compensation": 0.9142228364944458,
+  "net_compensation_ci": [
+   0.9029521698184011,
+   0.9250478844650755
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.03646120801568031,
+    "ci": [
+     -0.04081185558484179,
+     -0.032155829573126626
+    ]
+   },
+   "backups": {
+    "value": 0.8203110694885254,
+    "ci": [
+     0.8066600249745379,
+     0.8340958563857429
+    ]
+   },
+   "normalization": {
+    "value": -0.02708122320473194,
+    "ci": [
+     -0.03087418934792202,
+     -0.023310864318575073
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.004748552571982145,
+   "backups": 0.9460525512695312,
+   "normalization": -0.027081137523055077
+  },
+  "current_attribution": {
+   "excitation": 0.37388172768423455,
+   "disinhibition": 0.450194566444037,
+   "threshold_residual": 0.11722773485849967,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 5.496927035775201e-08,
+  "hold_inhibition": {
+   "f": -9.196810674128031e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17227694392204285
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.002339294645935297,
+   "inh_input_to_E_change_frac": 0.0010693104704841971
+  },
+  "degeneracy": {
+   "D": 0.0941554456949234,
+   "D_ci": [
+    0.08069158986968977,
+    0.10845256835408873
+   ],
+   "retained_A": 0.9836166501045227,
+   "retained_B": 0.9373185634613037,
+   "retained_AB": 0.8267799019813538
+  },
+  "participation_ratio": 0.4168415665626526,
+  "balance": {
+   "rate_E": 0.1085844486951828,
+   "rate_I": 0.19514310359954834,
+   "inh_over_exc_input": 1.4964709281921387,
+   "ei_input_corr": 0.5961684584617615
+  },
+  "lesioned_units": [
+   37,
+   136,
+   109,
+   147,
+   131,
+   71,
+   30,
+   49
+  ]
+ },
+ "drop10_seed2_k16": {
+  "k": 16,
+  "f0": 1.0340937376022339,
+  "f_lesion": 1.0218043327331543,
+  "f_direct": 0.6757108569145203,
+  "direct_loss": 0.35838279128074646,
+  "net_compensation": 0.9657089710235596,
+  "net_compensation_ci": [
+   0.957147815797608,
+   0.9733279441807027
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.034578919410705566,
+    "ci": [
+     -0.03792475465411935,
+     -0.03130004962182156
+    ]
+   },
+   "backups": {
+    "value": 0.8826274275779724,
+    "ci": [
+     0.8741271657172617,
+     0.8906842662506143
+    ]
+   },
+   "normalization": {
+    "value": -0.018570469692349434,
+    "ci": [
+     -0.022510154468776442,
+     -0.014557707169941352
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.007586728315800428,
+   "backups": 0.9918662309646606,
+   "normalization": -0.018570469692349434
+  },
+  "current_attribution": {
+   "excitation": 0.23500897813124644,
+   "disinhibition": 0.5320226528483915,
+   "threshold_residual": 0.21724784540234277,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.5666071651618836e-08,
+  "hold_inhibition": {
+   "f": -9.196810674128031e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17227694392204285
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.0006849804194644094,
+   "inh_input_to_E_change_frac": -0.01582830213010311
+  },
+  "degeneracy": {
+   "D": 0.1798361986875534,
+   "D_ci": [
+    0.15708715728251263,
+    0.20264278351934625
+   ],
+   "retained_A": 0.9881157875061035,
+   "retained_B": 0.9396919012069702,
+   "retained_AB": 0.7479714751243591
+  },
+  "participation_ratio": 0.4168415665626526,
+  "balance": {
+   "rate_E": 0.1085844486951828,
+   "rate_I": 0.19514310359954834,
+   "inh_over_exc_input": 1.4964709281921387,
+   "ei_input_corr": 0.5961684584617615
+  },
+  "lesioned_units": [
+   37,
+   136,
+   109,
+   147,
+   131,
+   71,
+   30,
+   49,
+   118,
+   44,
+   66,
+   51,
+   14,
+   94,
+   72,
+   123
+  ]
+ },
+ "drop10_seed2_k32": {
+  "k": 32,
+  "f0": 1.0340937376022339,
+  "f_lesion": 0.9265549182891846,
+  "f_direct": 0.41072502732276917,
+  "direct_loss": 0.6233685612678528,
+  "net_compensation": 0.8274878859519958,
+  "net_compensation_ci": [
+   0.8183480822436666,
+   0.8366890653876088
+  ],
+  "check_all_inputs_held": 2.682209014892578e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.007373759523034096,
+    "ci": [
+     0.003714785445877767,
+     0.010908015246704978
+    ]
+   },
+   "backups": {
+    "value": 0.7655459642410278,
+    "ci": [
+     0.7568276439869869,
+     0.7744356828668814
+    ]
+   },
+   "normalization": {
+    "value": 0.04225638508796692,
+    "ci": [
+     0.03957053112536894,
+     0.04513288515940075
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.004837641026824713,
+   "backups": 0.790069043636322,
+   "normalization": 0.04225638136267662
+  },
+  "current_attribution": {
+   "excitation": -0.13536135919212797,
+   "disinhibition": 0.6522924802280734,
+   "threshold_residual": 0.26830038068004547,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 2.8733283530257836e-09,
+  "hold_inhibition": {
+   "f": -9.196810674128031e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17227694392204285
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.038108356297016144,
+   "inh_input_to_E_change_frac": -0.17112207412719727
+  },
+  "degeneracy": {
+   "D": 0.3560592532157898,
+   "D_ci": [
+    0.3451720815468579,
+    0.36605553225800397
+   ],
+   "retained_A": 0.89600670337677,
+   "retained_B": 0.9761901497840881,
+   "retained_AB": 0.5161375999450684
+  },
+  "participation_ratio": 0.4168415665626526,
+  "balance": {
+   "rate_E": 0.1085844486951828,
+   "rate_I": 0.19514310359954834,
+   "inh_over_exc_input": 1.4964709281921387,
+   "ei_input_corr": 0.5961684584617615
+  },
+  "lesioned_units": [
+   37,
+   136,
+   109,
+   147,
+   131,
+   71,
+   30,
+   49,
+   118,
+   44,
+   66,
+   51,
+   14,
+   94,
+   72,
+   123,
+   107,
+   156,
+   13,
+   43,
+   92,
+   121,
+   64,
+   16,
+   35,
+   98,
+   112,
+   126,
+   56,
+   24,
+   4,
+   114
+  ]
+ },
+ "drop10_seed3_k8": {
+  "k": 8,
+  "f0": 1.048119068145752,
+  "f_lesion": 1.0515679121017456,
+  "f_direct": 0.8504464626312256,
+  "direct_loss": 0.19767256081104279,
+  "net_compensation": 1.017447590827942,
+  "net_compensation_ci": [
+   1.0109401444790758,
+   1.0236894152962466
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.029836926609277725,
+    "ci": [
+     -0.03559708626704718,
+     -0.024388917174483167
+    ]
+   },
+   "backups": {
+    "value": 0.9074078798294067,
+    "ci": [
+     0.8999180283861468,
+     0.9144421457305744
+    ]
+   },
+   "normalization": {
+    "value": -0.008739225566387177,
+    "ci": [
+     -0.016987095153065485,
+     -0.0011153241747470437
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.01680726930499077,
+   "backups": 1.0429940223693848,
+   "normalization": -0.008739249780774117
+  },
+  "current_attribution": {
+   "excitation": 0.3204882997586008,
+   "disinhibition": 0.6346864113980383,
+   "threshold_residual": 0.07101210832755836,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 2.112451857883002e-08,
+  "hold_inhibition": {
+   "f": 5.06406652722724e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17844948172569275
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.001300568226724863,
+   "inh_input_to_E_change_frac": -0.009219656698405743
+  },
+  "degeneracy": {
+   "D": 0.10563371330499649,
+   "D_ci": [
+    0.0903601722182575,
+    0.12150266963191096
+   ],
+   "retained_A": 1.0032905340194702,
+   "retained_B": 0.9135620594024658,
+   "retained_AB": 0.8112189173698425
+  },
+  "participation_ratio": 0.43326133489608765,
+  "balance": {
+   "rate_E": 0.11492674797773361,
+   "rate_I": 0.19536608457565308,
+   "inh_over_exc_input": 1.4298739433288574,
+   "ei_input_corr": 0.6264752149581909
+  },
+  "lesioned_units": [
+   54,
+   110,
+   18,
+   124,
+   137,
+   80,
+   156,
+   44
+  ]
+ },
+ "drop10_seed3_k16": {
+  "k": 16,
+  "f0": 1.048119068145752,
+  "f_lesion": 1.0486119985580444,
+  "f_direct": 0.6896242499351501,
+  "direct_loss": 0.35849475860595703,
+  "net_compensation": 1.0013750791549683,
+  "net_compensation_ci": [
+   0.9973133165267039,
+   1.005319561952798
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.012891188263893127,
+    "ci": [
+     -0.01654052876133174,
+     -0.009050567146533264
+    ]
+   },
+   "backups": {
+    "value": 0.9069631099700928,
+    "ci": [
+     0.902786617003542,
+     0.911086307879696
+    ]
+   },
+   "normalization": {
+    "value": -0.060822006314992905,
+    "ci": [
+     -0.06990580056192951,
+     -0.05148761522011782
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.01768374815583229,
+   "backups": 1.0798808336257935,
+   "normalization": -0.06082203611731529
+  },
+  "current_attribution": {
+   "excitation": 0.578583929222232,
+   "disinhibition": 0.3741301917485349,
+   "threshold_residual": 0.10948295706208151,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.723943509115202e-08,
+  "hold_inhibition": {
+   "f": 5.06406652722724e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17844948172569275
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.012555697001516819,
+   "inh_input_to_E_change_frac": 0.04048323631286621
+  },
+  "degeneracy": {
+   "D": 0.19313104450702667,
+   "D_ci": [
+    0.17520010894560256,
+    0.21164019013079813
+   ],
+   "retained_A": 1.0004702806472778,
+   "retained_B": 0.9399798512458801,
+   "retained_AB": 0.7473190426826477
+  },
+  "participation_ratio": 0.43326133489608765,
+  "balance": {
+   "rate_E": 0.11492674797773361,
+   "rate_I": 0.19536608457565308,
+   "inh_over_exc_input": 1.4298739433288574,
+   "ei_input_corr": 0.6264752149581909
+  },
+  "lesioned_units": [
+   54,
+   110,
+   18,
+   124,
+   137,
+   80,
+   156,
+   44,
+   96,
+   30,
+   87,
+   7,
+   84,
+   106,
+   123,
+   136
+  ]
+ },
+ "drop10_seed3_k32": {
+  "k": 32,
+  "f0": 1.048119068145752,
+  "f_lesion": 0.9419300556182861,
+  "f_direct": 0.42186564207077026,
+  "direct_loss": 0.6262533664703369,
+  "net_compensation": 0.8304378986358643,
+  "net_compensation_ci": [
+   0.816266261646457,
+   0.8435303651811864
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.026311596855521202,
+    "ci": [
+     0.02243476683560423,
+     0.030373393353774012
+    ]
+   },
+   "backups": {
+    "value": 0.7638941407203674,
+    "ci": [
+     0.7501280469374414,
+     0.7764476190475208
+    ]
+   },
+   "normalization": {
+    "value": -0.007319652009755373,
+    "ci": [
+     -0.013698459005104299,
+     -0.0008935555201917106
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.00918146874755621,
+   "backups": 0.846938967704773,
+   "normalization": -0.007319663651287556
+  },
+  "current_attribution": {
+   "excitation": 0.12049185488467075,
+   "disinhibition": 0.5643341713947212,
+   "threshold_residual": 0.15293140729593097,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.2871182897278288e-07,
+  "hold_inhibition": {
+   "f": 5.06406652722724e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.17844948172569275
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.010912689380347729,
+   "inh_input_to_E_change_frac": -0.057877931743860245
+  },
+  "degeneracy": {
+   "D": 0.3238905370235443,
+   "D_ci": [
+    0.31252506797388196,
+    0.3357236202415079
+   ],
+   "retained_A": 0.8986861109733582,
+   "retained_B": 0.966524064540863,
+   "retained_AB": 0.5413196682929993
+  },
+  "participation_ratio": 0.43326133489608765,
+  "balance": {
+   "rate_E": 0.11492674797773361,
+   "rate_I": 0.19536608457565308,
+   "inh_over_exc_input": 1.4298739433288574,
+   "ei_input_corr": 0.6264752149581909
+  },
+  "lesioned_units": [
+   54,
+   110,
+   18,
+   124,
+   137,
+   80,
+   156,
+   44,
+   96,
+   30,
+   87,
+   7,
+   84,
+   106,
+   123,
+   136,
+   59,
+   93,
+   20,
+   114,
+   127,
+   49,
+   46,
+   147,
+   72,
+   23,
+   14,
+   21,
+   16,
+   38,
+   158,
+   24
+  ]
+ },
+ "drop10_seed4_k8": {
+  "k": 8,
+  "f0": 1.0326502323150635,
+  "f_lesion": 1.0088564157485962,
+  "f_direct": 0.8618919253349304,
+  "direct_loss": 0.1707581728696823,
+  "net_compensation": 0.8606587052345276,
+  "net_compensation_ci": [
+   0.8519716948074009,
+   0.8686721808696699
+  ],
+  "check_all_inputs_held": 1.7881393432617188e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.004966190550476313,
+    "ci": [
+     -0.011087106593918481,
+     0.0010276774709972842
+    ]
+   },
+   "backups": {
+    "value": 0.7651866674423218,
+    "ci": [
+     0.7496631548059282,
+     0.7798794905768838
+    ]
+   },
+   "normalization": {
+    "value": -0.010931860655546188,
+    "ci": [
+     -0.01988940682972646,
+     -0.0009365645566582367
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.014117210172116756,
+   "backups": 0.8857079148292542,
+   "normalization": -0.010931914672255516
+  },
+  "current_attribution": {
+   "excitation": 0.22878704157560958,
+   "disinhibition": 0.567284838185498,
+   "threshold_residual": 0.07551879738418818,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 5.723851270733604e-08,
+  "hold_inhibition": {
+   "f": 5.4715201119881485e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.168679341673851
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.0010644171852618456,
+   "inh_input_to_E_change_frac": -0.008788743056356907
+  },
+  "degeneracy": {
+   "D": 0.11992885917425156,
+   "D_ci": [
+    0.09997823156235063,
+    0.14084285246282296
+   ],
+   "retained_A": 0.9769585132598877,
+   "retained_B": 0.9219560027122498,
+   "retained_AB": 0.778985857963562
+  },
+  "participation_ratio": 0.47838759422302246,
+  "balance": {
+   "rate_E": 0.09813375771045685,
+   "rate_I": 0.1793109029531479,
+   "inh_over_exc_input": 1.5655994415283203,
+   "ei_input_corr": 0.5840117931365967
+  },
+  "lesioned_units": [
+   110,
+   48,
+   142,
+   13,
+   80,
+   63,
+   151,
+   77
+  ]
+ },
+ "drop10_seed4_k16": {
+  "k": 16,
+  "f0": 1.0326502323150635,
+  "f_lesion": 1.0075666904449463,
+  "f_direct": 0.7120060920715332,
+  "direct_loss": 0.3206441402435303,
+  "net_compensation": 0.9217714667320251,
+  "net_compensation_ci": [
+   0.9141293624296354,
+   0.929720013368386
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.003894382854923606,
+    "ci": [
+     -0.007103403176584839,
+     -0.0007108534130201759
+    ]
+   },
+   "backups": {
+    "value": 0.809905469417572,
+    "ci": [
+     0.7991497847713872,
+     0.8211331907887915
+    ]
+   },
+   "normalization": {
+    "value": 0.036345094442367554,
+    "ci": [
+     0.02728397225054159,
+     0.04511889776339838
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.010056809522211552,
+   "backups": 0.895483136177063,
+   "normalization": 0.036345094442367554
+  },
+  "current_attribution": {
+   "excitation": -0.12912049150890154,
+   "disinhibition": 0.9047035086427849,
+   "threshold_residual": 0.10984339715691895,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 4.2001144673342594e-08,
+  "hold_inhibition": {
+   "f": 5.4715201119881485e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.168679341673851
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.017261266708374023,
+   "inh_input_to_E_change_frac": -0.07878126204013824
+  },
+  "degeneracy": {
+   "D": 0.15823477506637573,
+   "D_ci": [
+    0.14305422275656746,
+    0.17380420815763498
+   ],
+   "retained_A": 0.9757095575332642,
+   "retained_B": 0.9504351019859314,
+   "retained_AB": 0.7679097056388855
+  },
+  "participation_ratio": 0.47838759422302246,
+  "balance": {
+   "rate_E": 0.09813375771045685,
+   "rate_I": 0.1793109029531479,
+   "inh_over_exc_input": 1.5655994415283203,
+   "ei_input_corr": 0.5840117931365967
+  },
+  "lesioned_units": [
+   110,
+   48,
+   142,
+   13,
+   80,
+   63,
+   151,
+   77,
+   128,
+   134,
+   58,
+   69,
+   86,
+   88,
+   121,
+   50
+  ]
+ },
+ "drop10_seed4_k32": {
+  "k": 32,
+  "f0": 1.0326502323150635,
+  "f_lesion": 0.9044843316078186,
+  "f_direct": 0.4645557701587677,
+  "direct_loss": 0.5680943727493286,
+  "net_compensation": 0.7743934392929077,
+  "net_compensation_ci": [
+   0.7610432240196594,
+   0.786832783616111
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": 0.010146859101951122,
+    "ci": [
+     0.007489605301296704,
+     0.012823641094036345
+    ]
+   },
+   "backups": {
+    "value": 0.7056217789649963,
+    "ci": [
+     0.6927147107931748,
+     0.7177726775372001
+    ]
+   },
+   "normalization": {
+    "value": 0.028172632679343224,
+    "ci": [
+     0.023722297244482708,
+     0.0323781804412779
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.010778045281767845,
+   "backups": 0.7569988369941711,
+   "normalization": 0.028172630816698074
+  },
+  "current_attribution": {
+   "excitation": -0.1728083088921442,
+   "disinhibition": 0.7643626478615875,
+   "threshold_residual": 0.15466652282090457,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 5.331413821529907e-08,
+  "hold_inhibition": {
+   "f": 5.4715201119881485e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.168679341673851
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.029857218265533447,
+   "inh_input_to_E_change_frac": -0.1421712189912796
+  },
+  "degeneracy": {
+   "D": 0.30590999126434326,
+   "D_ci": [
+    0.28890549318119885,
+    0.32501943746954204
+   ],
+   "retained_A": 0.8758864402770996,
+   "retained_B": 0.9590304493904114,
+   "retained_AB": 0.5290070176124573
+  },
+  "participation_ratio": 0.47838759422302246,
+  "balance": {
+   "rate_E": 0.09813375771045685,
+   "rate_I": 0.1793109029531479,
+   "inh_over_exc_input": 1.5655994415283203,
+   "ei_input_corr": 0.5840117931365967
+  },
+  "lesioned_units": [
+   110,
+   48,
+   142,
+   13,
+   80,
+   63,
+   151,
+   77,
+   128,
+   134,
+   58,
+   69,
+   86,
+   88,
+   121,
+   50,
+   12,
+   26,
+   31,
+   123,
+   60,
+   81,
+   37,
+   82,
+   90,
+   118,
+   59,
+   14,
+   54,
+   53,
+   25,
+   75
+  ]
+ },
+ "drop20_seed0_k8": {
+  "k": 8,
+  "f0": 1.0606635808944702,
+  "f_lesion": 1.0288523435592651,
+  "f_direct": 0.8936740756034851,
+  "direct_loss": 0.1669895052909851,
+  "net_compensation": 0.8095017671585083,
+  "net_compensation_ci": [
+   0.8022207609416151,
+   0.8166643001528676
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.05324598401784897,
+    "ci": [
+     -0.057058591799845994,
+     -0.04948573528799253
+    ]
+   },
+   "backups": {
+    "value": 0.7144052386283875,
+    "ci": [
+     0.7080102509407328,
+     0.720207724178552
+    ]
+   },
+   "normalization": {
+    "value": -0.09221991151571274,
+    "ci": [
+     -0.09498815497143234,
+     -0.08896966315251296
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.0033078750129789114,
+   "backups": 0.9050294756889343,
+   "normalization": -0.09221984446048737
+  },
+  "current_attribution": {
+   "excitation": 0.8937991746914908,
+   "disinhibition": -0.031259704210315535,
+   "threshold_residual": 0.0391820681407786,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 7.299704174457133e-08,
+  "hold_inhibition": {
+   "f": 4.249159357705423e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.2687971293926239
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.012207313440740108,
+   "inh_input_to_E_change_frac": 0.02584741823375225
+  },
+  "degeneracy": {
+   "D": 0.0040029799565672874,
+   "D_ci": [
+    0.0029465744767535394,
+    0.00492977818657937
+   ],
+   "retained_A": 0.9700081944465637,
+   "retained_B": 0.9544104933738708,
+   "retained_AB": 0.9204156994819641
+  },
+  "participation_ratio": 0.5209149718284607,
+  "balance": {
+   "rate_E": 0.15254293382167816,
+   "rate_I": 0.24827216565608978,
+   "inh_over_exc_input": 1.3697165250778198,
+   "ei_input_corr": 0.696403980255127
+  },
+  "lesioned_units": [
+   48,
+   149,
+   8,
+   95,
+   7,
+   147,
+   158,
+   89
+  ]
+ },
+ "drop20_seed0_k16": {
+  "k": 16,
+  "f0": 1.0606635808944702,
+  "f_lesion": 1.007514238357544,
+  "f_direct": 0.7483054995536804,
+  "direct_loss": 0.3123580813407898,
+  "net_compensation": 0.8298442363739014,
+  "net_compensation_ci": [
+   0.8215881265442749,
+   0.8377866844785304
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.04670625552535057,
+    "ci": [
+     -0.05343286973936227,
+     -0.040753057971147956
+    ]
+   },
+   "backups": {
+    "value": 0.7367551326751709,
+    "ci": [
+     0.7293826399169423,
+     0.7435509105805925
+    ]
+   },
+   "normalization": {
+    "value": -0.06645411252975464,
+    "ci": [
+     -0.07114778665888448,
+     -0.06149616185088451
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.009229500778019428,
+   "backups": 0.8870688676834106,
+   "normalization": -0.06645408272743225
+  },
+  "current_attribution": {
+   "excitation": 0.6432901237076851,
+   "disinhibition": 0.15489455298054633,
+   "threshold_residual": 0.09811364695423089,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 4.541128695301211e-09,
+  "hold_inhibition": {
+   "f": 4.249159357705423e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.2687971293926239
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.016054287552833557,
+   "inh_input_to_E_change_frac": 0.028961170464754105
+  },
+  "degeneracy": {
+   "D": 0.018227605149149895,
+   "D_ci": [
+    0.013727612511530424,
+    0.022953050566302403
+   ],
+   "retained_A": 0.9498904943466187,
+   "retained_B": 0.9590587019920349,
+   "retained_AB": 0.8907214403152466
+  },
+  "participation_ratio": 0.5209149718284607,
+  "balance": {
+   "rate_E": 0.15254293382167816,
+   "rate_I": 0.24827216565608978,
+   "inh_over_exc_input": 1.3697165250778198,
+   "ei_input_corr": 0.696403980255127
+  },
+  "lesioned_units": [
+   48,
+   149,
+   8,
+   95,
+   7,
+   147,
+   158,
+   89,
+   157,
+   113,
+   127,
+   74,
+   99,
+   111,
+   124,
+   125
+  ]
+ },
+ "drop20_seed0_k32": {
+  "k": 32,
+  "f0": 1.0606635808944702,
+  "f_lesion": 1.0075137615203857,
+  "f_direct": 0.49952980875968933,
+  "direct_loss": 0.5611338019371033,
+  "net_compensation": 0.9052812457084656,
+  "net_compensation_ci": [
+   0.9000411270197269,
+   0.909944513891747
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.047003842890262604,
+    "ci": [
+     -0.05062870784246516,
+     -0.04369636924518376
+    ]
+   },
+   "backups": {
+    "value": 0.8314353227615356,
+    "ci": [
+     0.8246330221331253,
+     0.8378694229043276
+    ]
+   },
+   "normalization": {
+    "value": -0.05328642949461937,
+    "ci": [
+     -0.056958665051624745,
+     -0.04937282089013061
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.004691974259912968,
+   "backups": 0.9538758397102356,
+   "normalization": -0.05328642204403877
+  },
+  "current_attribution": {
+   "excitation": 0.36951179821511254,
+   "disinhibition": 0.31771172634543987,
+   "threshold_residual": 0.27134418275758815,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.956563632279142e-08,
+  "hold_inhibition": {
+   "f": 4.249159357705423e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.2687971293926239
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.01968618482351303,
+   "inh_input_to_E_change_frac": 0.021149657666683197
+  },
+  "degeneracy": {
+   "D": 0.08382396399974823,
+   "D_ci": [
+    0.07658387823813974,
+    0.09121213463135701
+   ],
+   "retained_A": 0.9498900175094604,
+   "retained_B": 0.9777214527130127,
+   "retained_AB": 0.843787670135498
+  },
+  "participation_ratio": 0.5209149718284607,
+  "balance": {
+   "rate_E": 0.15254293382167816,
+   "rate_I": 0.24827216565608978,
+   "inh_over_exc_input": 1.3697165250778198,
+   "ei_input_corr": 0.696403980255127
+  },
+  "lesioned_units": [
+   48,
+   149,
+   8,
+   95,
+   7,
+   147,
+   158,
+   89,
+   157,
+   113,
+   127,
+   74,
+   99,
+   111,
+   124,
+   125,
+   104,
+   56,
+   136,
+   114,
+   42,
+   151,
+   153,
+   123,
+   100,
+   37,
+   122,
+   108,
+   103,
+   134,
+   61,
+   10
+  ]
+ },
+ "drop20_seed1_k8": {
+  "k": 8,
+  "f0": 1.0458691120147705,
+  "f_lesion": 1.0139371156692505,
+  "f_direct": 0.8398616313934326,
+  "direct_loss": 0.20600755512714386,
+  "net_compensation": 0.8449955582618713,
+  "net_compensation_ci": [
+   0.8317843491073929,
+   0.8574052396730318
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.04935532063245773,
+    "ci": [
+     -0.05339314784186957,
+     -0.04553172564979861
+    ]
+   },
+   "backups": {
+    "value": 0.7212950587272644,
+    "ci": [
+     0.7070319730055968,
+     0.7351821144586335
+    ]
+   },
+   "normalization": {
+    "value": 0.04493067413568497,
+    "ci": [
+     0.03448277638113184,
+     0.05627293994375473
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.015297595411539078,
+   "backups": 0.8153625726699829,
+   "normalization": 0.04493067041039467
+  },
+  "current_attribution": {
+   "excitation": 0.0009530036013556088,
+   "disinhibition": 0.6540033141571102,
+   "threshold_residual": 0.1451086688810716,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 9.878806084273606e-08,
+  "hold_inhibition": {
+   "f": 0.0001286281185457483,
+   "rate_E": 0.0002488474710844457,
+   "rate_E_clean": 0.19906623661518097
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.01350543461740017,
+   "inh_input_to_E_change_frac": -0.0443728081882
+  },
+  "degeneracy": {
+   "D": 0.00445409445092082,
+   "D_ci": [
+    -0.0003826169035710335,
+    0.009455647919319745
+   ],
+   "retained_A": 0.9694684743881226,
+   "retained_B": 0.9605933427810669,
+   "retained_AB": 0.925607442855835
+  },
+  "participation_ratio": 0.39871472120285034,
+  "balance": {
+   "rate_E": 0.11878753453493118,
+   "rate_I": 0.2341347485780716,
+   "inh_over_exc_input": 1.5096945762634277,
+   "ei_input_corr": 0.5998228788375854
+  },
+  "lesioned_units": [
+   150,
+   54,
+   107,
+   135,
+   82,
+   39,
+   75,
+   154
+  ]
+ },
+ "drop20_seed1_k16": {
+  "k": 16,
+  "f0": 1.0458691120147705,
+  "f_lesion": 1.020377278327942,
+  "f_direct": 0.6674984693527222,
+  "direct_loss": 0.3783706724643707,
+  "net_compensation": 0.9326271414756775,
+  "net_compensation_ci": [
+   0.9189766408039033,
+   0.9460189713444956
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.03592502698302269,
+    "ci": [
+     -0.040158307703384945,
+     -0.03187435632065321
+    ]
+   },
+   "backups": {
+    "value": 0.8153875470161438,
+    "ci": [
+     0.7991529358265412,
+     0.8307493065452006
+    ]
+   },
+   "normalization": {
+    "value": 0.07677467912435532,
+    "ci": [
+     0.06894636828015972,
+     0.08470178200339121
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.0055685206316411495,
+   "backups": 0.8614209890365601,
+   "normalization": 0.07677474617958069
+  },
+  "current_attribution": {
+   "excitation": -0.2029660020039362,
+   "disinhibition": 0.7983695353809105,
+   "threshold_residual": 0.2604489299120913,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 6.799296881077055e-08,
+  "hold_inhibition": {
+   "f": 0.00012841104762628675,
+   "rate_E": 0.000248442345764488,
+   "rate_E_clean": 0.19906623661518097
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.03882184252142906,
+   "inh_input_to_E_change_frac": -0.12505410611629486
+  },
+  "degeneracy": {
+   "D": 0.08976724743843079,
+   "D_ci": [
+    0.07432568359242486,
+    0.10602722040244315
+   ],
+   "retained_A": 0.9756261706352234,
+   "retained_B": 0.9676259756088257,
+   "retained_AB": 0.8534846901893616
+  },
+  "participation_ratio": 0.39871472120285034,
+  "balance": {
+   "rate_E": 0.11878753453493118,
+   "rate_I": 0.2341347485780716,
+   "inh_over_exc_input": 1.5096945762634277,
+   "ei_input_corr": 0.5998228788375854
+  },
+  "lesioned_units": [
+   150,
+   54,
+   107,
+   135,
+   82,
+   39,
+   75,
+   154,
+   69,
+   83,
+   61,
+   1,
+   143,
+   66,
+   41,
+   57
+  ]
+ },
+ "drop20_seed1_k32": {
+  "k": 32,
+  "f0": 1.0458691120147705,
+  "f_lesion": 1.0522007942199707,
+  "f_direct": 0.3829708993434906,
+  "direct_loss": 0.6628982424736023,
+  "net_compensation": 1.0095512866973877,
+  "net_compensation_ci": [
+   1.0014419155995886,
+   1.0182113236774846
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.019715256989002228,
+    "ci": [
+     -0.022773687376798475,
+     -0.016599775339581558
+    ]
+   },
+   "backups": {
+    "value": 0.9387412071228027,
+    "ci": [
+     0.9288370857794368,
+     0.9487831540788322
+    ]
+   },
+   "normalization": {
+    "value": 0.057251475751399994,
+    "ci": [
+     0.04927194586454863,
+     0.06547055663419787
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.00384244741871953,
+   "backups": 0.9561423063278198,
+   "normalization": 0.057251498103141785
+  },
+  "current_attribution": {
+   "excitation": -0.0500793805326524,
+   "disinhibition": 0.5997996508951465,
+   "threshold_residual": 0.4025795509220042,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.269025250496327e-08,
+  "hold_inhibition": {
+   "f": 0.00012831890489906073,
+   "rate_E": 0.00024825605214573443,
+   "rate_E_clean": 0.19906623661518097
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.05404263362288475,
+   "inh_input_to_E_change_frac": -0.1802998185157776
+  },
+  "degeneracy": {
+   "D": 0.25608325004577637,
+   "D_ci": [
+    0.22157274865428916,
+    0.29327806978300214
+   ],
+   "retained_A": 1.0060540437698364,
+   "retained_B": 0.9793978929519653,
+   "retained_AB": 0.7293684482574463
+  },
+  "participation_ratio": 0.39871472120285034,
+  "balance": {
+   "rate_E": 0.11878753453493118,
+   "rate_I": 0.2341347485780716,
+   "inh_over_exc_input": 1.5096945762634277,
+   "ei_input_corr": 0.5998228788375854
+  },
+  "lesioned_units": [
+   150,
+   54,
+   107,
+   135,
+   82,
+   39,
+   75,
+   154,
+   69,
+   83,
+   61,
+   1,
+   143,
+   66,
+   41,
+   57,
+   132,
+   3,
+   106,
+   130,
+   141,
+   31,
+   121,
+   36,
+   123,
+   131,
+   148,
+   7,
+   68,
+   149,
+   77,
+   97
+  ]
+ },
+ "drop20_seed2_k8": {
+  "k": 8,
+  "f0": 1.0602775812149048,
+  "f_lesion": 1.0314127206802368,
+  "f_direct": 0.8505483865737915,
+  "direct_loss": 0.20972906053066254,
+  "net_compensation": 0.862371563911438,
+  "net_compensation_ci": [
+   0.8532845285741782,
+   0.8717426224133636
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.050004713237285614,
+    "ci": [
+     -0.05874714109571792,
+     -0.04128371624432624
+    ]
+   },
+   "backups": {
+    "value": 0.7644043564796448,
+    "ci": [
+     0.7521643890086152,
+     0.7767187702990294
+    ]
+   },
+   "normalization": {
+    "value": -0.0008889183518476784,
+    "ci": [
+     -0.011680608015648561,
+     0.010168154601923529
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.008956928737461567,
+   "backups": 0.8722174167633057,
+   "normalization": -0.0008889685850590467
+  },
+  "current_attribution": {
+   "excitation": 0.2979107019065941,
+   "disinhibition": 0.5093236939897529,
+   "threshold_residual": 0.056026100133438214,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.646671187240713e-08,
+  "hold_inhibition": {
+   "f": -5.355104901183516e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.22477315366268158
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.004067547619342804,
+   "inh_input_to_E_change_frac": -0.017271503806114197
+  },
+  "degeneracy": {
+   "D": -0.00020520840189419687,
+   "D_ci": [
+    -0.002528445763252421,
+    0.002086772982554974
+   ],
+   "retained_A": 0.9727761149406433,
+   "retained_B": 0.9627046585083008,
+   "retained_AB": 0.9356862306594849
+  },
+  "participation_ratio": 0.42278528213500977,
+  "balance": {
+   "rate_E": 0.12729698419570923,
+   "rate_I": 0.241097554564476,
+   "inh_over_exc_input": 1.4631035327911377,
+   "ei_input_corr": 0.6955412030220032
+  },
+  "lesioned_units": [
+   49,
+   72,
+   114,
+   109,
+   13,
+   136,
+   89,
+   118
+  ]
+ },
+ "drop20_seed2_k16": {
+  "k": 16,
+  "f0": 1.0602775812149048,
+  "f_lesion": 1.0177693367004395,
+  "f_direct": 0.6730204820632935,
+  "direct_loss": 0.38725700974464417,
+  "net_compensation": 0.8902325630187988,
+  "net_compensation_ci": [
+   0.8812953089722116,
+   0.8992591860875487
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.06625097990036011,
+    "ci": [
+     -0.07438520884359712,
+     -0.057992770618001746
+    ]
+   },
+   "backups": {
+    "value": 0.804633378982544,
+    "ci": [
+     0.7944509464786803,
+     0.814774055526414
+    ]
+   },
+   "normalization": {
+    "value": 0.010378197766840458,
+    "ci": [
+     0.0030863064161199367,
+     0.016982439877157737
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.010427193716168404,
+   "backups": 0.8902816772460938,
+   "normalization": 0.01037820428609848
+  },
+  "current_attribution": {
+   "excitation": 0.21296015472762478,
+   "disinhibition": 0.5435155668429942,
+   "threshold_residual": 0.12337867911571858,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 4.195363711989586e-08,
+  "hold_inhibition": {
+   "f": -5.355104901183516e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.22477315366268158
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.011730309575796127,
+   "inh_input_to_E_change_frac": -0.04254736378788948
+  },
+  "degeneracy": {
+   "D": -0.0017612115480005741,
+   "D_ci": [
+    -0.0044596054324729266,
+    0.0008496608851601163
+   ],
+   "retained_A": 0.9599083662033081,
+   "retained_B": 0.9669269323348999,
+   "retained_AB": 0.9285966753959656
+  },
+  "participation_ratio": 0.42278528213500977,
+  "balance": {
+   "rate_E": 0.12729698419570923,
+   "rate_I": 0.241097554564476,
+   "inh_over_exc_input": 1.4631035327911377,
+   "ei_input_corr": 0.6955412030220032
+  },
+  "lesioned_units": [
+   49,
+   72,
+   114,
+   109,
+   13,
+   136,
+   89,
+   118,
+   51,
+   95,
+   66,
+   14,
+   37,
+   117,
+   40,
+   104
+  ]
+ },
+ "drop20_seed2_k32": {
+  "k": 32,
+  "f0": 1.0602775812149048,
+  "f_lesion": 1.0604228973388672,
+  "f_direct": 0.4015241861343384,
+  "direct_loss": 0.6587532758712769,
+  "net_compensation": 1.0002208948135376,
+  "net_compensation_ci": [
+   0.9937231436415461,
+   1.007084001058678
+  ],
+  "check_all_inputs_held": 2.086162567138672e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.023330671712756157,
+    "ci": [
+     -0.03011279175499748,
+     -0.016995642504736518
+    ]
+   },
+   "backups": {
+    "value": 0.9237717390060425,
+    "ci": [
+     0.9162268390353634,
+     0.9316363300916867
+    ]
+   },
+   "normalization": {
+    "value": 0.06188999116420746,
+    "ci": [
+     0.05600331780566619,
+     0.0672033465636965
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.003619203343987465,
+   "backups": 0.9419501423835754,
+   "normalization": 0.06188999488949776
+  },
+  "current_attribution": {
+   "excitation": -0.11262893087849978,
+   "disinhibition": 0.7406190672749643,
+   "threshold_residual": 0.31034059214013404,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.7138744135003492e-07,
+  "hold_inhibition": {
+   "f": -5.355104901183516e-11,
+   "rate_E": 0.0,
+   "rate_E_clean": 0.22477315366268158
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.055296942591667175,
+   "inh_input_to_E_change_frac": -0.17505230009555817
+  },
+  "degeneracy": {
+   "D": 0.12340983748435974,
+   "D_ci": [
+    0.1168366376683116,
+    0.1301108941663988
+   ],
+   "retained_A": 1.0001370906829834,
+   "retained_B": 0.9904590249061584,
+   "retained_AB": 0.8671863079071045
+  },
+  "participation_ratio": 0.42278528213500977,
+  "balance": {
+   "rate_E": 0.12729698419570923,
+   "rate_I": 0.241097554564476,
+   "inh_over_exc_input": 1.4631035327911377,
+   "ei_input_corr": 0.6955412030220032
+  },
+  "lesioned_units": [
+   49,
+   72,
+   114,
+   109,
+   13,
+   136,
+   89,
+   118,
+   51,
+   95,
+   66,
+   14,
+   37,
+   117,
+   40,
+   104,
+   144,
+   16,
+   19,
+   79,
+   75,
+   129,
+   28,
+   102,
+   44,
+   30,
+   156,
+   126,
+   145,
+   20,
+   48,
+   116
+  ]
+ },
+ "drop20_seed3_k8": {
+  "k": 8,
+  "f0": 1.0625401735305786,
+  "f_lesion": 1.042554497718811,
+  "f_direct": 0.8387458920478821,
+  "direct_loss": 0.22379428148269653,
+  "net_compensation": 0.9106966853141785,
+  "net_compensation_ci": [
+   0.8956698037633104,
+   0.9245051513592014
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.06759387999773026,
+    "ci": [
+     -0.07405241508732004,
+     -0.06177046160430433
+    ]
+   },
+   "backups": {
+    "value": 0.8138676881790161,
+    "ci": [
+     0.7979531072332195,
+     0.8285538807719814
+    ]
+   },
+   "normalization": {
+    "value": -0.16478240489959717,
+    "ci": [
+     -0.17381414274775012,
+     -0.1547490118620425
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.009230081923305988,
+   "backups": 1.0847092866897583,
+   "normalization": -0.16478244960308075
+  },
+  "current_attribution": {
+   "excitation": 1.7703677711208383,
+   "disinhibition": -0.7324342248068726,
+   "threshold_residual": 0.03754557271726089,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.5886032489476065e-08,
+  "hold_inhibition": {
+   "f": 2.3207399863167666e-05,
+   "rate_E": 5.6599255913170055e-05,
+   "rate_E_clean": 0.21902413666248322
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.032429393380880356,
+   "inh_input_to_E_change_frac": 0.09237149357795715
+  },
+  "degeneracy": {
+   "D": 0.017761023715138435,
+   "D_ci": [
+    0.015016355005576087,
+    0.020860371505001463
+   ],
+   "retained_A": 0.9811906814575195,
+   "retained_B": 0.9618391990661621,
+   "retained_AB": 0.925268828868866
+  },
+  "participation_ratio": 0.413428395986557,
+  "balance": {
+   "rate_E": 0.13049757480621338,
+   "rate_I": 0.2346283495426178,
+   "inh_over_exc_input": 1.4220691919326782,
+   "ei_input_corr": 0.6777618527412415
+  },
+  "lesioned_units": [
+   121,
+   6,
+   54,
+   110,
+   49,
+   24,
+   44,
+   2
+  ]
+ },
+ "drop20_seed3_k16": {
+  "k": 16,
+  "f0": 1.0625401735305786,
+  "f_lesion": 1.0392285585403442,
+  "f_direct": 0.6693314909934998,
+  "direct_loss": 0.3932085335254669,
+  "net_compensation": 0.9407145977020264,
+  "net_compensation_ci": [
+   0.9324999904577695,
+   0.9484026908452982
+  ],
+  "check_all_inputs_held": 3.5762786865234375e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.0576288141310215,
+    "ci": [
+     -0.0620865234305779,
+     -0.05318834982928424
+    ]
+   },
+   "backups": {
+    "value": 0.8432192206382751,
+    "ci": [
+     0.8327606842042972,
+     0.8532714749272972
+    ]
+   },
+   "normalization": {
+    "value": -0.11647949367761612,
+    "ci": [
+     -0.12613837533492228,
+     -0.10663025133690612
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.013263517059385777,
+   "backups": 1.0704576969146729,
+   "normalization": -0.11647950112819672
+  },
+  "current_attribution": {
+   "excitation": 1.2140083943407436,
+   "disinhibition": -0.23044564419179212,
+   "threshold_residual": 0.07363125174844203,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 9.693282954081894e-08,
+  "hold_inhibition": {
+   "f": 2.3063304979586974e-05,
+   "rate_E": 5.6317901908187196e-05,
+   "rate_E_clean": 0.21902413666248322
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.03730635717511177,
+   "inh_input_to_E_change_frac": 0.10072267800569534
+  },
+  "degeneracy": {
+   "D": 0.10575563460588455,
+   "D_ci": [
+    0.08975924472278986,
+    0.1224375685738082
+   ],
+   "retained_A": 0.9780604839324951,
+   "retained_B": 0.9501751065254211,
+   "retained_AB": 0.8224799633026123
+  },
+  "participation_ratio": 0.413428395986557,
+  "balance": {
+   "rate_E": 0.13049757480621338,
+   "rate_I": 0.2346283495426178,
+   "inh_over_exc_input": 1.4220691919326782,
+   "ei_input_corr": 0.6777618527412415
+  },
+  "lesioned_units": [
+   121,
+   6,
+   54,
+   110,
+   49,
+   24,
+   44,
+   2,
+   137,
+   20,
+   72,
+   156,
+   18,
+   23,
+   77,
+   19
+  ]
+ },
+ "drop20_seed3_k32": {
+  "k": 32,
+  "f0": 1.0625401735305786,
+  "f_lesion": 1.0298644304275513,
+  "f_direct": 0.4124835133552551,
+  "direct_loss": 0.6500566005706787,
+  "net_compensation": 0.949734091758728,
+  "net_compensation_ci": [
+   0.9428644920255131,
+   0.9560592288479166
+  ],
+  "check_all_inputs_held": 2.682209014892578e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.03649669885635376,
+    "ci": [
+     -0.041752406318623585,
+     -0.031346104804703824
+    ]
+   },
+   "backups": {
+    "value": 0.8739067316055298,
+    "ci": [
+     0.8658674941674993,
+     0.8813653398017078
+    ]
+   },
+   "normalization": {
+    "value": -0.06411178410053253,
+    "ci": [
+     -0.07220342909998284,
+     -0.05603437635126155
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.011520509608089924,
+   "backups": 1.0253663063049316,
+   "normalization": -0.06411179155111313
+  },
+  "current_attribution": {
+   "excitation": 0.5726579706477268,
+   "disinhibition": 0.24090069905576125,
+   "threshold_residual": 0.20028722352729747,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 9.920944510355412e-09,
+  "hold_inhibition": {
+   "f": 2.2986869225860573e-05,
+   "rate_E": 5.6169970775954425e-05,
+   "rate_E_clean": 0.21902413666248322
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.02571515366435051,
+   "inh_input_to_E_change_frac": 0.05098585784435272
+  },
+  "degeneracy": {
+   "D": 0.24534645676612854,
+   "D_ci": [
+    0.2094955060033244,
+    0.281329383808159
+   ],
+   "retained_A": 0.9692475199699402,
+   "retained_B": 0.9831972122192383,
+   "retained_AB": 0.7070983648300171
+  },
+  "participation_ratio": 0.413428395986557,
+  "balance": {
+   "rate_E": 0.13049757480621338,
+   "rate_I": 0.2346283495426178,
+   "inh_over_exc_input": 1.4220691919326782,
+   "ei_input_corr": 0.6777618527412415
+  },
+  "lesioned_units": [
+   121,
+   6,
+   54,
+   110,
+   49,
+   24,
+   44,
+   2,
+   137,
+   20,
+   72,
+   156,
+   18,
+   23,
+   77,
+   19,
+   93,
+   84,
+   158,
+   99,
+   106,
+   34,
+   14,
+   26,
+   38,
+   114,
+   123,
+   115,
+   80,
+   25,
+   59,
+   124
+  ]
+ },
+ "drop20_seed4_k8": {
+  "k": 8,
+  "f0": 1.0414332151412964,
+  "f_lesion": 1.0267263650894165,
+  "f_direct": 0.8607202768325806,
+  "direct_loss": 0.18071289360523224,
+  "net_compensation": 0.9186180830001831,
+  "net_compensation_ci": [
+   0.9085354038550062,
+   0.9289201337013127
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.019154472276568413,
+    "ci": [
+     -0.023114591597387928,
+     -0.015403737017427624
+    ]
+   },
+   "backups": {
+    "value": 0.8212985396385193,
+    "ci": [
+     0.8116224794302194,
+     0.8304553637674863
+    ]
+   },
+   "normalization": {
+    "value": 0.003863789141178131,
+    "ci": [
+     -0.001819816571701482,
+     0.00953398601976568
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.01850268617272377,
+   "backups": 0.9332570433616638,
+   "normalization": 0.0038638184778392315
+  },
+  "current_attribution": {
+   "excitation": 0.3896266787450638,
+   "disinhibition": 0.48696360987074183,
+   "threshold_residual": 0.03816403818465518,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 6.227811699677233e-08,
+  "hold_inhibition": {
+   "f": 1.1579631973290816e-05,
+   "rate_E": 0.000120847653306555,
+   "rate_E_clean": 0.1887446641921997
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.006060869432985783,
+   "inh_input_to_E_change_frac": -0.023319629952311516
+  },
+  "degeneracy": {
+   "D": 0.04064350202679634,
+   "D_ci": [
+    0.03345205782460403,
+    0.04867875122209738
+   ],
+   "retained_A": 0.9858782887458801,
+   "retained_B": 0.9529598951339722,
+   "retained_AB": 0.8981947302818298
+  },
+  "participation_ratio": 0.46225953102111816,
+  "balance": {
+   "rate_E": 0.10824897140264511,
+   "rate_I": 0.2143932282924652,
+   "inh_over_exc_input": 1.5788516998291016,
+   "ei_input_corr": 0.5409737229347229
+  },
+  "lesioned_units": [
+   110,
+   13,
+   128,
+   7,
+   63,
+   65,
+   14,
+   86
+  ]
+ },
+ "drop20_seed4_k16": {
+  "k": 16,
+  "f0": 1.0414332151412964,
+  "f_lesion": 1.0143332481384277,
+  "f_direct": 0.7058903574943542,
+  "direct_loss": 0.335542768239975,
+  "net_compensation": 0.919235348701477,
+  "net_compensation_ci": [
+   0.9130172129328131,
+   0.9258374002028535
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.047409914433956146,
+    "ci": [
+     -0.05244655367375251,
+     -0.042246286960098155
+    ]
+   },
+   "backups": {
+    "value": 0.8465158343315125,
+    "ci": [
+     0.8405181258556194,
+     0.8526543768887836
+    ]
+   },
+   "normalization": {
+    "value": -0.03400679677724838,
+    "ci": [
+     -0.0399974037112583,
+     -0.02779254505570282
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.018192816525697708,
+   "backups": 0.971435010433197,
+   "normalization": -0.03400680422782898
+  },
+  "current_attribution": {
+   "excitation": 0.6339124342622805,
+   "disinhibition": 0.26151677417079944,
+   "threshold_residual": 0.0578129664346053,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 2.193837922437325e-08,
+  "hold_inhibition": {
+   "f": 1.1325733794365078e-05,
+   "rate_E": 0.00011934569192817435,
+   "rate_E_clean": 0.1887446641921997
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.0024456637911498547,
+   "inh_input_to_E_change_frac": -0.000225131050683558
+  },
+  "degeneracy": {
+   "D": 0.002455736743286252,
+   "D_ci": [
+    -0.0007940341422445271,
+    0.005911527137039228
+   ],
+   "retained_A": 0.9739782214164734,
+   "retained_B": 0.9722592830657959,
+   "retained_AB": 0.9437816739082336
+  },
+  "participation_ratio": 0.46225953102111816,
+  "balance": {
+   "rate_E": 0.10824897140264511,
+   "rate_I": 0.2143932282924652,
+   "inh_over_exc_input": 1.5788516998291016,
+   "ei_input_corr": 0.5409737229347229
+  },
+  "lesioned_units": [
+   110,
+   13,
+   128,
+   7,
+   63,
+   65,
+   14,
+   86,
+   59,
+   31,
+   142,
+   15,
+   151,
+   90,
+   53,
+   56
+  ]
+ },
+ "drop20_seed4_k32": {
+  "k": 32,
+  "f0": 1.0414332151412964,
+  "f_lesion": 1.0323991775512695,
+  "f_direct": 0.4500584304332733,
+  "direct_loss": 0.5913747549057007,
+  "net_compensation": 0.984723687171936,
+  "net_compensation_ci": [
+   0.9774345816629854,
+   0.9923558405323691
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.03675077110528946,
+    "ci": [
+     -0.03966929919732659,
+     -0.03395154156178775
+    ]
+   },
+   "backups": {
+    "value": 0.9200026392936707,
+    "ci": [
+     0.9129259754164383,
+     0.9278126027291016
+    ]
+   },
+   "normalization": {
+    "value": -0.0355321504175663,
+    "ci": [
+     -0.041851129481599775,
+     -0.029152712679385753
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.008224361576139927,
+   "backups": 1.0284801721572876,
+   "normalization": -0.035532135516405106
+  },
+  "current_attribution": {
+   "excitation": 0.4289969422338404,
+   "disinhibition": 0.40040272648968084,
+   "threshold_residual": 0.19085624306187032,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 8.909705040416327e-08,
+  "hold_inhibition": {
+   "f": 1.1192200872756075e-05,
+   "rate_E": 0.00011851700401166454,
+   "rate_E_clean": 0.1887446641921997
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.0024333850014954805,
+   "inh_input_to_E_change_frac": -0.013803972862660885
+  },
+  "degeneracy": {
+   "D": 0.1644686758518219,
+   "D_ci": [
+    0.1470852890130336,
+    0.18105352750427844
+   ],
+   "retained_A": 0.9913253784179688,
+   "retained_B": 0.9903081059455872,
+   "retained_AB": 0.8171648979187012
+  },
+  "participation_ratio": 0.46225953102111816,
+  "balance": {
+   "rate_E": 0.10824897140264511,
+   "rate_I": 0.2143932282924652,
+   "inh_over_exc_input": 1.5788516998291016,
+   "ei_input_corr": 0.5409737229347229
+  },
+  "lesioned_units": [
+   110,
+   13,
+   128,
+   7,
+   63,
+   65,
+   14,
+   86,
+   59,
+   31,
+   142,
+   15,
+   151,
+   90,
+   53,
+   56,
+   96,
+   157,
+   0,
+   55,
+   88,
+   64,
+   82,
+   43,
+   121,
+   26,
+   41,
+   77,
+   54,
+   141,
+   16,
+   49
+  ]
+ },
+ "drop30_seed0_k8": {
+  "k": 8,
+  "f0": 1.0616787672042847,
+  "f_lesion": 1.0302611589431763,
+  "f_direct": 0.9045264720916748,
+  "direct_loss": 0.15715236961841583,
+  "net_compensation": 0.8000813722610474,
+  "net_compensation_ci": [
+   0.7885298468276046,
+   0.8110473670471677
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.06856585294008255,
+    "ci": [
+     -0.07333698072225638,
+     -0.0639980305196182
+    ]
+   },
+   "backups": {
+    "value": 0.6694064140319824,
+    "ci": [
+     0.6592375603241026,
+     0.6791141631041482
+    ]
+   },
+   "normalization": {
+    "value": -0.06768833100795746,
+    "ci": [
+     -0.07578148304913582,
+     -0.05832628926700671
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.00013665524602402002,
+   "backups": 0.867633044719696,
+   "normalization": -0.06768836081027985
+  },
+  "current_attribution": {
+   "excitation": 0.804940909703359,
+   "disinhibition": 0.03802626962094919,
+   "threshold_residual": 0.024802390730337426,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.6301668159801608e-07,
+  "hold_inhibition": {
+   "f": 2.9807049486407777e-06,
+   "rate_E": 1.7447617210564204e-05,
+   "rate_E_clean": 0.3087274432182312
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.009983286261558533,
+   "inh_input_to_E_change_frac": 0.015529860742390156
+  },
+  "degeneracy": {
+   "D": 0.00896694976836443,
+   "D_ci": [
+    0.007529880953155953,
+    0.010433454721634915
+   ],
+   "retained_A": 0.9704076051712036,
+   "retained_B": 0.9576776623725891,
+   "retained_AB": 0.9191182255744934
+  },
+  "participation_ratio": 0.5182785987854004,
+  "balance": {
+   "rate_E": 0.1599622666835785,
+   "rate_I": 0.28268444538116455,
+   "inh_over_exc_input": 1.4203804731369019,
+   "ei_input_corr": 0.7126114368438721
+  },
+  "lesioned_units": [
+   6,
+   48,
+   74,
+   136,
+   36,
+   127,
+   39,
+   125
+  ]
+ },
+ "drop30_seed0_k16": {
+  "k": 16,
+  "f0": 1.0616787672042847,
+  "f_lesion": 0.9973092675209045,
+  "f_direct": 0.7631027698516846,
+  "direct_loss": 0.2985760271549225,
+  "net_compensation": 0.7844113111495972,
+  "net_compensation_ci": [
+   0.7758828373463907,
+   0.7925952618117506
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.09201926738023758,
+    "ci": [
+     -0.09637982863643436,
+     -0.08756213544556002
+    ]
+   },
+   "backups": {
+    "value": 0.6770114302635193,
+    "ci": [
+     0.6671409029039709,
+     0.686782828072427
+    ]
+   },
+   "normalization": {
+    "value": -0.0765296220779419,
+    "ci": [
+     -0.08261583785739175,
+     -0.0700366103706415
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.004246571101248264,
+   "backups": 0.8651874661445618,
+   "normalization": -0.07652964442968369
+  },
+  "current_attribution": {
+   "excitation": 0.7841617583544284,
+   "disinhibition": 0.004138806521533208,
+   "threshold_residual": 0.07264028453621378,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.061671055513358e-07,
+  "hold_inhibition": {
+   "f": 2.792818804664421e-06,
+   "rate_E": 1.615789733477868e-05,
+   "rate_E_clean": 0.3087274432182312
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.022257979959249496,
+   "inh_input_to_E_change_frac": 0.035665709525346756
+  },
+  "degeneracy": {
+   "D": 0.005680652800947428,
+   "D_ci": [
+    0.003146096874563227,
+    0.00838341755368674
+   ],
+   "retained_A": 0.9393700957298279,
+   "retained_B": 0.959721565246582,
+   "retained_AB": 0.8934109210968018
+  },
+  "participation_ratio": 0.5182785987854004,
+  "balance": {
+   "rate_E": 0.1599622666835785,
+   "rate_I": 0.28268444538116455,
+   "inh_over_exc_input": 1.4203804731369019,
+   "ei_input_corr": 0.7126114368438721
+  },
+  "lesioned_units": [
+   6,
+   48,
+   74,
+   136,
+   36,
+   127,
+   39,
+   125,
+   95,
+   5,
+   7,
+   149,
+   114,
+   62,
+   158,
+   89
+  ]
+ },
+ "drop30_seed0_k32": {
+  "k": 32,
+  "f0": 1.0616787672042847,
+  "f_lesion": 0.9596156477928162,
+  "f_direct": 0.5101019144058228,
+  "direct_loss": 0.5515769720077515,
+  "net_compensation": 0.8149608969688416,
+  "net_compensation_ci": [
+   0.8102372106033181,
+   0.8195058466506407
+  ],
+  "check_all_inputs_held": 3.5762786865234375e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.07649897038936615,
+    "ci": [
+     -0.08343945669647597,
+     -0.0696092444166751
+    ]
+   },
+   "backups": {
+    "value": 0.7326483726501465,
+    "ci": [
+     0.7252701816145627,
+     0.7397549954911895
+    ]
+   },
+   "normalization": {
+    "value": -0.025527404621243477,
+    "ci": [
+     -0.03430659111853502,
+     -0.015872957289314524
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.0022098056506365538,
+   "backups": 0.8426982164382935,
+   "normalization": -0.025527413934469223
+  },
+  "current_attribution": {
+   "excitation": 0.30823382421687834,
+   "disinhibition": 0.3659489226518561,
+   "threshold_residual": 0.16630557668172405,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.2647147773492406e-08,
+  "hold_inhibition": {
+   "f": 2.698494881769875e-06,
+   "rate_E": 1.54787085193675e-05,
+   "rate_E_clean": 0.3087274432182312
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.00864843837916851,
+   "inh_input_to_E_change_frac": -0.008457175455987453
+  },
+  "degeneracy": {
+   "D": -0.004046929534524679,
+   "D_ci": [
+    -0.005929173306460143,
+    -0.001972536051980572
+   ],
+   "retained_A": 0.9038662910461426,
+   "retained_B": 0.9826483130455017,
+   "retained_AB": 0.8905614614486694
+  },
+  "participation_ratio": 0.5182785987854004,
+  "balance": {
+   "rate_E": 0.1599622666835785,
+   "rate_I": 0.28268444538116455,
+   "inh_over_exc_input": 1.4203804731369019,
+   "ei_input_corr": 0.7126114368438721
+  },
+  "lesioned_units": [
+   6,
+   48,
+   74,
+   136,
+   36,
+   127,
+   39,
+   125,
+   95,
+   5,
+   7,
+   149,
+   114,
+   62,
+   158,
+   89,
+   124,
+   4,
+   56,
+   147,
+   44,
+   119,
+   42,
+   112,
+   129,
+   108,
+   122,
+   113,
+   123,
+   151,
+   8,
+   121
+  ]
+ },
+ "drop30_seed1_k8": {
+  "k": 8,
+  "f0": 1.030817985534668,
+  "f_lesion": 1.0070078372955322,
+  "f_direct": 0.8347131609916687,
+  "direct_loss": 0.19610495865345,
+  "net_compensation": 0.878584623336792,
+  "net_compensation_ci": [
+   0.871610882182674,
+   0.8852696740393512
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.06537153571844101,
+    "ci": [
+     -0.07332129854719596,
+     -0.05734319151630455
+    ]
+   },
+   "backups": {
+    "value": 0.7647843360900879,
+    "ci": [
+     0.7573949883427022,
+     0.7714709196331783
+    ]
+   },
+   "normalization": {
+    "value": -0.03252539038658142,
+    "ci": [
+     -0.04517622845844103,
+     -0.0181623581926045
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.01911022700369358,
+   "backups": 0.9302201867103577,
+   "normalization": -0.032525379210710526
+  },
+  "current_attribution": {
+   "excitation": 0.5159887468303539,
+   "disinhibition": 0.3185174502166769,
+   "threshold_residual": 0.07660380425156384,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.2489078660138375e-09,
+  "hold_inhibition": {
+   "f": 0.00023259535373654217,
+   "rate_E": 0.001711380435153842,
+   "rate_E_clean": 0.22892846167087555
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.004991482011973858,
+   "inh_input_to_E_change_frac": 0.008623242378234863
+  },
+  "degeneracy": {
+   "D": -0.008461233228445053,
+   "D_ci": [
+    -0.011036439492023419,
+    -0.005765028370131407
+   ],
+   "retained_A": 0.9769017100334167,
+   "retained_B": 0.9703842997550964,
+   "retained_AB": 0.9557472467422485
+  },
+  "participation_ratio": 0.41871172189712524,
+  "balance": {
+   "rate_E": 0.12444068491458893,
+   "rate_I": 0.26546987891197205,
+   "inh_over_exc_input": 1.5697005987167358,
+   "ei_input_corr": 0.6435412764549255
+  },
+  "lesioned_units": [
+   150,
+   107,
+   54,
+   4,
+   132,
+   41,
+   141,
+   154
+  ]
+ },
+ "drop30_seed1_k16": {
+  "k": 16,
+  "f0": 1.030817985534668,
+  "f_lesion": 0.9820390343666077,
+  "f_direct": 0.6693394184112549,
+  "direct_loss": 0.36147844791412354,
+  "net_compensation": 0.8650569319725037,
+  "net_compensation_ci": [
+   0.8577069877232086,
+   0.8725220752547744
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.054040126502513885,
+    "ci": [
+     -0.05923395357548876,
+     -0.048714065567168716
+    ]
+   },
+   "backups": {
+    "value": 0.7610114812850952,
+    "ci": [
+     0.7529506226118735,
+     0.7694031934695532
+    ]
+   },
+   "normalization": {
+    "value": 0.00810941867530346,
+    "ci": [
+     -0.001963703662540031,
+     0.018976290636832777
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.011295882053673267,
+   "backups": 0.8682434558868408,
+   "normalization": 0.008109441958367825
+  },
+  "current_attribution": {
+   "excitation": 0.2792324211877383,
+   "disinhibition": 0.4545524586774202,
+   "threshold_residual": 0.12316270919344749,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 9.904447018094231e-08,
+  "hold_inhibition": {
+   "f": 0.00023093275376595557,
+   "rate_E": 0.0016947967233136296,
+   "rate_E_clean": 0.22892846167087555
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.009704205207526684,
+   "inh_input_to_E_change_frac": -0.030167575925588608
+  },
+  "degeneracy": {
+   "D": 0.006095562595874071,
+   "D_ci": [
+    0.003010408873647975,
+    0.008946466097651864
+   ],
+   "retained_A": 0.9526793956756592,
+   "retained_B": 0.975594699382782,
+   "retained_AB": 0.922178328037262
+  },
+  "participation_ratio": 0.41871172189712524,
+  "balance": {
+   "rate_E": 0.12444068491458893,
+   "rate_I": 0.26546987891197205,
+   "inh_over_exc_input": 1.5697005987167358,
+   "ei_input_corr": 0.6435412764549255
+  },
+  "lesioned_units": [
+   150,
+   107,
+   54,
+   4,
+   132,
+   41,
+   141,
+   154,
+   69,
+   13,
+   143,
+   15,
+   83,
+   31,
+   61,
+   39
+  ]
+ },
+ "drop30_seed1_k32": {
+  "k": 32,
+  "f0": 1.030817985534668,
+  "f_lesion": 0.9733437895774841,
+  "f_direct": 0.3914136588573456,
+  "direct_loss": 0.6394043564796448,
+  "net_compensation": 0.9101129770278931,
+  "net_compensation_ci": [
+   0.9021961838554604,
+   0.9182796723812139
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.03692120686173439,
+    "ci": [
+     -0.04324136726606096,
+     -0.030747503004284967
+    ]
+   },
+   "backups": {
+    "value": 0.8248558044433594,
+    "ci": [
+     0.8179984435949198,
+     0.8322976808438407
+    ]
+   },
+   "normalization": {
+    "value": 0.05590079352259636,
+    "ci": [
+     0.04873613042488055,
+     0.06349894574219571
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.0016778355930000544,
+   "backups": 0.852534294128418,
+   "normalization": 0.055900804698467255
+  },
+  "current_attribution": {
+   "excitation": -0.052720439667487774,
+   "disinhibition": 0.6343197924944709,
+   "threshold_residual": 0.27261285909712724,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.959468464209692e-08,
+  "hold_inhibition": {
+   "f": 0.00023007743584457785,
+   "rate_E": 0.0016856282018125057,
+   "rate_E_clean": 0.22892846167087555
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.05616912990808487,
+   "inh_input_to_E_change_frac": -0.152112677693367
+  },
+  "degeneracy": {
+   "D": -0.04069994017481804,
+   "D_ci": [
+    -0.04437440277438145,
+    -0.03670096095697954
+   ],
+   "retained_A": 0.9442440867424011,
+   "retained_B": 1.000624418258667,
+   "retained_AB": 0.9855685234069824
+  },
+  "participation_ratio": 0.41871172189712524,
+  "balance": {
+   "rate_E": 0.12444068491458893,
+   "rate_I": 0.26546987891197205,
+   "inh_over_exc_input": 1.5697005987167358,
+   "ei_input_corr": 0.6435412764549255
+  },
+  "lesioned_units": [
+   150,
+   107,
+   54,
+   4,
+   132,
+   41,
+   141,
+   154,
+   69,
+   13,
+   143,
+   15,
+   83,
+   31,
+   61,
+   39,
+   97,
+   68,
+   106,
+   75,
+   159,
+   81,
+   82,
+   99,
+   34,
+   36,
+   142,
+   148,
+   44,
+   3,
+   95,
+   121
+  ]
+ },
+ "drop30_seed2_k8": {
+  "k": 8,
+  "f0": 1.0193305015563965,
+  "f_lesion": 0.9884185194969177,
+  "f_direct": 0.8343150615692139,
+  "direct_loss": 0.1850154846906662,
+  "net_compensation": 0.8329220414161682,
+  "net_compensation_ci": [
+   0.8264038108481874,
+   0.8399811872775859
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.14934107661247253,
+    "ci": [
+     -0.15363845656936495,
+     -0.14499065810927597
+    ]
+   },
+   "backups": {
+    "value": 0.7360620498657227,
+    "ci": [
+     0.7273231071571252,
+     0.7446965659525375
+    ]
+   },
+   "normalization": {
+    "value": -0.07695068418979645,
+    "ci": [
+     -0.08149110950446255,
+     -0.07226728514225125
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.021521667018532753,
+   "backups": 0.9313944578170776,
+   "normalization": -0.07695066183805466
+  },
+  "current_attribution": {
+   "excitation": 0.7676740968376825,
+   "disinhibition": 0.09944562050853165,
+   "threshold_residual": 0.04275301805813205,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.2150123341345704e-08,
+  "hold_inhibition": {
+   "f": 1.6142730601131916e-06,
+   "rate_E": 1.3406286598183215e-05,
+   "rate_E_clean": 0.2803771197795868
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.014314352534711361,
+   "inh_input_to_E_change_frac": 0.023989619687199593
+  },
+  "degeneracy": {
+   "D": 0.02014506608247757,
+   "D_ci": [
+    0.016557335834684637,
+    0.023795083782084475
+   ],
+   "retained_A": 0.9696742296218872,
+   "retained_B": 0.9700585603713989,
+   "retained_AB": 0.9195877313613892
+  },
+  "participation_ratio": 0.43673068284988403,
+  "balance": {
+   "rate_E": 0.14958053827285767,
+   "rate_I": 0.2991826832294464,
+   "inh_over_exc_input": 1.455033302307129,
+   "ei_input_corr": 0.7466564178466797
+  },
+  "lesioned_units": [
+   66,
+   14,
+   49,
+   95,
+   16,
+   142,
+   92,
+   75
+  ]
+ },
+ "drop30_seed2_k16": {
+  "k": 16,
+  "f0": 1.0193305015563965,
+  "f_lesion": 0.9799557328224182,
+  "f_direct": 0.6672201752662659,
+  "direct_loss": 0.352110356092453,
+  "net_compensation": 0.8881750106811523,
+  "net_compensation_ci": [
+   0.8817430020727571,
+   0.8941866612586079
+  ],
+  "check_all_inputs_held": 2.384185791015625e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.08940695226192474,
+    "ci": [
+     -0.09714890064637549,
+     -0.08120499271157351
+    ]
+   },
+   "backups": {
+    "value": 0.7768385410308838,
+    "ci": [
+     0.7692230405994018,
+     0.7840866620563285
+    ]
+   },
+   "normalization": {
+    "value": -0.018215835094451904,
+    "ci": [
+     -0.02890898437065747,
+     -0.008250622362606052
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.003806437598541379,
+   "backups": 0.9101972579956055,
+   "normalization": -0.018215810880064964
+  },
+  "current_attribution": {
+   "excitation": 0.31346300841575564,
+   "disinhibition": 0.46389213315465444,
+   "threshold_residual": 0.12903571120545368,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.121464642319438e-08,
+  "hold_inhibition": {
+   "f": 1.5523656884397496e-06,
+   "rate_E": 1.2891712685814127e-05,
+   "rate_E_clean": 0.2803771197795868
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.0020087724551558495,
+   "inh_input_to_E_change_frac": -0.009339693933725357
+  },
+  "degeneracy": {
+   "D": 0.02122529223561287,
+   "D_ci": [
+    0.01902394475870824,
+    0.023341642752056937
+   ],
+   "retained_A": 0.9613719582557678,
+   "retained_B": 0.9793881177902222,
+   "retained_AB": 0.9195347428321838
+  },
+  "participation_ratio": 0.43673068284988403,
+  "balance": {
+   "rate_E": 0.14958053827285767,
+   "rate_I": 0.2991826832294464,
+   "inh_over_exc_input": 1.455033302307129,
+   "ei_input_corr": 0.7466564178466797
+  },
+  "lesioned_units": [
+   66,
+   14,
+   49,
+   95,
+   16,
+   142,
+   92,
+   75,
+   111,
+   141,
+   72,
+   13,
+   58,
+   129,
+   145,
+   136
+  ]
+ },
+ "drop30_seed2_k32": {
+  "k": 32,
+  "f0": 1.0193305015563965,
+  "f_lesion": 0.9745727777481079,
+  "f_direct": 0.39562562108039856,
+  "direct_loss": 0.6237049102783203,
+  "net_compensation": 0.9282389283180237,
+  "net_compensation_ci": [
+   0.9218568646865885,
+   0.9342062434441321
+  ],
+  "check_all_inputs_held": 2.682209014892578e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.0652003213763237,
+    "ci": [
+     -0.07389054982313475,
+     -0.05589404121723135
+    ]
+   },
+   "backups": {
+    "value": 0.844996988773346,
+    "ci": [
+     0.8382320550207023,
+     0.8515780641666316
+    ]
+   },
+   "normalization": {
+    "value": 0.008586193434894085,
+    "ci": [
+     -0.0010678300550087808,
+     0.018175392095446833
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": 0.0017935556825250387,
+   "backups": 0.9178591966629028,
+   "normalization": 0.008586186915636063
+  },
+  "current_attribution": {
+   "excitation": 0.09419348942166844,
+   "disinhibition": 0.5395732734762279,
+   "threshold_residual": 0.28588595199250155,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 2.651198982572822e-08,
+  "hold_inhibition": {
+   "f": 1.5203678458419745e-06,
+   "rate_E": 1.2625298950297292e-05,
+   "rate_E_clean": 0.2803771197795868
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.01668206974864006,
+   "inh_input_to_E_change_frac": -0.06462191045284271
+  },
+  "degeneracy": {
+   "D": 0.002527986653149128,
+   "D_ci": [
+    0.000459876527031156,
+    0.004582401048519386
+   ],
+   "retained_A": 0.956091046333313,
+   "retained_B": 0.9951663017272949,
+   "retained_AB": 0.948729395866394
+  },
+  "participation_ratio": 0.43673068284988403,
+  "balance": {
+   "rate_E": 0.14958053827285767,
+   "rate_I": 0.2991826832294464,
+   "inh_over_exc_input": 1.455033302307129,
+   "ei_input_corr": 0.7466564178466797
+  },
+  "lesioned_units": [
+   66,
+   14,
+   49,
+   95,
+   16,
+   142,
+   92,
+   75,
+   111,
+   141,
+   72,
+   13,
+   58,
+   129,
+   145,
+   136,
+   144,
+   24,
+   100,
+   28,
+   51,
+   149,
+   48,
+   117,
+   139,
+   19,
+   9,
+   134,
+   20,
+   4,
+   53,
+   64
+  ]
+ },
+ "drop30_seed3_k8": {
+  "k": 8,
+  "f0": 1.032433271408081,
+  "f_lesion": 1.0114827156066895,
+  "f_direct": 0.8298885822296143,
+  "direct_loss": 0.20254474878311157,
+  "net_compensation": 0.896562933921814,
+  "net_compensation_ci": [
+   0.8884785196372413,
+   0.9040772266723143
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.10044214129447937,
+    "ci": [
+     -0.10955247346626668,
+     -0.09206386805680271
+    ]
+   },
+   "backups": {
+    "value": 0.7768808007240295,
+    "ci": [
+     0.7661660767460987,
+     0.7868674409826357
+    ]
+   },
+   "normalization": {
+    "value": -0.07830467820167542,
+    "ci": [
+     -0.08443745275185399,
+     -0.0722126504407724
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.013712551444768906,
+   "backups": 0.9885802268981934,
+   "normalization": -0.07830461859703064
+  },
+  "current_attribution": {
+   "excitation": 1.161427864738826,
+   "disinhibition": -0.22912753370449748,
+   "threshold_residual": 0.04256733634488545,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.148603694378636e-07,
+  "hold_inhibition": {
+   "f": 0.00016837842122185975,
+   "rate_E": 0.0008656557183712721,
+   "rate_E_clean": 0.2631079852581024
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.0159600917249918,
+   "inh_input_to_E_change_frac": 0.03312549740076065
+  },
+  "degeneracy": {
+   "D": -0.009573239833116531,
+   "D_ci": [
+    -0.011311235870614838,
+    -0.007880605001733784
+   ],
+   "retained_A": 0.9797075986862183,
+   "retained_B": 0.9701611399650574,
+   "retained_AB": 0.9594418406486511
+  },
+  "participation_ratio": 0.4239714741706848,
+  "balance": {
+   "rate_E": 0.14364507794380188,
+   "rate_I": 0.2792969346046448,
+   "inh_over_exc_input": 1.4549672603607178,
+   "ei_input_corr": 0.7173942923545837
+  },
+  "lesioned_units": [
+   121,
+   6,
+   10,
+   18,
+   125,
+   72,
+   115,
+   49
+  ]
+ },
+ "drop30_seed3_k16": {
+  "k": 16,
+  "f0": 1.032433271408081,
+  "f_lesion": 0.9917051196098328,
+  "f_direct": 0.6612902283668518,
+  "direct_loss": 0.3711431920528412,
+  "net_compensation": 0.8902625441551208,
+  "net_compensation_ci": [
+   0.8842282387642068,
+   0.8962069865490402
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.09992621839046478,
+    "ci": [
+     -0.10546949144403216,
+     -0.09447308707601501
+    ]
+   },
+   "backups": {
+    "value": 0.7852728962898254,
+    "ci": [
+     0.7789716673200748,
+     0.79157963020596
+    ]
+   },
+   "normalization": {
+    "value": -0.10265857726335526,
+    "ci": [
+     -0.1105578167011683,
+     -0.09452313341368147
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.002134032780304551,
+   "backups": 0.9950551390647888,
+   "normalization": -0.10265856981277466
+  },
+  "current_attribution": {
+   "excitation": 1.1732522723131869,
+   "disinhibition": -0.25814843282197236,
+   "threshold_residual": 0.07781730660595869,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 3.212927768281304e-08,
+  "hold_inhibition": {
+   "f": 0.00016693821817170829,
+   "rate_E": 0.0008592951926402748,
+   "rate_E_clean": 0.2631079852581024
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.04112374037504196,
+   "inh_input_to_E_change_frac": 0.08590613305568695
+  },
+  "degeneracy": {
+   "D": -0.0036118889693170786,
+   "D_ci": [
+    -0.00654110606136328,
+    -0.0007519315574927606
+   ],
+   "retained_A": 0.9605513215065002,
+   "retained_B": 0.9733944535255432,
+   "retained_AB": 0.9375574588775635
+  },
+  "participation_ratio": 0.4239714741706848,
+  "balance": {
+   "rate_E": 0.14364507794380188,
+   "rate_I": 0.2792969346046448,
+   "inh_over_exc_input": 1.4549672603607178,
+   "ei_input_corr": 0.7173942923545837
+  },
+  "lesioned_units": [
+   121,
+   6,
+   10,
+   18,
+   125,
+   72,
+   115,
+   49,
+   110,
+   54,
+   137,
+   13,
+   24,
+   158,
+   38,
+   93
+  ]
+ },
+ "drop30_seed3_k32": {
+  "k": 32,
+  "f0": 1.032433271408081,
+  "f_lesion": 0.9831291437149048,
+  "f_direct": 0.40276241302490234,
+  "direct_loss": 0.629671037197113,
+  "net_compensation": 0.9216983914375305,
+  "net_compensation_ci": [
+   0.9158569140984366,
+   0.9275133915530568
+  ],
+  "check_all_inputs_held": 3.2782554626464844e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.08927995711565018,
+    "ci": [
+     -0.09506164853119152,
+     -0.08362229549954686
+    ]
+   },
+   "backups": {
+    "value": 0.8432819843292236,
+    "ci": [
+     0.8374995308083809,
+     0.8492122029702853
+    ]
+   },
+   "normalization": {
+    "value": -0.061911825090646744,
+    "ci": [
+     -0.0668870625648199,
+     -0.05703321017998875
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.0006500636809505522,
+   "backups": 0.9842603206634521,
+   "normalization": -0.061911847442388535
+  },
+  "current_attribution": {
+   "excitation": 0.6055380629180244,
+   "disinhibition": 0.17298663202364,
+   "threshold_residual": 0.20508547464452104,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 6.929373363995239e-08,
+  "hold_inhibition": {
+   "f": 0.00016601850802544504,
+   "rate_E": 0.0008548308978788555,
+   "rate_E_clean": 0.2631079852581024
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.03387662395834923,
+   "inh_input_to_E_change_frac": 0.05703943222761154
+  },
+  "degeneracy": {
+   "D": 0.026789160445332527,
+   "D_ci": [
+    0.021620703662832967,
+    0.03202106838577038
+   ],
+   "retained_A": 0.952244758605957,
+   "retained_B": 1.0094850063323975,
+   "retained_AB": 0.9349404573440552
+  },
+  "participation_ratio": 0.4239714741706848,
+  "balance": {
+   "rate_E": 0.14364507794380188,
+   "rate_I": 0.2792969346046448,
+   "inh_over_exc_input": 1.4549672603607178,
+   "ei_input_corr": 0.7173942923545837
+  },
+  "lesioned_units": [
+   121,
+   6,
+   10,
+   18,
+   125,
+   72,
+   115,
+   49,
+   110,
+   54,
+   137,
+   13,
+   24,
+   158,
+   38,
+   93,
+   2,
+   84,
+   77,
+   34,
+   127,
+   44,
+   99,
+   12,
+   106,
+   26,
+   20,
+   114,
+   50,
+   25,
+   59,
+   79
+  ]
+ },
+ "drop30_seed4_k8": {
+  "k": 8,
+  "f0": 1.051590085029602,
+  "f_lesion": 1.0202605724334717,
+  "f_direct": 0.8508543372154236,
+  "direct_loss": 0.20073585212230682,
+  "net_compensation": 0.8439268469810486,
+  "net_compensation_ci": [
+   0.8374443932752623,
+   0.8510968266028258
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.04775802791118622,
+    "ci": [
+     -0.051400625319339144,
+     -0.044160104965822795
+    ]
+   },
+   "backups": {
+    "value": 0.7190980315208435,
+    "ci": [
+     0.711834850175718,
+     0.726755857835018
+    ]
+   },
+   "normalization": {
+    "value": -0.00936915259808302,
+    "ci": [
+     -0.012793968222932524,
+     -0.005866586028511403
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.004706692881882191,
+   "backups": 0.8580026626586914,
+   "normalization": -0.009369172155857086
+  },
+  "current_attribution": {
+   "excitation": 0.6901379280395779,
+   "disinhibition": 0.11321490250835953,
+   "threshold_residual": 0.049943249112641044,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 6.05236727402314e-08,
+  "hold_inhibition": {
+   "f": 9.454298560740426e-05,
+   "rate_E": 0.00038736124406568706,
+   "rate_E_clean": 0.21268704533576965
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.003168045775964856,
+   "inh_input_to_E_change_frac": -0.007405614480376244
+  },
+  "degeneracy": {
+   "D": -0.009679190814495087,
+   "D_ci": [
+    -0.012410176734048945,
+    -0.007109360245016434
+   ],
+   "retained_A": 0.9702075123786926,
+   "retained_B": 0.9691177606582642,
+   "retained_AB": 0.9490043520927429
+  },
+  "participation_ratio": 0.4485664963722229,
+  "balance": {
+   "rate_E": 0.11794165521860123,
+   "rate_I": 0.24607853591442108,
+   "inh_over_exc_input": 1.6278046369552612,
+   "ei_input_corr": 0.5450472235679626
+  },
+  "lesioned_units": [
+   110,
+   14,
+   90,
+   100,
+   31,
+   96,
+   95,
+   144
+  ]
+ },
+ "drop30_seed4_k16": {
+  "k": 16,
+  "f0": 1.051590085029602,
+  "f_lesion": 1.0081787109375,
+  "f_direct": 0.6936984062194824,
+  "direct_loss": 0.3578917682170868,
+  "net_compensation": 0.8787023425102234,
+  "net_compensation_ci": [
+   0.8751719912245439,
+   0.8823867117882396
+  ],
+  "check_all_inputs_held": 2.980232238769531e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.059436239302158356,
+    "ci": [
+     -0.06197164754426024,
+     -0.05671820566159881
+    ]
+   },
+   "backups": {
+    "value": 0.7860866189002991,
+    "ci": [
+     0.7809887636261829,
+     0.7909254618342058
+    ]
+   },
+   "normalization": {
+    "value": -0.03337559849023819,
+    "ci": [
+     -0.037964714725767054,
+     -0.02858699878909757
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.006826078984886408,
+   "backups": 0.9189039468765259,
+   "normalization": -0.033375561237335205
+  },
+  "current_attribution": {
+   "excitation": 0.7204982490004251,
+   "disinhibition": 0.09448161377583458,
+   "threshold_residual": 0.09709799560407716,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 4.5367221757075527e-08,
+  "hold_inhibition": {
+   "f": 9.364658035337925e-05,
+   "rate_E": 0.0003830211062449962,
+   "rate_E_clean": 0.21268704533576965
+  },
+  "inhibition_release": {
+   "rate_I_change": 0.0037654866464436054,
+   "inh_input_to_E_change_frac": 0.005778632592409849
+  },
+  "degeneracy": {
+   "D": -0.009454731829464436,
+   "D_ci": [
+    -0.014047123156939052,
+    -0.005082556457622562
+   ],
+   "retained_A": 0.9587183594703674,
+   "retained_B": 0.9739570021629333,
+   "retained_AB": 0.9421300888061523
+  },
+  "participation_ratio": 0.4485664963722229,
+  "balance": {
+   "rate_E": 0.11794165521860123,
+   "rate_I": 0.24607853591442108,
+   "inh_over_exc_input": 1.6278046369552612,
+   "ei_input_corr": 0.5450472235679626
+  },
+  "lesioned_units": [
+   110,
+   14,
+   90,
+   100,
+   31,
+   96,
+   95,
+   144,
+   142,
+   11,
+   7,
+   18,
+   13,
+   15,
+   102,
+   122
+  ]
+ },
+ "drop30_seed4_k32": {
+  "k": 32,
+  "f0": 1.051590085029602,
+  "f_lesion": 0.9921809434890747,
+  "f_direct": 0.4499635696411133,
+  "direct_loss": 0.6016266345977783,
+  "net_compensation": 0.9012521505355835,
+  "net_compensation_ci": [
+   0.8968155943274865,
+   0.9054385530960164
+  ],
+  "check_all_inputs_held": 2.682209014892578e-07,
+  "shares": {
+   "suppressors": {
+    "value": -0.055329207330942154,
+    "ci": [
+     -0.0582630778014784,
+     -0.052292189453800875
+    ]
+   },
+   "backups": {
+    "value": 0.8323241472244263,
+    "ci": [
+     0.8274197041891076,
+     0.8369232777301447
+    ]
+   },
+   "normalization": {
+    "value": -0.02059268392622471,
+    "ci": [
+     -0.0244729724339255,
+     -0.016543194050296642
+    ]
+   }
+  },
+  "decomposition": {
+   "suppressors": -0.005484636873006821,
+   "backups": 0.927329421043396,
+   "normalization": -0.020592670887708664
+  },
+  "current_attribution": {
+   "excitation": 0.48232844113410256,
+   "disinhibition": 0.2440303379758699,
+   "threshold_residual": 0.19548615858334276,
+   "note": "fractions of direct loss; disinhibition > 0 means reduced inhibition raised the readout"
+  },
+  "check_attribution_closes": 1.1627002305392153e-07,
+  "hold_inhibition": {
+   "f": 9.323336416855454e-05,
+   "rate_E": 0.00038098159711807966,
+   "rate_E_clean": 0.21268704533576965
+  },
+  "inhibition_release": {
+   "rate_I_change": -0.000516641594003886,
+   "inh_input_to_E_change_frac": -0.017399199306964874
+  },
+  "degeneracy": {
+   "D": 0.022991608828306198,
+   "D_ci": [
+    0.01961402640894812,
+    0.02671025479317177
+   ],
+   "retained_A": 0.9435054063796997,
+   "retained_B": 0.9878862500190735,
+   "retained_AB": 0.9083999991416931
+  },
+  "participation_ratio": 0.4485664963722229,
+  "balance": {
+   "rate_E": 0.11794165521860123,
+   "rate_I": 0.24607853591442108,
+   "inh_over_exc_input": 1.6278046369552612,
+   "ei_input_corr": 0.5450472235679626
+  },
+  "lesioned_units": [
+   110,
+   14,
+   90,
+   100,
+   31,
+   96,
+   95,
+   144,
+   142,
+   11,
+   7,
+   18,
+   13,
+   15,
+   102,
+   122,
+   26,
+   59,
+   71,
+   43,
+   128,
+   157,
+   133,
+   63,
+   134,
+   150,
+   10,
+   69,
+   111,
+   56,
+   48,
+   125
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "D_vs_net_compensation": {
+  "rho": 0.8165413533834586,
+  "p": 1.1247209263971725e-05
+ },
+ "D_vs_attr_disinhibition": {
+  "rho": -0.23157894736842105,
+  "p": 0.325898627038793
+ },
+ "D_vs_attr_excitation": {
+  "rho": 0.26917293233082706,
+  "p": 0.25113145369079015
+ },
+ "participation_ratio_vs_net_compensation": {
+  "rho": -0.34586466165413526,
+  "p": 0.13525234313351658
+ },
+ "participation_ratio_vs_attr_disinhibition": {
+  "rho": 0.019548872180451125,
+  "p": 0.9348031235214638
+ },
+ "participation_ratio_vs_attr_excitation": {
+  "rho": 0.04210526315789473,
+  "p": 0.8600949015145795
+ },
+ "dropout_vs_net_compensation": {
+  "rho": 0.24818135498543403,
+  "p": 0.29140009974663017
+ },
+ "dropout_vs_attr_disinhibition": {
+  "rho": -0.7367883976130074,
+  "p": 0.00021114949544365254
+ },
+ "dropout_vs_attr_excitation": {
+  "rho": 0.7755667343294813,
+  "p": 5.875281463148285e-05
+ }
+}

@@ -1,0 +1,343 @@
+===== gpt2_seed0 =====
+Loaded pretrained model gpt2 into HookedTransformer
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "method": "resample",
+  "clean_logit_diff": 3.4854736328125,
+  "clean_logit_diff_ci": [
+    3.2416353311538697,
+    3.761623949766159
+  ],
+  "clean_accuracy": 0.9699999690055847,
+  "corrupt_logit_diff": 0.030849989503622055,
+  "reconstruction_max_abs_error": 2.1457672119140625e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(9, 9), (9, 6), (10, 0)] 
+B (backups): [(10, 10), (10, 6), (10, 2), (10, 1), (11, 2), (9, 7), (9, 0), (11, 9)] 
+S (suppressors): [(10, 7), (11, 10)] 
+top compensators when A ablated: [('L10H7', 2.196), ('L10H10', 0.638), ('L10H2', 0.615), ('L11H2', 0.462), ('L10H6', 0.408), ('L10H1', 0.212), ('L11H1', 0.1), ('L11H6', 0.097)]
+  f0=3.485  f(A lesioned)=3.465  no-compensation reference=-1.265  total compensation=4.730  (check 3.5e-05)
+  direct-effect loss of A = 4.751; net compensation = 99.6% of it
+    hold_suppressors  removes +2.879 =   60.6% of loss [57.9, 63.4]  (60.9% of net compensation)
+    hold_backups      removes +1.442 =   30.3% of loss [27.8, 32.5]  (30.5% of net compensation)
+    clamp_layernorm   removes +0.332 =    7.0% of loss [6.2, 7.7]  (7.0% of net compensation)
+    hold_all_three    removes +5.023 =  105.7% of loss [102.6, 109.0]  (106.2% of net compensation)
+    other downstream  -0.293 =   -6.2% of loss
+  path gain A->S: direct_loss_clean_DE=4.75, ratio_minus_S_over_A=0.624, path_gain_A_to_S=0.7, S_change_in_full_lesion=0.437, check_total_reproduces_lesion=1.19e-06, check_none_reproduces_clean=0, measured_release_share=0.606
+  D(A_vs_backups) LayerNorm  none: +0.479 [+0.428, +0.531]  retained A=0.99 G=0.94 AG=0.46
+  D(A_vs_backups) LayerNorm final: +0.427 [+0.381, +0.473]  retained A=0.93 G=0.92 AG=0.43
+  D(A_vs_backups) LayerNorm   all: +0.414 [+0.370, +0.456]  retained A=0.90 G=0.92 AG=0.41
+    paired D(free) - D(final) = +0.052 [+0.044, +0.060]
+    paired D(free) - D(all) = +0.066 [+0.052, +0.079]
+  D(A_vs_suppressors) LayerNorm  none: +0.697 [+0.655, +0.736]  retained A=0.99 G=1.93 AG=1.22
+  D(A_vs_suppressors) LayerNorm final: +0.762 [+0.717, +0.804]  retained A=0.93 G=1.99 AG=1.16
+  D(A_vs_suppressors) LayerNorm   all: +0.820 [+0.774, +0.864]  retained A=0.90 G=1.99 AG=1.07
+    paired D(free) - D(final) = -0.066 [-0.072, -0.059]
+    paired D(free) - D(all) = -0.123 [-0.134, -0.113]
+done in 30s -> /content/degeneracy_theory_results/gpt2_seed0
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4444.84it/s]
+
+===== gpt2_seed1 =====
+Loaded pretrained model gpt2 into HookedTransformer
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 1,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "method": "resample",
+  "clean_logit_diff": 3.8060622215270996,
+  "clean_logit_diff_ci": [
+    3.559520068526268,
+    4.062292345523834
+  ],
+  "clean_accuracy": 0.9899999499320984,
+  "corrupt_logit_diff": 0.0732755959033966,
+  "reconstruction_max_abs_error": 2.1517276763916016e-05,
+  "example_prompt": "When Kate and Linda went to the restaurant, Linda gave a letter to",
+  "example_corrupt": "When David and Dennis went to the restaurant, Eric gave a letter to"
+}
+A (lesioned): [(9, 9), (9, 6), (10, 0)] 
+B (backups): [(10, 10), (10, 6), (10, 2), (10, 1), (11, 2), (9, 7), (9, 0), (11, 9)] 
+S (suppressors): [(10, 7), (11, 10)] 
+top compensators when A ablated: [('L10H7', 2.181), ('L11H2', 0.708), ('L10H10', 0.703), ('L10H2', 0.579), ('L10H6', 0.387), ('L10H1', 0.233), ('L11H9', 0.105), ('L11H6', 0.097)]
+  f0=3.806  f(A lesioned)=3.765  no-compensation reference=-1.299  total compensation=5.064  (check 3.1e-05)
+  direct-effect loss of A = 5.105; net compensation = 99.2% of it
+    hold_suppressors  removes +2.957 =   57.9% of loss [55.6, 60.3]  (58.4% of net compensation)
+    hold_backups      removes +1.784 =   35.0% of loss [32.3, 37.5]  (35.2% of net compensation)
+    clamp_layernorm   removes +0.385 =    7.5% of loss [6.8, 8.3]  (7.6% of net compensation)
+    hold_all_three    removes +5.380 =  105.4% of loss [102.3, 108.6]  (106.3% of net compensation)
+    other downstream  -0.317 =   -6.2% of loss
+  path gain A->S: direct_loss_clean_DE=5.11, ratio_minus_S_over_A=0.618, path_gain_A_to_S=0.665, S_change_in_full_lesion=0.423, check_total_reproduces_lesion=1.43e-06, check_none_reproduces_clean=0, measured_release_share=0.579
+  D(A_vs_backups) LayerNorm  none: +0.538 [+0.488, +0.590]  retained A=0.99 G=0.95 AG=0.40
+  D(A_vs_backups) LayerNorm final: +0.484 [+0.438, +0.531]  retained A=0.93 G=0.92 AG=0.37
+  D(A_vs_backups) LayerNorm   all: +0.462 [+0.420, +0.506]  retained A=0.89 G=0.92 AG=0.35
+    paired D(free) - D(final) = +0.054 [+0.047, +0.061]
+    paired D(free) - D(all) = +0.077 [+0.065, +0.088]
+  D(A_vs_suppressors) LayerNorm  none: +0.638 [+0.604, +0.673]  retained A=0.99 G=1.91 AG=1.26
+  D(A_vs_suppressors) LayerNorm final: +0.710 [+0.672, +0.749]  retained A=0.93 G=1.98 AG=1.19
+  D(A_vs_suppressors) LayerNorm   all: +0.766 [+0.727, +0.808]  retained A=0.89 G=1.98 AG=1.10
+    paired D(free) - D(final) = -0.072 [-0.080, -0.063]
+    paired D(free) - D(all) = -0.128 [-0.142, -0.115]
+done in 25s -> /content/degeneracy_theory_results/gpt2_seed1
+
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4920.04it/s]
+
+===== gpt2_blind =====
+Loaded pretrained model gpt2 into HookedTransformer
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "blind",
+  "method": "resample",
+  "clean_logit_diff": 3.4854736328125,
+  "clean_logit_diff_ci": [
+    3.2416353311538697,
+    3.761623949766159
+  ],
+  "clean_accuracy": 0.9699999690055847,
+  "corrupt_logit_diff": 0.030849989503622055,
+  "reconstruction_max_abs_error": 2.1457672119140625e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(9, 9), (9, 6), (10, 0)] 
+B (backups): [(10, 10), (10, 6), (10, 2), (10, 1), (9, 7), (9, 0), (11, 9)] 
+S (suppressors): [(10, 7), (11, 10), (11, 2), (11, 6), (9, 4)] 
+top compensators when A ablated: [('L10H7', 2.196), ('L10H10', 0.638), ('L10H2', 0.615), ('L11H2', 0.462), ('L10H6', 0.408), ('L10H1', 0.212), ('L11H1', 0.1), ('L11H6', 0.097)]
+  f0=3.485  f(A lesioned)=3.465  no-compensation reference=-1.265  total compensation=4.730  (check 3.5e-05)
+  direct-effect loss of A = 4.751; net compensation = 99.6% of it
+    hold_suppressors  removes +3.339 =   70.3% of loss [67.0, 73.4]  (70.6% of net compensation)
+    hold_backups      removes +0.609 =   12.8% of loss [11.3, 14.3]  (12.9% of net compensation)
+    clamp_layernorm   removes +0.332 =    7.0% of loss [6.2, 7.7]  (7.0% of net compensation)
+    hold_all_three    removes +5.161 =  108.6% of loss [105.4, 112.0]  (109.1% of net compensation)
+    other downstream  -0.431 =   -9.1% of loss
+  path gain A->S: direct_loss_clean_DE=4.75, ratio_minus_S_over_A=0.748, path_gain_A_to_S=0.868, S_change_in_full_lesion=0.555, check_total_reproduces_lesion=1.91e-06, check_none_reproduces_clean=0, measured_release_share=0.703
+  D(A_vs_backups) LayerNorm  none: +0.183 [+0.156, +0.212]  retained A=0.99 G=0.80 AG=0.61
+  D(A_vs_backups) LayerNorm final: +0.150 [+0.126, +0.175]  retained A=0.93 G=0.78 AG=0.57
+  D(A_vs_backups) LayerNorm   all: +0.158 [+0.137, +0.181]  retained A=0.90 G=0.79 AG=0.53
+    paired D(free) - D(final) = +0.033 [+0.027, +0.039]
+    paired D(free) - D(all) = +0.025 [+0.014, +0.036]
+  D(A_vs_suppressors) LayerNorm  none: +0.816 [+0.756, +0.872]  retained A=0.99 G=2.09 AG=1.27
+  D(A_vs_suppressors) LayerNorm final: +0.879 [+0.818, +0.937]  retained A=0.93 G=2.14 AG=1.20
+  D(A_vs_suppressors) LayerNorm   all: +0.957 [+0.894, +1.018]  retained A=0.90 G=2.14 AG=1.08
+    paired D(free) - D(final) = -0.064 [-0.071, -0.057]
+    paired D(free) - D(all) = -0.142 [-0.154, -0.130]
+done in 30s -> /content/degeneracy_theory_results/gpt2_blind
+
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4760.66it/s]
+
+===== gpt2-medium =====
+Loaded pretrained model gpt2-medium into HookedTransformer
+{
+  "model": "gpt2-medium",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "method": "resample",
+  "clean_logit_diff": 4.284491062164307,
+  "clean_logit_diff_ci": [
+    4.103015208244324,
+    4.4739868848323825
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.12086692452430725,
+  "reconstruction_max_abs_error": 3.0517578125e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(15, 14), (19, 1), (16, 15)] 
+B (backups): [(17, 4), (19, 13), (18, 12)] 
+S (suppressors): [(17, 12), (23, 3), (22, 5), (22, 14), (23, 0)] 
+top compensators when A ablated: [('L17H12', 0.295), ('L23H3', 0.172), ('L22H5', 0.105), ('L17H4', 0.103), ('L19H13', 0.048), ('L22H14', 0.044), ('L18H12', 0.039), ('L23H0', 0.031)]
+  f0=4.284  f(A lesioned)=2.414  no-compensation reference=2.297  total compensation=0.117  (check 4.9e-05)
+  direct-effect loss of A = 1.988; net compensation = 5.9% of it
+    hold_suppressors  removes +1.340 =   67.4% of loss [63.1, 71.9]  (1144.9% of net compensation)
+    hold_backups      removes +0.102 =    5.1% of loss [4.2, 6.1]  (86.9% of net compensation)
+    clamp_layernorm   removes +0.035 =    1.8% of loss [1.3, 2.2]  (29.8% of net compensation)
+    hold_all_three    removes +1.564 =   78.7% of loss [74.3, 83.3]  (1336.5% of net compensation)
+    other downstream  -1.447 =  -72.8% of loss
+  path gain A->S: direct_loss_clean_DE=1.98, ratio_minus_S_over_A=1.2, path_gain_A_to_S=0.431, S_change_in_full_lesion=0.337, check_total_reproduces_lesion=9.54e-07, check_none_reproduces_clean=0, measured_release_share=0.674
+  D(A_vs_backups) LayerNorm  none: +0.057 [+0.050, +0.064]  retained A=0.56 G=0.97 AG=0.48
+  D(A_vs_backups) LayerNorm final: +0.048 [+0.041, +0.055]  retained A=0.56 G=0.96 AG=0.47
+  D(A_vs_backups) LayerNorm   all: +0.047 [+0.040, +0.054]  retained A=0.56 G=0.96 AG=0.46
+    paired D(free) - D(final) = +0.008 [+0.007, +0.010]
+    paired D(free) - D(all) = +0.009 [+0.008, +0.011]
+  D(A_vs_suppressors) LayerNorm  none: +0.239 [+0.219, +0.260]  retained A=0.56 G=1.67 AG=1.00
+  D(A_vs_suppressors) LayerNorm final: +0.264 [+0.243, +0.286]  retained A=0.56 G=1.70 AG=0.99
+  D(A_vs_suppressors) LayerNorm   all: +0.268 [+0.247, +0.289]  retained A=0.56 G=1.70 AG=0.99
+    paired D(free) - D(final) = -0.025 [-0.029, -0.022]
+    paired D(free) - D(all) = -0.029 [-0.033, -0.025]
+done in 88s -> /content/degeneracy_theory_results/gpt2-medium
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 292/292 [00:00<00:00, 18406.30it/s]
+
+===== gpt2-medium_blind =====
+Loaded pretrained model gpt2-medium into HookedTransformer
+{
+  "model": "gpt2-medium",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "blind",
+  "method": "resample",
+  "clean_logit_diff": 4.284491062164307,
+  "clean_logit_diff_ci": [
+    4.103015208244324,
+    4.4739868848323825
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.12086692452430725,
+  "reconstruction_max_abs_error": 3.0517578125e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(15, 14), (19, 1), (16, 15)] 
+B (backups): [(17, 4), (19, 13), (18, 12)] 
+S (suppressors): [(22, 14), (23, 3), (22, 5), (17, 12), (23, 0)] 
+top compensators when A ablated: [('L17H12', 0.295), ('L23H3', 0.172), ('L22H5', 0.105), ('L17H4', 0.103), ('L19H13', 0.048), ('L22H14', 0.044), ('L18H12', 0.039), ('L23H0', 0.031)]
+  f0=4.284  f(A lesioned)=2.414  no-compensation reference=2.297  total compensation=0.117  (check 4.9e-05)
+  direct-effect loss of A = 1.988; net compensation = 5.9% of it
+    hold_suppressors  removes +1.340 =   67.4% of loss [63.1, 71.9]  (1144.9% of net compensation)
+    hold_backups      removes +0.102 =    5.1% of loss [4.2, 6.1]  (86.9% of net compensation)
+    clamp_layernorm   removes +0.035 =    1.8% of loss [1.3, 2.2]  (29.8% of net compensation)
+    hold_all_three    removes +1.564 =   78.7% of loss [74.3, 83.3]  (1336.5% of net compensation)
+    other downstream  -1.447 =  -72.8% of loss
+  path gain A->S: direct_loss_clean_DE=1.98, ratio_minus_S_over_A=1.2, path_gain_A_to_S=0.431, S_change_in_full_lesion=0.337, check_total_reproduces_lesion=9.54e-07, check_none_reproduces_clean=0, measured_release_share=0.674
+  D(A_vs_backups) LayerNorm  none: +0.057 [+0.050, +0.064]  retained A=0.56 G=0.97 AG=0.48
+  D(A_vs_backups) LayerNorm final: +0.048 [+0.041, +0.055]  retained A=0.56 G=0.96 AG=0.47
+  D(A_vs_backups) LayerNorm   all: +0.047 [+0.040, +0.054]  retained A=0.56 G=0.96 AG=0.46
+    paired D(free) - D(final) = +0.008 [+0.007, +0.010]
+    paired D(free) - D(all) = +0.009 [+0.008, +0.011]
+  D(A_vs_suppressors) LayerNorm  none: +0.239 [+0.219, +0.260]  retained A=0.56 G=1.67 AG=1.00
+  D(A_vs_suppressors) LayerNorm final: +0.264 [+0.243, +0.286]  retained A=0.56 G=1.70 AG=0.99
+  D(A_vs_suppressors) LayerNorm   all: +0.268 [+0.247, +0.289]  retained A=0.56 G=1.70 AG=0.99
+    paired D(free) - D(final) = -0.025 [-0.029, -0.022]
+    paired D(free) - D(all) = -0.029 [-0.033, -0.025]
+done in 77s -> /content/degeneracy_theory_results/gpt2-medium_blind
+
+
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 292/292 [00:00<00:00, 4424.58it/s]
+
+===== pythia-160m =====
+Loaded pretrained model pythia-160m into HookedTransformer
+{
+  "model": "pythia-160m",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "method": "resample",
+  "clean_logit_diff": 4.826901912689209,
+  "clean_logit_diff_ci": [
+    4.454223037958145,
+    5.210307680130004
+  ],
+  "clean_accuracy": 0.9449999928474426,
+  "corrupt_logit_diff": 0.11643940955400467,
+  "reconstruction_max_abs_error": 4.1484832763671875e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(8, 10), (8, 9), (8, 2)] 
+B (backups): [(10, 1), (9, 7), (8, 8)] 
+S (suppressors): [(9, 5), (9, 1), (10, 2), (11, 5), (11, 10)] 
+top compensators when A ablated: [('L9H5', 0.782), ('L9H1', 0.564), ('L10H2', 0.097), ('L10H1', 0.081), ('L9H7', 0.018), ('L11H5', 0.018), ('L11H10', 0.015), ('L8H8', 0.01)]
+  f0=4.827  f(A lesioned)=1.766  no-compensation reference=0.892  total compensation=0.874  (check 5.7e-05)
+  direct-effect loss of A = 3.935; net compensation = 22.2% of it
+    hold_suppressors  removes +2.288 =   58.2% of loss [54.9, 61.2]  (261.8% of net compensation)
+    hold_backups      removes +0.099 =    2.5% of loss [1.0, 4.1]  (11.3% of net compensation)
+    clamp_layernorm   removes +0.146 =    3.7% of loss [3.0, 4.4]  (16.7% of net compensation)
+    hold_all_three    removes +2.136 =   54.3% of loss [51.2, 57.3]  (244.5% of net compensation)
+    other downstream  -1.262 =  -32.1% of loss
+  path gain A->S: direct_loss_clean_DE=3.92, ratio_minus_S_over_A=0.258, path_gain_A_to_S=0.385, S_change_in_full_lesion=0.372, check_total_reproduces_lesion=0.000278, check_none_reproduces_clean=0, measured_release_share=0.582
+  D(A_vs_backups) LayerNorm  none: +0.099 [+0.082, +0.116]  retained A=0.37 G=1.00 AG=0.27
+  D(A_vs_backups) LayerNorm final: +0.080 [+0.064, +0.096]  retained A=0.35 G=0.99 AG=0.25
+  D(A_vs_backups) LayerNorm   all: +0.074 [+0.058, +0.089]  retained A=0.34 G=0.98 AG=0.24
+    paired D(free) - D(final) = +0.019 [+0.016, +0.022]
+    paired D(free) - D(all) = +0.025 [+0.021, +0.029]
+  D(A_vs_suppressors) LayerNorm  none: +0.330 [+0.300, +0.361]  retained A=0.37 G=1.20 AG=0.23
+  D(A_vs_suppressors) LayerNorm final: +0.345 [+0.313, +0.376]  retained A=0.35 G=1.21 AG=0.22
+  D(A_vs_suppressors) LayerNorm   all: +0.350 [+0.317, +0.383]  retained A=0.34 G=1.22 AG=0.21
+    paired D(free) - D(final) = -0.014 [-0.018, -0.011]
+    paired D(free) - D(all) = -0.020 [-0.025, -0.014]
+done in 39s -> /content/degeneracy_theory_results/pythia-160m
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:   1%|          | 1/148 [00:00<00:17,  8.39it/s]
+Loading weights:  54%|█████▍    | 80/148 [00:00<00:00, 423.29it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 513.20it/s]
+
+===== pythia-160m_blind =====
+Loaded pretrained model pythia-160m into HookedTransformer
+{
+  "model": "pythia-160m",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "blind",
+  "method": "resample",
+  "clean_logit_diff": 4.826901912689209,
+  "clean_logit_diff_ci": [
+    4.454223037958145,
+    5.210307680130004
+  ],
+  "clean_accuracy": 0.9449999928474426,
+  "corrupt_logit_diff": 0.11643940955400467,
+  "reconstruction_max_abs_error": 4.1484832763671875e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}
+A (lesioned): [(8, 10), (8, 9), (8, 2)] 
+B (backups): [(10, 1), (9, 7), (8, 8)] 
+S (suppressors): [(9, 1), (9, 5), (10, 2), (9, 3), (8, 4)] 
+top compensators when A ablated: [('L9H5', 0.782), ('L9H1', 0.564), ('L10H2', 0.097), ('L10H1', 0.081), ('L9H7', 0.018), ('L11H5', 0.018), ('L11H10', 0.015), ('L8H8', 0.01)]
+  f0=4.827  f(A lesioned)=1.766  no-compensation reference=0.892  total compensation=0.874  (check 5.7e-05)
+  direct-effect loss of A = 3.935; net compensation = 22.2% of it
+    hold_suppressors  removes +2.256 =   57.3% of loss [53.9, 60.5]  (258.1% of net compensation)
+    hold_backups      removes +0.099 =    2.5% of loss [1.0, 4.1]  (11.3% of net compensation)
+    clamp_layernorm   removes +0.146 =    3.7% of loss [3.0, 4.4]  (16.7% of net compensation)
+    hold_all_three    removes +2.106 =   53.5% of loss [50.5, 56.4]  (241.0% of net compensation)
+    other downstream  -1.232 =  -31.3% of loss
+  path gain A->S: direct_loss_clean_DE=3.92, ratio_minus_S_over_A=0.266, path_gain_A_to_S=0.373, S_change_in_full_lesion=0.364, check_total_reproduces_lesion=0.000278, check_none_reproduces_clean=0, measured_release_share=0.573
+  D(A_vs_backups) LayerNorm  none: +0.099 [+0.082, +0.116]  retained A=0.37 G=1.00 AG=0.27
+  D(A_vs_backups) LayerNorm final: +0.080 [+0.064, +0.096]  retained A=0.35 G=0.99 AG=0.25
+  D(A_vs_backups) LayerNorm   all: +0.074 [+0.058, +0.089]  retained A=0.34 G=0.98 AG=0.24
+    paired D(free) - D(final) = +0.019 [+0.016, +0.022]
+    paired D(free) - D(all) = +0.025 [+0.021, +0.029]
+  D(A_vs_suppressors) LayerNorm  none: +0.327 [+0.293, +0.360]  retained A=0.37 G=1.20 AG=0.24
+  D(A_vs_suppressors) LayerNorm final: +0.341 [+0.306, +0.375]  retained A=0.35 G=1.22 AG=0.22
+  D(A_vs_suppressors) LayerNorm   all: +0.347 [+0.311, +0.383]  retained A=0.34 G=1.23 AG=0.22
+    paired D(free) - D(final) = -0.014 [-0.018, -0.011]
+    paired D(free) - D(all) = -0.020 [-0.026, -0.015]
+done in 32s -> /content/degeneracy_theory_results/pythia-160m_blind
+
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:   1%|          | 1/148 [00:00<00:15,  9.40it/s]
+Loading weights:  70%|██████▉   | 103/148 [00:00<00:00, 588.50it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 584.58it/s]
+

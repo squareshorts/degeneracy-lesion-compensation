@@ -1,0 +1,22 @@
+{
+  "model": "stanford-crfm/darkmatter-gpt2-small-x343",
+  "n_prompts": 200,
+  "seed": 0,
+  "task": "greater-than",
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 2.9842071533203125,
+  "clean_logit_diff_ci": [
+    2.763027157198638,
+    3.219401527803391
+  ],
+  "clean_accuracy": 0.9549999833106995,
+  "corrupt_logit_diff": -2.2444651126861572,
+  "reconstruction_max_abs_error": 1.0564923286437988e-05,
+  "example_prompt": "The tour lasted from the year 1559 to the year 15",
+  "example_corrupt": "The tour lasted from the year 1501 to the year 15"
+}

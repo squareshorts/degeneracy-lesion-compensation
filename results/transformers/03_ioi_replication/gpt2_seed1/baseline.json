@@ -1,0 +1,17 @@
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 1,
+  "templates": "main",
+  "method": "resample",
+  "clean_logit_diff": 3.8060622215270996,
+  "clean_logit_diff_ci": [
+    3.5595202412605285,
+    4.062292564868927
+  ],
+  "clean_accuracy": 0.9900000095367432,
+  "corrupt_logit_diff": 0.07327554374933243,
+  "reconstruction_max_abs_error": 6.4373016357421875e-06,
+  "example_prompt": "When Kate and Linda went to the restaurant, Linda gave a letter to",
+  "example_corrupt": "When David and Dennis went to the restaurant, Eric gave a letter to"
+}

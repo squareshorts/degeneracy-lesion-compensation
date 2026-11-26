@@ -1,0 +1,21 @@
+{
+  "model": "stanford-crfm/expanse-gpt2-small-x777",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 5.112687587738037,
+  "clean_logit_diff_ci": [
+    4.831682268857956,
+    5.392458015918732
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.021406278014183044,
+  "reconstruction_max_abs_error": 2.09808349609375e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}

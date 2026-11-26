@@ -1,0 +1,18 @@
+{
+  "model": "gpt2",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "heldout",
+  "suppressor_select": "compensators",
+  "method": "resample",
+  "clean_logit_diff": 4.162004470825195,
+  "clean_logit_diff_ci": [
+    3.9381647776365276,
+    4.387157760500908
+  ],
+  "clean_accuracy": 0.9950000047683716,
+  "corrupt_logit_diff": 0.03687742352485657,
+  "reconstruction_max_abs_error": 7.152557373046875e-06,
+  "example_prompt": "Afterwards, Sid and Susan went to the house. Susan gave a necklace to",
+  "example_corrupt": "Afterwards, Tyler and Jack went to the house. Timothy gave a necklace to"
+}

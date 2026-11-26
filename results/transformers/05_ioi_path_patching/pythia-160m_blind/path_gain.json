@@ -1,0 +1,9 @@
+{
+  "direct_loss_clean_DE": 3.9242031574249268,
+  "ratio_minus_S_over_A": 0.2662452372673663,
+  "path_gain_A_to_S": 0.3729488573056656,
+  "S_change_in_full_lesion": 0.3639650918347018,
+  "check_total_reproduces_lesion": 0.00027811527252197266,
+  "check_none_reproduces_clean": 0.0,
+  "measured_release_share": 0.5733397006988525
+}

@@ -1,0 +1,23 @@
+{
+  "gpt2_k3": 0,
+  "gpt2-medium_k3": 0,
+  "gpt2-large_k3": 0,
+  "gpt2-xl_k3": -9,
+  "pythia-70m_k3": 0,
+  "pythia-160m_k3": 0,
+  "pythia-410m_k3": 0,
+  "pythia-1b_k3": -9,
+  "pythia-1.4b_k3": -9,
+  "gpt2_k1": 0,
+  "gpt2_k2": 0,
+  "gpt2_k5": 0,
+  "gpt2_k8": 0,
+  "gpt2-medium_k1": 0,
+  "gpt2-medium_k2": 0,
+  "gpt2-medium_k5": 0,
+  "gpt2-medium_k8": 0,
+  "pythia-410m_k1": 0,
+  "pythia-410m_k2": 0,
+  "pythia-410m_k5": 0,
+  "pythia-410m_k8": 0
+}

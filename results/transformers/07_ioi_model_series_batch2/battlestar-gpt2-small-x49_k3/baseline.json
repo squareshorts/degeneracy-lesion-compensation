@@ -1,0 +1,21 @@
+{
+  "model": "stanford-crfm/battlestar-gpt2-small-x49",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 3.737213134765625,
+  "clean_logit_diff_ci": [
+    3.4895612868070605,
+    3.987350846290588
+  ],
+  "clean_accuracy": 0.9799999594688416,
+  "corrupt_logit_diff": -0.006164398044347763,
+  "reconstruction_max_abs_error": 2.288818359375e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}

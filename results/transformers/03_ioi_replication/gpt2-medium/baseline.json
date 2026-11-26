@@ -1,0 +1,17 @@
+{
+  "model": "gpt2-medium",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "method": "resample",
+  "clean_logit_diff": 4.284491539001465,
+  "clean_logit_diff_ci": [
+    4.103014619469643,
+    4.473986603260041
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.12086696922779083,
+  "reconstruction_max_abs_error": 8.58306884765625e-06,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}

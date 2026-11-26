@@ -1,0 +1,133 @@
+{
+  "A": [
+    [
+      13,
+      1
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      15,
+      15
+    ]
+  ],
+  "suppressors": [
+    [
+      12,
+      7
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      14,
+      12
+    ]
+  ],
+  "backups": [
+    [
+      14,
+      6
+    ],
+    [
+      11,
+      15
+    ]
+  ],
+  "f0": 3.9765625,
+  "f_direct": 1.812009334564209,
+  "f_lesion": 2.1328125,
+  "total_compensation": 0.32111549377441406,
+  "total_compensation_ci": [
+    0.20092089506983757,
+    0.44998562131822095
+  ],
+  "direct_effect_loss": 2.1645138263702393,
+  "net_compensation_over_loss": 0.14835456013679504,
+  "net_compensation_over_loss_ci": [
+    0.09721927615299988,
+    0.19828308856937046
+  ],
+  "check_hold_all_downstream_minus_direct": 0.01529693603515625,
+  "mechanisms": {
+    "hold_suppressors": {
+      "f": -0.994140625,
+      "compensation_removed": 3.126953125,
+      "share_of_total": 9.7421875,
+      "share_ci": [
+        6.925180622530184,
+        15.579300925282334
+      ],
+      "share_of_direct_loss": 1.4453125,
+      "share_of_direct_loss_ci": [
+        1.306932173889392,
+        1.6021302010227938
+      ]
+    },
+    "hold_backups": {
+      "f": 1.9111328125,
+      "compensation_removed": 0.221923828125,
+      "share_of_total": 0.69140625,
+      "share_ci": [
+        0.5019084416893294,
+        1.028484227515708
+      ],
+      "share_of_direct_loss": 0.1025390625,
+      "share_of_direct_loss_ci": [
+        0.0783324073607077,
+        0.12908598048013417
+      ]
+    },
+    "clamp_layernorm": {
+      "f": 2.04296875,
+      "compensation_removed": 0.0902099609375,
+      "share_of_total": 0.281005859375,
+      "share_ci": [
+        -0.1919848793033131,
+        0.8817312648760751
+      ],
+      "share_of_direct_loss": 0.04168701171875,
+      "share_of_direct_loss_ci": [
+        -0.027879589537744692,
+        0.11709048484237997
+      ]
+    },
+    "hold_all_three": {
+      "f": -1.435546875,
+      "compensation_removed": 3.568359375,
+      "share_of_total": 11.1171875,
+      "share_ci": [
+        7.936129696646396,
+        17.72056336173797
+      ],
+      "share_of_direct_loss": 1.6484375,
+      "share_of_direct_loss_ci": [
+        1.4789990460457503,
+        1.8394975503554212
+      ]
+    }
+  },
+  "other_downstream": {
+    "logits": -3.2475759983062744,
+    "share_of_direct_loss": -1.500372052192688,
+    "share_of_direct_loss_ci": [
+      -1.706691432362536,
+      -1.3073402651298203
+    ]
+  }
+}

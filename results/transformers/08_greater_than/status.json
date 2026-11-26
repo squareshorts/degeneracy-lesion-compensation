@@ -1,0 +1,20 @@
+{
+  "gt_gpt2_k3": 0,
+  "gt_gpt2-medium_k3": 0,
+  "gt_gpt2-large_k3": 0,
+  "gt_alias-gpt2-small-x21_k3": 0,
+  "gt_battlestar-gpt2-small-x49_k3": 0,
+  "gt_caprica-gpt2-small-x81_k3": 0,
+  "gt_darkmatter-gpt2-small-x343_k3": 0,
+  "gt_expanse-gpt2-small-x777_k3": 0,
+  "gt_arwen-gpt2-medium-x21_k3": 0,
+  "gt_beren-gpt2-medium-x49_k3": 0,
+  "gt_celebrimbor-gpt2-medium-x81_k3": 0,
+  "gt_durin-gpt2-medium-x343_k3": 0,
+  "gt_eowyn-gpt2-medium-x777_k3": 0,
+  "gt_gpt-neo-125M_k3": 0,
+  "gt_pythia-160m_k3": 0,
+  "gt_pythia-410m_k3": 0,
+  "gt_pythia-1b_k3_fp16": 0,
+  "gt_pythia-1.4b_k3_fp16": 0
+}

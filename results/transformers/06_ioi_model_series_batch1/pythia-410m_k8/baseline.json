@@ -1,0 +1,20 @@
+{
+  "model": "pythia-410m",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 8,
+  "auto_groups": true,
+  "method": "resample",
+  "clean_logit_diff": 4.325225353240967,
+  "clean_logit_diff_ci": [
+    4.14621307349205,
+    4.512526398539544
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.06515724211931229,
+  "reconstruction_max_abs_error": 3.170967102050781e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}

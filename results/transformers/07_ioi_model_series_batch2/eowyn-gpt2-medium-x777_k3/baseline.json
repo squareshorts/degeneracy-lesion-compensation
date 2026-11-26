@@ -1,0 +1,21 @@
+{
+  "model": "stanford-crfm/eowyn-gpt2-medium-x777",
+  "n_prompts": 200,
+  "seed": 0,
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 5.46461820602417,
+  "clean_logit_diff_ci": [
+    5.220798674702644,
+    5.7220287086963655
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": 0.21421273052692413,
+  "reconstruction_max_abs_error": 2.86102294921875e-05,
+  "example_prompt": "When Sid and Susan went to the house, Susan gave a necklace to",
+  "example_corrupt": "When Tyler and Jack went to the house, Timothy gave a necklace to"
+}

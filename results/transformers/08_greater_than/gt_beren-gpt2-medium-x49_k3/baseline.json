@@ -1,0 +1,22 @@
+{
+  "model": "stanford-crfm/beren-gpt2-medium-x49",
+  "n_prompts": 200,
+  "seed": 0,
+  "task": "greater-than",
+  "templates": "main",
+  "suppressor_select": "compensators",
+  "n_lesion": 3,
+  "auto_groups": true,
+  "dtype": "float32",
+  "method": "resample",
+  "clean_logit_diff": 4.585034370422363,
+  "clean_logit_diff_ci": [
+    4.337036148875952,
+    4.83959220303595
+  ],
+  "clean_accuracy": 1.0,
+  "corrupt_logit_diff": -1.6642807722091675,
+  "reconstruction_max_abs_error": 6.258487701416016e-06,
+  "example_prompt": "The tour lasted from the year 1559 to the year 15",
+  "example_corrupt": "The tour lasted from the year 1501 to the year 15"
+}
