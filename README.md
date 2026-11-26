@@ -71,4 +71,4 @@ Python ≥ 3.11, PyTorch, TransformerLens < 4 (version 4 removed `HookedTransfor
 
 ## License
 
-To be chosen by the author before publication.
+MIT.
