@@ -15,9 +15,9 @@ An exact budget divides the compensation into four terms, each measured by inter
 |---|---|
 | `transformers/` | `degeneracy_ioi` package: the IOI and greater-than tasks, resample ablation, the exact self-repair decomposition, the interventional compensation budget, lesion synergy and path patching. Includes tests, Windows/Downloads runners and Colab notebooks. |
 | `circuits/` | `cortex_ei` package: the single-area and three-area (PV/SST/VIP) E/I rate circuits, training on delayed center-out reaching, the lesion budget, the exact current attribution and the linear-response theory. Also holds the 35 trained networks and all circuit results. |
-| `theory/` | Check of the mean-field lesion formula against simulated random E/I networks. |
+| `theory/` | Checks of the mean-field lesion formula against simulated random E/I networks: the original equal-drive check (`meanfield_check.py`) and the positive-operating-point sensitivity analysis (`check_mean_field.py`, output in `mean_field_sensitivity.csv`). |
 | `results/transformers/` | Outputs of every transformer run (see below). |
-| `figures/make_figures.py` | Regenerates the five main figures from the stored results. |
+| `figures/reproduce_figures.py` | Regenerates the five manuscript figures (PDF, written to `figures/figs/`) from the stored results. |
 
 ## Transformer results (`results/transformers/`)
 
@@ -58,8 +58,9 @@ python -m cortex_ei.train --seed 0 --dropout 0.1 --out nets/single_area        #
 python -m cortex_ei.analyze_all --nets nets/single_area --out results/single_area_k16
 cd ..
 
-# figures from the stored results
-python figures/make_figures.py
+# manuscript figures and the mean-field sensitivity analysis, from the stored results
+python figures/reproduce_figures.py .
+python theory/check_mean_field.py . > theory/mean_field_sensitivity.csv
 ```
 
 A CUDA build of PyTorch speeds up the transformer runs considerably. GPT-2 XL did not fit in memory on the hardware used. Pythia-1B and 1.4B were run in half precision (`--dtype float16`).
