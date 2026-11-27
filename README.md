@@ -17,6 +17,7 @@ An exact budget divides the compensation into four terms, each measured by inter
 | `circuits/` | `cortex_ei` package: the single-area and three-area (PV/SST/VIP) E/I rate circuits, training on delayed center-out reaching, the lesion budget, the exact current attribution and the linear-response theory. Also holds the 35 trained networks and all circuit results. |
 | `theory/` | Checks of the mean-field lesion formula against simulated random E/I networks: the original equal-drive check (`meanfield_check.py`) and the positive-operating-point sensitivity analysis (`check_mean_field.py`, output in `mean_field_sensitivity.csv`). |
 | `results/transformers/` | Outputs of every transformer run (see below). |
+| `transformers/blind_holds/` | Strictly downstream held-out suppressor analysis, fixed five-head comparison, and prompt-level results. |
 | `figures/reproduce_figures.py` | Regenerates the five manuscript figures (PDF, written to `figures/figs/`) from the stored results. |
 
 ## Transformer results (`results/transformers/`)

@@ -1,0 +1,128 @@
+{
+  "design": {
+    "task": "ioi",
+    "model": "pythia-160m",
+    "checkpoint_revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+    "device": "cpu",
+    "dtype": "float32",
+    "cal_n": 200,
+    "eval_n": 200,
+    "cal_seed": 0,
+    "eval_seed": 1,
+    "calibration_domain": "main",
+    "n_lesion": 3,
+    "n_suppressors": 2,
+    "relative_caliper": 0.25,
+    "absolute_caliper": 0.02,
+    "batch_size": 16,
+    "script_sha256": "8d2ea80c7a14364425dff46d0a27028c8554784177b29f7eae528cb1dc7373cd"
+  },
+  "selection": {
+    "A": [
+      {
+        "head": "L8H10",
+        "layer": 8,
+        "index": 10,
+        "calibration_clean_direct_effect": 1.971159290112555
+      },
+      {
+        "head": "L8H9",
+        "layer": 8,
+        "index": 9,
+        "calibration_clean_direct_effect": 1.5501314842700957
+      },
+      {
+        "head": "L8H2",
+        "layer": 8,
+        "index": 2,
+        "calibration_clean_direct_effect": 0.4030442359508015
+      }
+    ],
+    "groups": {
+      "suppressor": [
+        {
+          "head": "L9H1",
+          "layer": 9,
+          "index": 1,
+          "calibration_clean_direct_effect": -0.5592216071204894
+        },
+        {
+          "head": "L9H5",
+          "layer": 9,
+          "index": 5,
+          "calibration_clean_direct_effect": -0.39913014248479156
+        }
+      ],
+      "layer_control": [
+        {
+          "head": "L9H0",
+          "layer": 9,
+          "index": 0,
+          "calibration_clean_direct_effect": 0.0006082179515942698
+        },
+        {
+          "head": "L9H9",
+          "layer": 9,
+          "index": 9,
+          "calibration_clean_direct_effect": 0.1332308858598117
+        }
+      ]
+    },
+    "strict_common_support": false,
+    "strict_matched_count": 0,
+    "layer_control_seed": 1729,
+    "layer_control_matched_count": 2,
+    "heads": [
+      {
+        "head": "L9H1",
+        "layer": 9,
+        "index": 1,
+        "calibration_clean_direct_effect": -0.5592216071204894,
+        "magnitude_caliper": 0.13980540178012235,
+        "negative_same_layer_caliper_candidates": [],
+        "nearest_negative_same_layer": {
+          "head": "L9H3",
+          "layer": 9,
+          "index": 3,
+          "calibration_clean_direct_effect": -0.030266488143242894,
+          "absolute_gap": 0.5289551189772466
+        },
+        "matched_control": null,
+        "layer_only_control": {
+          "head": "L9H0",
+          "layer": 9,
+          "index": 0,
+          "calibration_clean_direct_effect": 0.0006082179515942698
+        }
+      },
+      {
+        "head": "L9H5",
+        "layer": 9,
+        "index": 5,
+        "calibration_clean_direct_effect": -0.39913014248479156,
+        "magnitude_caliper": 0.09978253562119789,
+        "negative_same_layer_caliper_candidates": [],
+        "nearest_negative_same_layer": {
+          "head": "L9H3",
+          "layer": 9,
+          "index": 3,
+          "calibration_clean_direct_effect": -0.030266488143242894,
+          "absolute_gap": 0.36886365434154866
+        },
+        "matched_control": null,
+        "layer_only_control": {
+          "head": "L9H9",
+          "layer": 9,
+          "index": 9,
+          "calibration_clean_direct_effect": 0.1332308858598117
+        }
+      }
+    ],
+    "calibration_mean_clean_score": 4.828469533920288,
+    "earliest_lesioned_layer": 8,
+    "eligibility": "surviving heads with layer > earliest lesioned layer",
+    "most_negative_eligible_head": "L9H1",
+    "most_negative_eligible_calibration_clean_direct_effect": -0.5592216071204894,
+    "most_negative_eligible_calibration_clean_DE_percent_intact": -11.581756976862422
+  }
+}

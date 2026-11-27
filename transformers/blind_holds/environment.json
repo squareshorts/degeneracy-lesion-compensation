@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux",
+  "device": "CPU",
+  "dtype": "float32",
+  "torch": "2.8.0+cpu",
+  "transformer-lens": "3.9.0",
+  "transformers": "5.24.1",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "safetensors": "0.8.0",
+  "huggingface-hub": "2.5.0",
+  "tokenizers": "0.23.3"
+}

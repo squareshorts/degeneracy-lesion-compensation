@@ -1,0 +1,10 @@
+# Exact versions used for the included results (Python 3.12.14).
+# Install the PyTorch CPU build separately with the official PyTorch CPU index.
+torch==2.8.0
+numpy==2.3.5
+scipy==1.17.0
+transformer-lens==3.9.0
+transformers==5.24.1
+safetensors==0.8.0
+huggingface-hub==2.5.0
+tokenizers==0.23.3

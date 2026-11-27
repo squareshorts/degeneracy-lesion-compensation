@@ -1,0 +1,216 @@
+{
+  "design": {
+    "task": "ioi",
+    "model": "gpt2",
+    "checkpoint_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "device": "cpu",
+    "dtype": "float32",
+    "cal_n": 200,
+    "eval_n": 200,
+    "cal_seed": 0,
+    "eval_seed": 1,
+    "calibration_domain": "main",
+    "n_lesion": 3,
+    "n_suppressors": 2,
+    "relative_caliper": 0.25,
+    "absolute_caliper": 0.02,
+    "batch_size": 16,
+    "script_sha256": "8d2ea80c7a14364425dff46d0a27028c8554784177b29f7eae528cb1dc7373cd",
+    "evaluation_domain": "heldout",
+    "unique_prompt_overlap": 0
+  },
+  "selection": {
+    "A": [
+      {
+        "head": "L9H9",
+        "layer": 9,
+        "index": 9,
+        "calibration_clean_direct_effect": 3.113412352614105
+      },
+      {
+        "head": "L9H6",
+        "layer": 9,
+        "index": 6,
+        "calibration_clean_direct_effect": 1.1120361091801896
+      },
+      {
+        "head": "L10H0",
+        "layer": 10,
+        "index": 0,
+        "calibration_clean_direct_effect": 0.5277431185822934
+      }
+    ],
+    "groups": {
+      "suppressor": [
+        {
+          "head": "L10H7",
+          "layer": 10,
+          "index": 7,
+          "calibration_clean_direct_effect": -2.0908909785375
+        },
+        {
+          "head": "L11H10",
+          "layer": 11,
+          "index": 10,
+          "calibration_clean_direct_effect": -0.8772164307720959
+        }
+      ],
+      "layer_control": [
+        {
+          "head": "L10H1",
+          "layer": 10,
+          "index": 1,
+          "calibration_clean_direct_effect": 0.18894685423030752
+        },
+        {
+          "head": "L11H6",
+          "layer": 11,
+          "index": 6,
+          "calibration_clean_direct_effect": -0.11686713837581919
+        }
+      ]
+    },
+    "strict_common_support": false,
+    "strict_matched_count": 0,
+    "layer_control_seed": 1729,
+    "layer_control_matched_count": 2,
+    "heads": [
+      {
+        "head": "L10H7",
+        "layer": 10,
+        "index": 7,
+        "calibration_clean_direct_effect": -2.0908909785375,
+        "magnitude_caliper": 0.522722744634375,
+        "negative_same_layer_caliper_candidates": [],
+        "nearest_negative_same_layer": {
+          "head": "L10H9",
+          "layer": 10,
+          "index": 9,
+          "calibration_clean_direct_effect": -0.022309289527038347,
+          "absolute_gap": 2.0685816890104616
+        },
+        "matched_control": null,
+        "layer_only_control": {
+          "head": "L10H1",
+          "layer": 10,
+          "index": 1,
+          "calibration_clean_direct_effect": 0.18894685423030752
+        },
+        "evaluation_clean_DE_percent_intact": -49.92487299911326
+      },
+      {
+        "head": "L11H10",
+        "layer": 11,
+        "index": 10,
+        "calibration_clean_direct_effect": -0.8772164307720959,
+        "magnitude_caliper": 0.21930410769302397,
+        "negative_same_layer_caliper_candidates": [],
+        "nearest_negative_same_layer": {
+          "head": "L11H2",
+          "layer": 11,
+          "index": 2,
+          "calibration_clean_direct_effect": -0.4406465887874947,
+          "absolute_gap": 0.4365698419846012
+        },
+        "matched_control": null,
+        "layer_only_control": {
+          "head": "L11H6",
+          "layer": 11,
+          "index": 6,
+          "calibration_clean_direct_effect": -0.11686713837581919
+        },
+        "evaluation_clean_DE_percent_intact": -23.478474241745467
+      }
+    ],
+    "calibration_mean_clean_score": 3.485472764968872,
+    "earliest_lesioned_layer": 9,
+    "eligibility": "surviving heads with layer > earliest lesioned layer",
+    "most_negative_eligible_head": "L10H7",
+    "most_negative_eligible_calibration_clean_direct_effect": -2.0908909785375,
+    "most_negative_eligible_calibration_clean_DE_percent_intact": -59.988733796810294
+  },
+  "heldout": {
+    "n_eval": 200,
+    "n_boot": 4000,
+    "bootstrap_seed": 12347,
+    "clean_score_mean": 4.411231989860535,
+    "lesioned_score_mean": 4.384517230987549,
+    "direct_reference_score_mean": -0.9871578916907311,
+    "direct_loss_mean": 5.398389882147312,
+    "direct_loss_95_ci": [
+      5.156427205793559,
+      5.6398473730087275
+    ],
+    "direct_loss_ratio_reported": true,
+    "ratio_excluded_nonpositive_bootstraps": 0,
+    "exact_direct_reference_max_abs_error": 8.344650268554688e-06,
+    "net_compensation": {
+      "score_units": 5.371675118207931,
+      "score_units_95_ci": [
+        5.097427024543285,
+        5.656316556334495
+      ],
+      "fraction_of_direct_loss": 0.9950513459526649,
+      "fraction_of_direct_loss_95_ci": [
+        0.963917564272814,
+        1.0261535437574512
+      ]
+    },
+    "heldout_direct_effect_means_for_fixed_heads": {
+      "L9H6": 1.3338626840803771,
+      "L9H9": 3.202868310883641,
+      "L10H0": 0.8792934330971911,
+      "L10H1": 0.2568951400567312,
+      "L10H3": 0.03301852145348676,
+      "L10H7": -2.2023019686341287,
+      "L10H9": 0.0039622806978877635,
+      "L11H3": 0.053410910234961195,
+      "L11H4": 0.008337693765060977,
+      "L11H6": -0.05416958870438975,
+      "L11H10": -1.0356899664830417
+    },
+    "hold_effects": {
+      "suppressor": {
+        "score_units": 3.0023453855514526,
+        "score_units_95_ci": [
+          2.8479874645471575,
+          3.160930320978165
+        ],
+        "fraction_of_direct_loss": 0.5561557151476456,
+        "fraction_of_direct_loss_95_ci": [
+          0.5355573151912862,
+          0.5768067911147733
+        ],
+        "percent_intact_score": 68.06138041373731,
+        "percent_intact_score_95_ci": [
+          64.11924410212744,
+          72.42147855186995
+        ]
+      },
+      "layer_control": {
+        "score_units": 0.15369093418121338,
+        "score_units_95_ci": [
+          0.12505662989616395,
+          0.1841346788406372
+        ],
+        "fraction_of_direct_loss": 0.028469772939052687,
+        "fraction_of_direct_loss_95_ci": [
+          0.023278590331995468,
+          0.033950554324996385
+        ],
+        "percent_intact_score": 3.484081874054247,
+        "percent_intact_score_95_ci": [
+          2.833880791633755,
+          4.179907674354904
+        ]
+      }
+    },
+    "paired_suppressor_minus_strict_control": null,
+    "clean_score_95_ci": [
+      4.19190560054779,
+      4.631072616100312
+    ]
+  },
+  "exact_reference_validation_pass": true,
+  "exact_reference_tolerance": 0.001
+}

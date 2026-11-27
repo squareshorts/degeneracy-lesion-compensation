@@ -1,0 +1,5 @@
+{
+  "gpt2": {"repository": "openai-community/gpt2", "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"},
+  "gpt2-medium": {"repository": "openai-community/gpt2-medium", "revision": "6dcaa7a952f72f9298047fd5137cd6e4f05f41da"},
+  "pythia-160m": {"repository": "EleutherAI/pythia-160m", "revision": "50f5173d932e8e61f858120bcb800b97af589f46"}
+}

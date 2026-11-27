@@ -1,0 +1,269 @@
+{
+  "design": {
+    "task": "greater-than",
+    "model": "pythia-160m",
+    "checkpoint_revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+    "device": "cpu",
+    "dtype": "float32",
+    "cal_n": 200,
+    "eval_n": 200,
+    "cal_seed": 0,
+    "eval_seed": 1,
+    "calibration_domain": [
+      "war",
+      "flight",
+      "contract",
+      "famine",
+      "reign",
+      "journey",
+      "occupation",
+      "trial",
+      "campaign",
+      "dynasty"
+    ],
+    "n_lesion": 3,
+    "n_suppressors": 2,
+    "relative_caliper": 0.25,
+    "absolute_caliper": 0.02,
+    "batch_size": 16,
+    "script_sha256": "8d2ea80c7a14364425dff46d0a27028c8554784177b29f7eae528cb1dc7373cd",
+    "evaluation_domain": [
+      "expedition",
+      "voyage",
+      "drought",
+      "siege",
+      "strike",
+      "project",
+      "tour",
+      "pilgrimage",
+      "partnership",
+      "rebellion"
+    ],
+    "unique_prompt_overlap": 0
+  },
+  "selection": {
+    "selection_protocol": "support-restricted sensitivity (lexicographic strongest fully matchable targets)",
+    "wrapper_sha256": "5c8ca49f60fa7d46b1f0f9848c1f379c6d65fd375d27007a13252795f6a5ea73",
+    "A": [
+      {
+        "head": "L9H11",
+        "layer": 9,
+        "index": 11,
+        "calibration_clean_direct_effect": 0.21200643867719918
+      },
+      {
+        "head": "L8H9",
+        "layer": 8,
+        "index": 9,
+        "calibration_clean_direct_effect": 0.1523517958354205
+      },
+      {
+        "head": "L6H7",
+        "layer": 6,
+        "index": 7,
+        "calibration_clean_direct_effect": 0.14198334332555532
+      }
+    ],
+    "groups": {
+      "suppressor": [
+        {
+          "head": "L7H10",
+          "layer": 7,
+          "index": 10,
+          "calibration_clean_direct_effect": -0.0586794115824523
+        },
+        {
+          "head": "L7H9",
+          "layer": 7,
+          "index": 9,
+          "calibration_clean_direct_effect": -0.03551707743899897
+        }
+      ],
+      "strict_control": [
+        {
+          "head": "L7H6",
+          "layer": 7,
+          "index": 6,
+          "calibration_clean_direct_effect": -0.04085411705222214
+        },
+        {
+          "head": "L7H8",
+          "layer": 7,
+          "index": 8,
+          "calibration_clean_direct_effect": -0.0288359420276538
+        }
+      ]
+    },
+    "fully_negative_eligible_count": 34,
+    "individually_matchable_negative_count": 34,
+    "strict_common_support": true,
+    "strict_matched_count": 2,
+    "heads": [
+      {
+        "head": "L7H10",
+        "layer": 7,
+        "index": 10,
+        "calibration_clean_direct_effect": -0.0586794115824523,
+        "negative_rank": 1,
+        "magnitude_caliper": 0.02,
+        "matched_control": {
+          "head": "L7H6",
+          "layer": 7,
+          "index": 6,
+          "calibration_clean_direct_effect": -0.04085411705222214,
+          "negative_rank": 2
+        },
+        "absolute_gap": 0.017825294530230164,
+        "negative_same_layer_caliper_candidates": [
+          {
+            "head": "L7H6",
+            "layer": 7,
+            "index": 6,
+            "calibration_clean_direct_effect": -0.04085411705222214
+          }
+        ],
+        "evaluation_clean_DE_percent_intact": -1.8052670528876429
+      },
+      {
+        "head": "L7H9",
+        "layer": 7,
+        "index": 9,
+        "calibration_clean_direct_effect": -0.03551707743899897,
+        "negative_rank": 3,
+        "magnitude_caliper": 0.02,
+        "matched_control": {
+          "head": "L7H8",
+          "layer": 7,
+          "index": 8,
+          "calibration_clean_direct_effect": -0.0288359420276538,
+          "negative_rank": 4
+        },
+        "absolute_gap": 0.006681135411345171,
+        "negative_same_layer_caliper_candidates": [
+          {
+            "head": "L7H6",
+            "layer": 7,
+            "index": 6,
+            "calibration_clean_direct_effect": -0.04085411705222214
+          },
+          {
+            "head": "L7H8",
+            "layer": 7,
+            "index": 8,
+            "calibration_clean_direct_effect": -0.0288359420276538
+          },
+          {
+            "head": "L7H4",
+            "layer": 7,
+            "index": 4,
+            "calibration_clean_direct_effect": -0.021907833931036295
+          }
+        ],
+        "evaluation_clean_DE_percent_intact": -1.0864451935343187
+      }
+    ],
+    "calibration_mean_clean_score": 3.068921169638634,
+    "earliest_lesioned_layer": 6,
+    "eligibility": "surviving heads with layer > earliest lesioned layer",
+    "most_negative_eligible_head": "L7H10",
+    "most_negative_eligible_calibration_clean_direct_effect": -0.0586794115824523,
+    "most_negative_eligible_calibration_clean_DE_percent_intact": -1.9120534004906298
+  },
+  "heldout": {
+    "n_eval": 200,
+    "n_boot": 4000,
+    "bootstrap_seed": 12347,
+    "clean_score_mean": 2.973087325692177,
+    "lesioned_score_mean": 1.5658625200390817,
+    "direct_reference_score_mean": 2.5556739614903927,
+    "direct_loss_mean": 0.41741336904466153,
+    "direct_loss_95_ci": [
+      0.4011265010088682,
+      0.43384975443966683
+    ],
+    "direct_loss_ratio_reported": true,
+    "ratio_excluded_nonpositive_bootstraps": 0,
+    "exact_direct_reference_max_abs_error": 4.76837158203125e-06,
+    "net_compensation": {
+      "score_units": -0.9898114416003228,
+      "score_units_95_ci": [
+        -1.0405738661140205,
+        -0.9400559957623481
+      ],
+      "fraction_of_direct_loss": -2.3712978907832176,
+      "fraction_of_direct_loss_95_ci": [
+        -2.5109631161985706,
+        -2.240400710685882
+      ]
+    },
+    "heldout_direct_effect_means_for_fixed_heads": {
+      "L6H7": 0.14128592855413444,
+      "L7H0": 0.01460367236097227,
+      "L7H6": -0.04256089532049373,
+      "L7H8": -0.033874519575037995,
+      "L7H9": -0.032300964349560674,
+      "L7H10": -0.053672165944299195,
+      "L8H9": 0.15197591603617183,
+      "L9H11": 0.21406009110156446
+    },
+    "hold_effects": {
+      "suppressor": {
+        "score_units": 0.0001969549059867859,
+        "score_units_95_ci": [
+          -0.0011288147792220115,
+          0.0015066811442375184
+        ],
+        "fraction_of_direct_loss": 0.0004718461855631474,
+        "fraction_of_direct_loss_95_ci": [
+          -0.002698903119608186,
+          0.0035958025538467457
+        ],
+        "percent_intact_score": 0.006624592028790543,
+        "percent_intact_score_95_ci": [
+          -0.03751352377113565,
+          0.05189484986284747
+        ]
+      },
+      "strict_control": {
+        "score_units": -0.015236211568117141,
+        "score_units_95_ci": [
+          -0.017375413656234743,
+          -0.013198139097541571
+        ],
+        "fraction_of_direct_loss": -0.036501493957868246,
+        "fraction_of_direct_loss_95_ci": [
+          -0.041998023152030314,
+          -0.03133428357048805
+        ],
+        "percent_intact_score": -0.5124710410102044,
+        "percent_intact_score_95_ci": [
+          -0.5965948509114516,
+          -0.4356198527815805
+        ]
+      }
+    },
+    "paired_suppressor_minus_strict_control": {
+      "score_units": 0.015433166474103928,
+      "score_units_95_ci": [
+        0.013170560967177152,
+        0.017916085220873356
+      ],
+      "fraction_of_direct_loss": 0.03697334014343139,
+      "fraction_of_direct_loss_95_ci": [
+        0.031238565702209495,
+        0.0432864149080354
+      ],
+      "percent_intact_score": 0.5190956330389949,
+      "percent_intact_score_95_ci": [
+        0.43314912810917594,
+        0.6164979913338728
+      ]
+    },
+    "clean_score_95_ci": [
+      2.721018724426627,
+      3.2030859783813357
+    ]
+  },
+  "exact_reference_validation_pass": true,
+  "exact_reference_tolerance": 0.001
+}

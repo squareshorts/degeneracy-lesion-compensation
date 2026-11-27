@@ -1,0 +1,181 @@
+{
+  "design": {
+    "task": "greater-than",
+    "model": "gpt2",
+    "checkpoint_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "device": "cpu",
+    "dtype": "float32",
+    "cal_n": 200,
+    "eval_n": 200,
+    "cal_seed": 0,
+    "eval_seed": 1,
+    "calibration_domain": [
+      "war",
+      "flight",
+      "contract",
+      "famine",
+      "reign",
+      "journey",
+      "occupation",
+      "trial",
+      "campaign",
+      "dynasty"
+    ],
+    "n_lesion": 3,
+    "n_suppressors": 2,
+    "relative_caliper": 0.25,
+    "absolute_caliper": 0.02,
+    "batch_size": 16,
+    "script_sha256": "8d2ea80c7a14364425dff46d0a27028c8554784177b29f7eae528cb1dc7373cd"
+  },
+  "selection": {
+    "selection_protocol": "support-restricted sensitivity (lexicographic strongest fully matchable targets)",
+    "wrapper_sha256": "5c8ca49f60fa7d46b1f0f9848c1f379c6d65fd375d27007a13252795f6a5ea73",
+    "A": [
+      {
+        "head": "L9H1",
+        "layer": 9,
+        "index": 1,
+        "calibration_clean_direct_effect": 0.16792269226629286
+      },
+      {
+        "head": "L8H9",
+        "layer": 8,
+        "index": 9,
+        "calibration_clean_direct_effect": 0.04925880053662695
+      },
+      {
+        "head": "L8H10",
+        "layer": 8,
+        "index": 10,
+        "calibration_clean_direct_effect": 0.04619105842721183
+      }
+    ],
+    "groups": {
+      "suppressor": [
+        {
+          "head": "L10H2",
+          "layer": 10,
+          "index": 2,
+          "calibration_clean_direct_effect": -0.024899259367521152
+        },
+        {
+          "head": "L9H3",
+          "layer": 9,
+          "index": 3,
+          "calibration_clean_direct_effect": -0.02287920053873677
+        }
+      ],
+      "strict_control": [
+        {
+          "head": "L10H7",
+          "layer": 10,
+          "index": 7,
+          "calibration_clean_direct_effect": -0.0203089771347004
+        },
+        {
+          "head": "L9H8",
+          "layer": 9,
+          "index": 8,
+          "calibration_clean_direct_effect": -0.00831869012938114
+        }
+      ]
+    },
+    "fully_negative_eligible_count": 18,
+    "individually_matchable_negative_count": 17,
+    "strict_common_support": true,
+    "strict_matched_count": 2,
+    "heads": [
+      {
+        "head": "L10H2",
+        "layer": 10,
+        "index": 2,
+        "calibration_clean_direct_effect": -0.024899259367521152,
+        "negative_rank": 2,
+        "magnitude_caliper": 0.02,
+        "matched_control": {
+          "head": "L10H7",
+          "layer": 10,
+          "index": 7,
+          "calibration_clean_direct_effect": -0.0203089771347004,
+          "negative_rank": 4
+        },
+        "absolute_gap": 0.004590282232820753,
+        "negative_same_layer_caliper_candidates": [
+          {
+            "head": "L10H7",
+            "layer": 10,
+            "index": 7,
+            "calibration_clean_direct_effect": -0.0203089771347004
+          },
+          {
+            "head": "L10H10",
+            "layer": 10,
+            "index": 10,
+            "calibration_clean_direct_effect": -0.011125386759231333
+          },
+          {
+            "head": "L10H9",
+            "layer": 10,
+            "index": 9,
+            "calibration_clean_direct_effect": -0.010953186538536101
+          },
+          {
+            "head": "L10H8",
+            "layer": 10,
+            "index": 8,
+            "calibration_clean_direct_effect": -0.010818789486565948
+          }
+        ]
+      },
+      {
+        "head": "L9H3",
+        "layer": 9,
+        "index": 3,
+        "calibration_clean_direct_effect": -0.02287920053873677,
+        "negative_rank": 3,
+        "magnitude_caliper": 0.02,
+        "matched_control": {
+          "head": "L9H8",
+          "layer": 9,
+          "index": 8,
+          "calibration_clean_direct_effect": -0.00831869012938114,
+          "negative_rank": 10
+        },
+        "absolute_gap": 0.01456051040935563,
+        "negative_same_layer_caliper_candidates": [
+          {
+            "head": "L9H8",
+            "layer": 9,
+            "index": 8,
+            "calibration_clean_direct_effect": -0.00831869012938114
+          },
+          {
+            "head": "L9H0",
+            "layer": 9,
+            "index": 0,
+            "calibration_clean_direct_effect": -0.006042310657576309
+          },
+          {
+            "head": "L9H10",
+            "layer": 9,
+            "index": 10,
+            "calibration_clean_direct_effect": -0.003294087757708439
+          },
+          {
+            "head": "L9H4",
+            "layer": 9,
+            "index": 4,
+            "calibration_clean_direct_effect": -0.003277465746900816
+          }
+        ]
+      }
+    ],
+    "calibration_mean_clean_score": 3.645754773914814,
+    "earliest_lesioned_layer": 8,
+    "eligibility": "surviving heads with layer > earliest lesioned layer",
+    "most_negative_eligible_head": "L11H8",
+    "most_negative_eligible_calibration_clean_direct_effect": -0.037403752772079316,
+    "most_negative_eligible_calibration_clean_DE_percent_intact": -1.0259536115731431
+  }
+}
